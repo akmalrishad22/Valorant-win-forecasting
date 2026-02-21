@@ -1,0 +1,209 @@
+match_id,match_date,stage,phase,team,opponent,map_name,map_order,win
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Lotus,1,0
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Fracture,2,1
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Pearl,3,1
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Fracture,1,0
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Haven,2,1
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Split,3,1
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Fracture,1,1
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Haven,2,0
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Split,3,0
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Lotus,1,1
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Fracture,2,0
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Pearl,3,0
+459519,2025-03-23,Group Stage,Week 1,FURIA,G2 Esports,Lotus,1,0
+459519,2025-03-23,Group Stage,Week 1,FURIA,G2 Esports,Ascent,2,0
+459519,2025-03-23,Group Stage,Week 1,G2 Esports,FURIA,Lotus,1,1
+459519,2025-03-23,Group Stage,Week 1,G2 Esports,FURIA,Ascent,2,1
+459520,2025-03-23,Group Stage,Week 1,LEVIATÁN,MIBR,Split,1,0
+459520,2025-03-23,Group Stage,Week 1,LEVIATÁN,MIBR,Icebox,2,0
+459520,2025-03-23,Group Stage,Week 1,MIBR,LEVIATÁN,Split,1,1
+459520,2025-03-23,Group Stage,Week 1,MIBR,LEVIATÁN,Icebox,2,1
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Pearl,1,0
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Haven,2,1
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Split,3,0
+459521,2025-03-24,Group Stage,Week 1,2Game Esports,Evil Geniuses,Haven,1,0
+459521,2025-03-24,Group Stage,Week 1,2Game Esports,Evil Geniuses,Lotus,2,0
+459521,2025-03-24,Group Stage,Week 1,Evil Geniuses,2Game Esports,Haven,1,1
+459521,2025-03-24,Group Stage,Week 1,Evil Geniuses,2Game Esports,Lotus,2,1
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Pearl,1,1
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Haven,2,0
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Split,3,1
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Lotus,1,1
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Pearl,2,0
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Fracture,3,0
+459524,2025-03-29,Group Stage,Week 2,KRÜ Esports,Sentinels,Lotus,1,1
+459524,2025-03-29,Group Stage,Week 2,KRÜ Esports,Sentinels,Icebox,2,1
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Lotus,1,0
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Pearl,2,1
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Fracture,3,1
+459524,2025-03-29,Group Stage,Week 2,Sentinels,KRÜ Esports,Lotus,1,0
+459524,2025-03-29,Group Stage,Week 2,Sentinels,KRÜ Esports,Icebox,2,0
+459525,2025-03-30,Group Stage,Week 2,100 Thieves,Evil Geniuses,Fracture,1,1
+459525,2025-03-30,Group Stage,Week 2,100 Thieves,Evil Geniuses,Haven,2,1
+459525,2025-03-30,Group Stage,Week 2,Evil Geniuses,100 Thieves,Fracture,1,0
+459525,2025-03-30,Group Stage,Week 2,Evil Geniuses,100 Thieves,Haven,2,0
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Pearl,1,0
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Haven,2,1
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Ascent,3,1
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Pearl,1,1
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Haven,2,0
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Ascent,3,0
+459527,2025-03-31,Group Stage,Week 2,2Game Esports,LOUD,Lotus,1,1
+459527,2025-03-31,Group Stage,Week 2,2Game Esports,LOUD,Pearl,2,1
+459528,2025-03-31,Group Stage,Week 2,Cloud9,LEVIATÁN,Split,1,1
+459528,2025-03-31,Group Stage,Week 2,Cloud9,LEVIATÁN,Ascent,2,1
+459528,2025-03-31,Group Stage,Week 2,LEVIATÁN,Cloud9,Split,1,0
+459528,2025-03-31,Group Stage,Week 2,LEVIATÁN,Cloud9,Ascent,2,0
+459527,2025-03-31,Group Stage,Week 2,LOUD,2Game Esports,Lotus,1,0
+459527,2025-03-31,Group Stage,Week 2,LOUD,2Game Esports,Pearl,2,0
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Haven,1,0
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Icebox,2,1
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Split,3,1
+459529,2025-04-05,Group Stage,Week 3,Evil Geniuses,Sentinels,Haven,1,0
+459529,2025-04-05,Group Stage,Week 3,Evil Geniuses,Sentinels,Pearl,2,0
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Haven,1,1
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Icebox,2,0
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Split,3,0
+459529,2025-04-05,Group Stage,Week 3,Sentinels,Evil Geniuses,Haven,1,1
+459529,2025-04-05,Group Stage,Week 3,Sentinels,Evil Geniuses,Pearl,2,1
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Icebox,1,0
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Ascent,2,1
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Pearl,3,0
+459532,2025-04-06,Group Stage,Week 3,G2 Esports,NRG,Lotus,1,1
+459532,2025-04-06,Group Stage,Week 3,G2 Esports,NRG,Ascent,2,1
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Icebox,1,1
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Ascent,2,0
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Pearl,3,1
+459532,2025-04-06,Group Stage,Week 3,NRG,G2 Esports,Lotus,1,0
+459532,2025-04-06,Group Stage,Week 3,NRG,G2 Esports,Ascent,2,0
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Pearl,1,1
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Lotus,2,0
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Haven,3,0
+459533,2025-04-07,Group Stage,Week 3,FURIA,LEVIATÁN,Ascent,1,0
+459533,2025-04-07,Group Stage,Week 3,FURIA,LEVIATÁN,Pearl,2,0
+459533,2025-04-07,Group Stage,Week 3,LEVIATÁN,FURIA,Ascent,1,1
+459533,2025-04-07,Group Stage,Week 3,LEVIATÁN,FURIA,Pearl,2,1
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Pearl,1,0
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Lotus,2,1
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Haven,3,1
+459535,2025-04-12,Group Stage,Week 4,100 Thieves,2Game Esports,Ascent,1,1
+459535,2025-04-12,Group Stage,Week 4,100 Thieves,2Game Esports,Icebox,2,1
+459535,2025-04-12,Group Stage,Week 4,2Game Esports,100 Thieves,Ascent,1,0
+459535,2025-04-12,Group Stage,Week 4,2Game Esports,100 Thieves,Icebox,2,0
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Lotus,1,1
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Fracture,2,0
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Haven,3,1
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Lotus,1,0
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Fracture,2,1
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Haven,3,0
+459537,2025-04-13,Group Stage,Week 4,Cloud9,FURIA,Lotus,1,1
+459537,2025-04-13,Group Stage,Week 4,Cloud9,FURIA,Pearl,2,1
+459537,2025-04-13,Group Stage,Week 4,FURIA,Cloud9,Lotus,1,0
+459537,2025-04-13,Group Stage,Week 4,FURIA,Cloud9,Pearl,2,0
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Split,1,0
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Lotus,2,1
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Haven,3,0
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Split,1,1
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Lotus,2,0
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Haven,3,1
+459539,2025-04-14,Group Stage,Week 4,Evil Geniuses,KRÜ Esports,Lotus,1,1
+459539,2025-04-14,Group Stage,Week 4,Evil Geniuses,KRÜ Esports,Pearl,2,1
+459539,2025-04-14,Group Stage,Week 4,KRÜ Esports,Evil Geniuses,Lotus,1,0
+459539,2025-04-14,Group Stage,Week 4,KRÜ Esports,Evil Geniuses,Pearl,2,0
+459540,2025-04-14,Group Stage,Week 4,MIBR,NRG,Haven,1,1
+459540,2025-04-14,Group Stage,Week 4,MIBR,NRG,Icebox,2,1
+459540,2025-04-14,Group Stage,Week 4,NRG,MIBR,Haven,1,0
+459540,2025-04-14,Group Stage,Week 4,NRG,MIBR,Icebox,2,0
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Icebox,1,0
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Haven,2,1
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Pearl,3,0
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Icebox,1,0
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Ascent,2,1
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Split,3,0
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Icebox,1,1
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Haven,2,0
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Pearl,3,1
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Icebox,1,1
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Ascent,2,0
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Split,3,1
+459544,2025-04-20,Group Stage,Week 5,100 Thieves,KRÜ Esports,Fracture,1,0
+459544,2025-04-20,Group Stage,Week 5,100 Thieves,KRÜ Esports,Icebox,2,0
+459543,2025-04-20,Group Stage,Week 5,2Game Esports,Sentinels,Haven,1,0
+459543,2025-04-20,Group Stage,Week 5,2Game Esports,Sentinels,Pearl,2,0
+459544,2025-04-20,Group Stage,Week 5,KRÜ Esports,100 Thieves,Fracture,1,1
+459544,2025-04-20,Group Stage,Week 5,KRÜ Esports,100 Thieves,Icebox,2,1
+459543,2025-04-20,Group Stage,Week 5,Sentinels,2Game Esports,Haven,1,1
+459543,2025-04-20,Group Stage,Week 5,Sentinels,2Game Esports,Pearl,2,1
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Lotus,1,0
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Pearl,2,1
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Split,3,1
+459546,2025-04-21,Group Stage,Week 5,LEVIATÁN,NRG,Fracture,1,0
+459546,2025-04-21,Group Stage,Week 5,LEVIATÁN,NRG,Icebox,2,0
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Lotus,1,1
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Pearl,2,0
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Split,3,0
+459546,2025-04-21,Group Stage,Week 5,NRG,LEVIATÁN,Fracture,1,1
+459546,2025-04-21,Group Stage,Week 5,NRG,LEVIATÁN,Icebox,2,1
+475897,2025-04-25,Playoffs,Upper Round 1,100 Thieves,MIBR,Split,1,0
+475897,2025-04-25,Playoffs,Upper Round 1,100 Thieves,MIBR,Icebox,2,0
+475898,2025-04-25,Playoffs,Upper Round 1,Cloud9,Sentinels,Ascent,1,0
+475898,2025-04-25,Playoffs,Upper Round 1,Cloud9,Sentinels,Pearl,2,0
+475897,2025-04-25,Playoffs,Upper Round 1,MIBR,100 Thieves,Split,1,1
+475897,2025-04-25,Playoffs,Upper Round 1,MIBR,100 Thieves,Icebox,2,1
+475898,2025-04-25,Playoffs,Upper Round 1,Sentinels,Cloud9,Ascent,1,1
+475898,2025-04-25,Playoffs,Upper Round 1,Sentinels,Cloud9,Pearl,2,1
+475903,2025-04-26,Playoffs,Lower Round 1,100 Thieves,NRG,Fracture,1,1
+475903,2025-04-26,Playoffs,Lower Round 1,100 Thieves,NRG,Haven,2,1
+475904,2025-04-26,Playoffs,Lower Round 1,Cloud9,Evil Geniuses,Fracture,1,0
+475904,2025-04-26,Playoffs,Lower Round 1,Cloud9,Evil Geniuses,Icebox,2,0
+475904,2025-04-26,Playoffs,Lower Round 1,Evil Geniuses,Cloud9,Fracture,1,1
+475904,2025-04-26,Playoffs,Lower Round 1,Evil Geniuses,Cloud9,Icebox,2,1
+475903,2025-04-26,Playoffs,Lower Round 1,NRG,100 Thieves,Fracture,1,0
+475903,2025-04-26,Playoffs,Lower Round 1,NRG,100 Thieves,Haven,2,0
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Split,1,1
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Icebox,2,0
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Ascent,3,0
+475899,2025-04-27,Playoffs,Upper Semifinals,KRÜ Esports,MIBR,Lotus,1,0
+475899,2025-04-27,Playoffs,Upper Semifinals,KRÜ Esports,MIBR,Icebox,2,0
+475899,2025-04-27,Playoffs,Upper Semifinals,MIBR,KRÜ Esports,Lotus,1,1
+475899,2025-04-27,Playoffs,Upper Semifinals,MIBR,KRÜ Esports,Icebox,2,1
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Split,1,0
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Icebox,2,1
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Ascent,3,1
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Haven,1,0
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Split,2,1
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Pearl,3,0
+475906,2025-04-28,Playoffs,Lower Round 2,Evil Geniuses,KRÜ Esports,Lotus,1,1
+475906,2025-04-28,Playoffs,Lower Round 2,Evil Geniuses,KRÜ Esports,Icebox,2,1
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Haven,1,1
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Split,2,0
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Pearl,3,1
+475906,2025-04-28,Playoffs,Lower Round 2,KRÜ Esports,Evil Geniuses,Lotus,1,0
+475906,2025-04-28,Playoffs,Lower Round 2,KRÜ Esports,Evil Geniuses,Icebox,2,0
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Lotus,1,1
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Split,2,0
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Pearl,3,0
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Lotus,1,0
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Split,2,1
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Pearl,3,1
+475901,2025-05-03,Playoffs,Upper Final,MIBR,Sentinels,Lotus,1,0
+475901,2025-05-03,Playoffs,Upper Final,MIBR,Sentinels,Split,2,0
+475901,2025-05-03,Playoffs,Upper Final,Sentinels,MIBR,Lotus,1,1
+475901,2025-05-03,Playoffs,Upper Final,Sentinels,MIBR,Split,2,1
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Haven,1,0
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Lotus,2,1
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Split,3,1
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Ascent,4,1
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Haven,1,1
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Lotus,2,0
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Split,3,0
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Ascent,4,0
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Haven,1,1
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Split,2,1
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Pearl,3,0
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Ascent,4,1
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Haven,1,0
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Split,2,0
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Pearl,3,1
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Ascent,4,0

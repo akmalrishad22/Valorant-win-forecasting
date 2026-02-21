@@ -1,0 +1,1697 @@
+match_id,match_date,stage,phase,team,opponent,map_name,map_order,win,team_wr,team_map_wr,recent_form,opp_wr,opp_map_wr,h2h_games,h2h_win_diff,overall_wr_diff,map_wr_diff
+450047,2025-03-13,Group Stage,Week 1,Bilibili Gaming,Xi Lai Gaming,Pearl,1,0,,,,,,0,,,
+450047,2025-03-13,Group Stage,Week 1,Bilibili Gaming,Xi Lai Gaming,Icebox,2,1,,,,,,1,0.0,,
+450047,2025-03-13,Group Stage,Week 1,Bilibili Gaming,Xi Lai Gaming,Fracture,3,1,,,0.5,,,2,1.0,,
+450047,2025-03-13,Group Stage,Week 1,Xi Lai Gaming,Bilibili Gaming,Pearl,1,1,,,,,,0,,,
+450047,2025-03-13,Group Stage,Week 1,Xi Lai Gaming,Bilibili Gaming,Icebox,2,0,,,,,,1,1.0,,
+450047,2025-03-13,Group Stage,Week 1,Xi Lai Gaming,Bilibili Gaming,Fracture,3,0,,,0.5,,,2,1.0,,
+450048,2025-03-14,Group Stage,Week 1,All Gamers,Trace Esports,Pearl,1,0,,,,,,0,,,
+450048,2025-03-14,Group Stage,Week 1,All Gamers,Trace Esports,Lotus,2,1,,,,,,1,0.0,,
+450048,2025-03-14,Group Stage,Week 1,All Gamers,Trace Esports,Split,3,0,,,0.5,,,2,1.0,,
+450048,2025-03-14,Group Stage,Week 1,Trace Esports,All Gamers,Pearl,1,1,,,,,,0,,,
+450048,2025-03-14,Group Stage,Week 1,Trace Esports,All Gamers,Lotus,2,0,,,,,,1,1.0,,
+450048,2025-03-14,Group Stage,Week 1,Trace Esports,All Gamers,Split,3,1,,,0.5,,,2,1.0,,
+450049,2025-03-15,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Fracture,1,1,,,,,,0,,,
+450049,2025-03-15,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Lotus,2,1,,,,,,1,1.0,,
+450050,2025-03-15,Group Stage,Week 1,EDward Gaming,TYLOO,Fracture,1,1,,,,,,0,,,
+450050,2025-03-15,Group Stage,Week 1,EDward Gaming,TYLOO,Haven,2,1,,,,,,1,1.0,,
+450049,2025-03-15,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Fracture,1,0,,,,,,0,,,
+450049,2025-03-15,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Lotus,2,0,,,,,,1,0.0,,
+450050,2025-03-15,Group Stage,Week 1,TYLOO,EDward Gaming,Fracture,1,0,,,,,,0,,,
+450050,2025-03-15,Group Stage,Week 1,TYLOO,EDward Gaming,Haven,2,0,,,,,,1,0.0,,
+450052,2025-03-16,Group Stage,Week 1,FunPlus Phoenix,Titan Esports Club,Icebox,1,1,,,,,,0,,,
+450052,2025-03-16,Group Stage,Week 1,FunPlus Phoenix,Titan Esports Club,Haven,2,1,,,,,,1,1.0,,
+450051,2025-03-16,Group Stage,Week 1,JDG Esports,Wolves Esports,Pearl,1,0,,,,,,0,,,
+450051,2025-03-16,Group Stage,Week 1,JDG Esports,Wolves Esports,Haven,2,0,,,,,,1,0.0,,
+450052,2025-03-16,Group Stage,Week 1,Titan Esports Club,FunPlus Phoenix,Icebox,1,0,,,,,,0,,,
+450052,2025-03-16,Group Stage,Week 1,Titan Esports Club,FunPlus Phoenix,Haven,2,0,,,,,,1,0.0,,
+450051,2025-03-16,Group Stage,Week 1,Wolves Esports,JDG Esports,Pearl,1,1,,,,,,0,,,
+450051,2025-03-16,Group Stage,Week 1,Wolves Esports,JDG Esports,Haven,2,1,,,,,,1,1.0,,
+450053,2025-03-20,Group Stage,Week 2,EDward Gaming,Nova Esports,Ascent,1,0,,,1.0,0.6666666666666666,,0,,,
+450053,2025-03-20,Group Stage,Week 2,EDward Gaming,Nova Esports,Fracture,2,0,0.6666666666666666,,0.6666666666666666,,,1,0.0,,
+450053,2025-03-20,Group Stage,Week 2,Nova Esports,EDward Gaming,Ascent,1,1,,,0.0,0.3333333333333333,,0,,,
+450053,2025-03-20,Group Stage,Week 2,Nova Esports,EDward Gaming,Fracture,2,1,0.3333333333333333,,0.3333333333333333,,,1,1.0,,
+450054,2025-03-21,Group Stage,Week 2,FunPlus Phoenix,TYLOO,Pearl,1,1,,,1.0,1.0,,0,,,
+450054,2025-03-21,Group Stage,Week 2,FunPlus Phoenix,TYLOO,Icebox,2,0,1.0,,1.0,0.75,,1,1.0,0.25,
+450054,2025-03-21,Group Stage,Week 2,FunPlus Phoenix,TYLOO,Haven,3,1,0.75,,0.75,,,2,1.0,,
+450054,2025-03-21,Group Stage,Week 2,TYLOO,FunPlus Phoenix,Pearl,1,0,,,0.0,0.0,,0,,,
+450054,2025-03-21,Group Stage,Week 2,TYLOO,FunPlus Phoenix,Icebox,2,1,0.0,,0.0,0.25,,1,0.0,-0.25,
+450054,2025-03-21,Group Stage,Week 2,TYLOO,FunPlus Phoenix,Haven,3,0,0.25,,0.25,,,2,1.0,,
+450055,2025-03-22,Group Stage,Week 2,All Gamers,Xi Lai Gaming,Fracture,1,0,0.3333333333333333,,0.3333333333333333,0.25,,0,,0.08333333333333331,
+450055,2025-03-22,Group Stage,Week 2,All Gamers,Xi Lai Gaming,Lotus,2,0,0.25,,0.25,0.3333333333333333,,1,0.0,-0.08333333333333331,
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Lotus,1,0,,,,,,0,,,
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Fracture,2,1,,,,,,1,0.0,,
+459517,2025-03-22,Group Stage,Week 1,Cloud9,NRG,Pearl,3,1,,,0.5,,,2,1.0,,
+458805,2025-03-22,Group Stage,Week 1,DetonatioN FocusMe,Global Esports,Lotus,1,0,,,,,,0,,,
+458805,2025-03-22,Group Stage,Week 1,DetonatioN FocusMe,Global Esports,Pearl,2,0,,,,,,1,0.0,,
+458805,2025-03-22,Group Stage,Week 1,Global Esports,DetonatioN FocusMe,Lotus,1,1,,,,,,0,,,
+458805,2025-03-22,Group Stage,Week 1,Global Esports,DetonatioN FocusMe,Pearl,2,1,,,,,,1,1.0,,
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Fracture,1,0,,,,,,0,,,
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Haven,2,1,,,,,,1,0.0,,
+459518,2025-03-22,Group Stage,Week 1,KRÜ Esports,LOUD,Split,3,1,,,0.5,,,2,1.0,,
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Fracture,1,1,,,,,,0,,,
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Haven,2,0,,,,,,1,1.0,,
+459518,2025-03-22,Group Stage,Week 1,LOUD,KRÜ Esports,Split,3,0,,,0.5,,,2,1.0,,
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Lotus,1,1,,,,,,0,,,
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Fracture,2,0,,,,,,1,1.0,,
+459517,2025-03-22,Group Stage,Week 1,NRG,Cloud9,Pearl,3,0,,,0.5,,,2,1.0,,
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Fracture,1,1,,,,,,0,,,
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Split,2,0,,,,,,1,1.0,,
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Haven,3,1,,,0.5,,,2,1.0,,
+450056,2025-03-22,Group Stage,Week 2,Trace Esports,Wolves Esports,Fracture,1,0,0.6666666666666666,,0.6666666666666666,0.5,,0,,0.16666666666666663,
+450056,2025-03-22,Group Stage,Week 2,Trace Esports,Wolves Esports,Pearl,2,0,0.5,,0.5,,,1,0.0,,
+450056,2025-03-22,Group Stage,Week 2,Wolves Esports,Trace Esports,Fracture,1,1,,,1.0,1.0,,0,,,
+450056,2025-03-22,Group Stage,Week 2,Wolves Esports,Trace Esports,Pearl,2,1,1.0,,1.0,,,1,1.0,,
+450055,2025-03-22,Group Stage,Week 2,Xi Lai Gaming,All Gamers,Fracture,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+450055,2025-03-22,Group Stage,Week 2,Xi Lai Gaming,All Gamers,Lotus,2,1,0.5,,0.5,,,1,1.0,,
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Fracture,1,0,,,,,,0,,,
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Split,2,1,,,,,,1,0.0,,
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Haven,3,0,,,0.5,,,2,1.0,,
+450058,2025-03-23,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Pearl,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+450058,2025-03-23,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Icebox,2,0,0.75,,0.75,0.6,,1,1.0,0.15000000000000002,
+450058,2025-03-23,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Fracture,3,1,0.6,,0.6,,,2,1.0,,
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Haven,1,1,,,,,,0,,,
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Icebox,2,0,,,,,,1,1.0,,
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Lotus,3,1,,,0.5,,,2,1.0,,
+450057,2025-03-23,Group Stage,Week 2,Dragon Ranger Gaming,Titan Esports Club,Lotus,1,1,,,1.0,1.0,,0,,,
+450057,2025-03-23,Group Stage,Week 2,Dragon Ranger Gaming,Titan Esports Club,Fracture,2,0,1.0,,1.0,0.75,,1,1.0,0.25,
+450057,2025-03-23,Group Stage,Week 2,Dragon Ranger Gaming,Titan Esports Club,Icebox,3,0,0.75,,0.75,,,2,1.0,,
+459519,2025-03-23,Group Stage,Week 1,FURIA,G2 Esports,Lotus,1,0,,,,,,0,,,
+459519,2025-03-23,Group Stage,Week 1,FURIA,G2 Esports,Ascent,2,0,,,,,,1,0.0,,
+459519,2025-03-23,Group Stage,Week 1,G2 Esports,FURIA,Lotus,1,1,,,,,,0,,,
+459519,2025-03-23,Group Stage,Week 1,G2 Esports,FURIA,Ascent,2,1,,,,,,1,1.0,,
+450058,2025-03-23,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Pearl,1,0,,,0.0,0.0,,0,,,
+450058,2025-03-23,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Icebox,2,1,0.0,,0.0,0.25,,1,0.0,-0.25,
+450058,2025-03-23,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Fracture,3,0,0.25,,0.25,,,2,1.0,,
+459520,2025-03-23,Group Stage,Week 1,LEVIATÁN,MIBR,Split,1,0,,,,,,0,,,
+459520,2025-03-23,Group Stage,Week 1,LEVIATÁN,MIBR,Icebox,2,0,,,,,,1,0.0,,
+459520,2025-03-23,Group Stage,Week 1,MIBR,LEVIATÁN,Split,1,1,,,,,,0,,,
+459520,2025-03-23,Group Stage,Week 1,MIBR,LEVIATÁN,Icebox,2,1,,,,,,1,1.0,,
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Haven,1,0,,,,,,0,,,
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Icebox,2,1,,,,,,1,0.0,,
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Lotus,3,0,,,0.5,,,2,1.0,,
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Pearl,1,0,,,,,,0,,,
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Fracture,2,1,,,,,,1,0.0,,
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Haven,3,1,,,0.5,,,2,1.0,,
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Pearl,1,1,,,,,,0,,,
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Fracture,2,0,,,,,,1,1.0,,
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Haven,3,0,,,0.5,,,2,1.0,,
+450057,2025-03-23,Group Stage,Week 2,Titan Esports Club,Dragon Ranger Gaming,Lotus,1,0,,,0.0,0.0,,0,,,
+450057,2025-03-23,Group Stage,Week 2,Titan Esports Club,Dragon Ranger Gaming,Fracture,2,1,0.0,,0.0,0.25,,1,0.0,-0.25,
+450057,2025-03-23,Group Stage,Week 2,Titan Esports Club,Dragon Ranger Gaming,Icebox,3,1,0.25,,0.25,,,2,1.0,,
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Pearl,1,0,,,,,,0,,,
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Haven,2,1,,,,,,1,0.0,,
+459522,2025-03-24,Group Stage,Week 1,100 Thieves,Sentinels,Split,3,0,,,0.5,,,2,1.0,,
+459521,2025-03-24,Group Stage,Week 1,2Game Esports,Evil Geniuses,Haven,1,0,,,,,,0,,,
+459521,2025-03-24,Group Stage,Week 1,2Game Esports,Evil Geniuses,Lotus,2,0,,,,,,1,0.0,,
+458809,2025-03-24,Group Stage,Week 1,BOOM Esports,Gen.G,Ascent,1,1,,,,,,0,,,
+458809,2025-03-24,Group Stage,Week 1,BOOM Esports,Gen.G,Haven,2,1,,,,,,1,1.0,,
+459521,2025-03-24,Group Stage,Week 1,Evil Geniuses,2Game Esports,Haven,1,1,,,,,,0,,,
+459521,2025-03-24,Group Stage,Week 1,Evil Geniuses,2Game Esports,Lotus,2,1,,,,,,1,1.0,,
+458809,2025-03-24,Group Stage,Week 1,Gen.G,BOOM Esports,Ascent,1,0,,,,,,0,,,
+458809,2025-03-24,Group Stage,Week 1,Gen.G,BOOM Esports,Haven,2,0,,,,,,1,0.0,,
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Ascent,1,0,,,,,,0,,,
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Split,2,1,,,,,,1,0.0,,
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Pearl,3,1,,,0.5,,,2,1.0,,
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Ascent,1,1,,,,,,0,,,
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Split,2,0,,,,,,1,1.0,,
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Pearl,3,0,,,0.5,,,2,1.0,,
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Pearl,1,1,,,,,,0,,,
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Haven,2,0,,,,,,1,1.0,,
+459522,2025-03-24,Group Stage,Week 1,Sentinels,100 Thieves,Split,3,1,,,0.5,,,2,1.0,,
+459826,2025-03-26,Group Stage,Week 1,GIANTX,Team Vitality,Split,1,0,,,,,,0,,,
+459826,2025-03-26,Group Stage,Week 1,GIANTX,Team Vitality,Lotus,2,0,,,,,,1,0.0,,
+459826,2025-03-26,Group Stage,Week 1,Team Vitality,GIANTX,Split,1,1,,,,,,0,,,
+459826,2025-03-26,Group Stage,Week 1,Team Vitality,GIANTX,Lotus,2,1,,,,,,1,1.0,,
+459828,2025-03-27,Group Stage,Week 1,Apeks,Team Heretics,Ascent,1,1,,,,,,0,,,
+459828,2025-03-27,Group Stage,Week 1,Apeks,Team Heretics,Split,2,0,,,,,,1,1.0,,
+459828,2025-03-27,Group Stage,Week 1,Apeks,Team Heretics,Icebox,3,0,,,0.5,,,2,1.0,,
+459827,2025-03-27,Group Stage,Week 1,BBL Esports,Karmine Corp,Icebox,1,0,,,,,,0,,,
+459827,2025-03-27,Group Stage,Week 1,BBL Esports,Karmine Corp,Pearl,2,1,,,,,,1,0.0,,
+459827,2025-03-27,Group Stage,Week 1,BBL Esports,Karmine Corp,Fracture,3,1,,,0.5,,,2,1.0,,
+450059,2025-03-27,Group Stage,Week 3,JDG Esports,Trace Esports,Lotus,1,0,0.2,,0.2,0.16666666666666666,,0,,0.033333333333333354,
+450059,2025-03-27,Group Stage,Week 3,JDG Esports,Trace Esports,Haven,2,0,0.16666666666666666,,0.2,0.4,,1,0.0,-0.23333333333333336,
+459827,2025-03-27,Group Stage,Week 1,Karmine Corp,BBL Esports,Icebox,1,1,,,,,,0,,,
+459827,2025-03-27,Group Stage,Week 1,Karmine Corp,BBL Esports,Pearl,2,0,,,,,,1,1.0,,
+459827,2025-03-27,Group Stage,Week 1,Karmine Corp,BBL Esports,Fracture,3,0,,,0.5,,,2,1.0,,
+459828,2025-03-27,Group Stage,Week 1,Team Heretics,Apeks,Ascent,1,0,,,,,,0,,,
+459828,2025-03-27,Group Stage,Week 1,Team Heretics,Apeks,Split,2,1,,,,,,1,0.0,,
+459828,2025-03-27,Group Stage,Week 1,Team Heretics,Apeks,Icebox,3,1,,,0.5,,,2,1.0,,
+450059,2025-03-27,Group Stage,Week 3,Trace Esports,JDG Esports,Lotus,1,1,0.4,,0.4,0.5,,0,,-0.09999999999999998,
+450059,2025-03-27,Group Stage,Week 3,Trace Esports,JDG Esports,Haven,2,1,0.5,,0.4,,,1,1.0,,
+459830,2025-03-28,Group Stage,Week 1,FNATIC,Natus Vincere,Split,1,1,,,,,,0,,,
+459830,2025-03-28,Group Stage,Week 1,FNATIC,Natus Vincere,Fracture,2,1,,,,,,1,1.0,,
+459829,2025-03-28,Group Stage,Week 1,FUT Esports,KOI,Pearl,1,1,,,,,,0,,,
+459829,2025-03-28,Group Stage,Week 1,FUT Esports,KOI,Lotus,2,1,,,,,,1,1.0,,
+459829,2025-03-28,Group Stage,Week 1,KOI,FUT Esports,Pearl,1,0,,,,,,0,,,
+459829,2025-03-28,Group Stage,Week 1,KOI,FUT Esports,Lotus,2,0,,,,,,1,0.0,,
+459830,2025-03-28,Group Stage,Week 1,Natus Vincere,FNATIC,Split,1,0,,,,,,0,,,
+459830,2025-03-28,Group Stage,Week 1,Natus Vincere,FNATIC,Fracture,2,0,,,,,,1,0.0,,
+450060,2025-03-28,Group Stage,Week 3,Wolves Esports,Xi Lai Gaming,Fracture,1,0,1.0,,1.0,0.8,,0,,0.19999999999999996,
+450060,2025-03-28,Group Stage,Week 3,Wolves Esports,Xi Lai Gaming,Icebox,2,0,0.8,,0.8,0.6,0.5,1,0.0,0.20000000000000007,
+450060,2025-03-28,Group Stage,Week 3,Xi Lai Gaming,Wolves Esports,Fracture,1,1,0.6,0.5,0.6,0.6666666666666666,,0,,-0.06666666666666665,
+450060,2025-03-28,Group Stage,Week 3,Xi Lai Gaming,Wolves Esports,Icebox,2,1,0.6666666666666666,,0.6,,,1,1.0,,
+450062,2025-03-29,Group Stage,Week 3,Dragon Ranger Gaming,EDward Gaming,Icebox,1,0,0.6,,0.6,0.5,,0,,0.09999999999999998,
+450062,2025-03-29,Group Stage,Week 3,Dragon Ranger Gaming,EDward Gaming,Ascent,2,1,0.5,,0.4,0.5714285714285714,,1,0.0,-0.0714285714285714,
+450062,2025-03-29,Group Stage,Week 3,Dragon Ranger Gaming,EDward Gaming,Pearl,3,0,0.5714285714285714,,0.4,0.5,,2,1.0,0.0714285714285714,
+450062,2025-03-29,Group Stage,Week 3,EDward Gaming,Dragon Ranger Gaming,Icebox,1,1,0.5,,0.5,0.6,,0,,-0.09999999999999998,
+450062,2025-03-29,Group Stage,Week 3,EDward Gaming,Dragon Ranger Gaming,Ascent,2,0,0.6,,0.6,0.5,,1,1.0,0.09999999999999998,
+450062,2025-03-29,Group Stage,Week 3,EDward Gaming,Dragon Ranger Gaming,Pearl,3,1,0.5,,0.4,,,2,1.0,,
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Lotus,1,1,,,0.0,0.3333333333333333,,0,,,
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Pearl,2,0,0.3333333333333333,,0.3333333333333333,0.25,,1,1.0,0.08333333333333331,
+459523,2025-03-29,Group Stage,Week 2,FURIA,NRG,Fracture,3,0,0.25,,0.25,0.3333333333333333,,2,1.0,-0.08333333333333331,
+459831,2025-03-29,Group Stage,Week 1,Gentle Mates,Team Liquid,Split,1,0,,,,,,0,,,
+459831,2025-03-29,Group Stage,Week 1,Gentle Mates,Team Liquid,Haven,2,1,,,,,,1,0.0,,
+459831,2025-03-29,Group Stage,Week 1,Gentle Mates,Team Liquid,Icebox,3,1,,,0.5,,,2,1.0,,
+459524,2025-03-29,Group Stage,Week 2,KRÜ Esports,Sentinels,Lotus,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+459524,2025-03-29,Group Stage,Week 2,KRÜ Esports,Sentinels,Icebox,2,1,0.75,,0.75,0.6666666666666666,,1,1.0,0.08333333333333337,
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Lotus,1,0,0.3333333333333333,,0.3333333333333333,0.25,,0,,0.08333333333333331,
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Pearl,2,1,0.25,,0.25,0.4,,1,0.0,-0.15000000000000002,
+459523,2025-03-29,Group Stage,Week 2,NRG,FURIA,Fracture,3,1,0.4,,0.4,,,2,1.0,,
+458812,2025-03-29,Group Stage,Week 2,Nongshim RedForce,T1,Icebox,1,0,0.6666666666666666,,0.6666666666666666,0.5,,0,,0.16666666666666663,
+458812,2025-03-29,Group Stage,Week 2,Nongshim RedForce,T1,Split,2,0,0.5,,0.5,0.6666666666666666,,1,0.0,-0.16666666666666663,
+459524,2025-03-29,Group Stage,Week 2,Sentinels,KRÜ Esports,Lotus,1,0,0.6666666666666666,,0.6666666666666666,0.5,,0,,0.16666666666666663,
+459524,2025-03-29,Group Stage,Week 2,Sentinels,KRÜ Esports,Icebox,2,0,0.5,,0.5,,,1,0.0,,
+458812,2025-03-29,Group Stage,Week 2,T1,Nongshim RedForce,Icebox,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+458812,2025-03-29,Group Stage,Week 2,T1,Nongshim RedForce,Split,2,1,0.75,,0.75,,,1,1.0,,
+450061,2025-03-29,Group Stage,Week 3,TYLOO,Titan Esports Club,Fracture,1,1,0.2,,0.2,0.3333333333333333,,0,,-0.1333333333333333,
+450061,2025-03-29,Group Stage,Week 3,TYLOO,Titan Esports Club,Icebox,2,0,0.3333333333333333,,0.4,0.2857142857142857,,1,1.0,0.047619047619047616,
+450061,2025-03-29,Group Stage,Week 3,TYLOO,Titan Esports Club,Split,3,0,0.2857142857142857,,0.4,0.4,,2,1.0,-0.11428571428571432,
+459831,2025-03-29,Group Stage,Week 1,Team Liquid,Gentle Mates,Split,1,1,,,,,,0,,,
+459831,2025-03-29,Group Stage,Week 1,Team Liquid,Gentle Mates,Haven,2,0,,,,,,1,1.0,,
+459831,2025-03-29,Group Stage,Week 1,Team Liquid,Gentle Mates,Icebox,3,0,,,0.5,,,2,1.0,,
+458811,2025-03-29,Group Stage,Week 2,Team Secret,ZETA DIVISION,Lotus,1,0,0.3333333333333333,,0.3333333333333333,0.25,,0,,0.08333333333333331,
+458811,2025-03-29,Group Stage,Week 2,Team Secret,ZETA DIVISION,Icebox,2,0,0.25,,0.25,0.3333333333333333,,1,0.0,-0.08333333333333331,
+450061,2025-03-29,Group Stage,Week 3,Titan Esports Club,TYLOO,Fracture,1,0,0.4,,0.4,0.3333333333333333,0.5,0,,0.06666666666666671,
+450061,2025-03-29,Group Stage,Week 3,Titan Esports Club,TYLOO,Icebox,2,1,0.3333333333333333,0.5,0.4,0.42857142857142855,,1,0.0,-0.09523809523809523,
+450061,2025-03-29,Group Stage,Week 3,Titan Esports Club,TYLOO,Split,3,1,0.42857142857142855,,0.6,,,2,1.0,,
+458811,2025-03-29,Group Stage,Week 2,ZETA DIVISION,Team Secret,Lotus,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+458811,2025-03-29,Group Stage,Week 2,ZETA DIVISION,Team Secret,Icebox,2,1,0.5,,0.5,,,1,1.0,,
+459525,2025-03-30,Group Stage,Week 2,100 Thieves,Evil Geniuses,Fracture,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+459525,2025-03-30,Group Stage,Week 2,100 Thieves,Evil Geniuses,Haven,2,1,0.5,,0.5,,,1,1.0,,
+450064,2025-03-30,Group Stage,Week 3,All Gamers,Bilibili Gaming,Pearl,1,0,0.2,,0.2,0.16666666666666666,,0,,0.033333333333333354,
+450064,2025-03-30,Group Stage,Week 3,All Gamers,Bilibili Gaming,Fracture,2,0,0.16666666666666666,,0.2,0.6666666666666666,0.5,1,0.0,-0.5,
+450064,2025-03-30,Group Stage,Week 3,Bilibili Gaming,All Gamers,Pearl,1,1,0.6666666666666666,0.5,0.8,0.7142857142857143,1.0,0,,-0.04761904761904767,-0.5
+450064,2025-03-30,Group Stage,Week 3,Bilibili Gaming,All Gamers,Fracture,2,1,0.7142857142857143,1.0,0.8,,,1,1.0,,
+458814,2025-03-30,Group Stage,Week 2,DRX,DetonatioN FocusMe,Lotus,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+458814,2025-03-30,Group Stage,Week 2,DRX,DetonatioN FocusMe,Ascent,2,1,0.75,,0.75,,,1,1.0,,
+458814,2025-03-30,Group Stage,Week 2,DetonatioN FocusMe,DRX,Lotus,1,0,,,0.0,0.0,,0,,,
+458814,2025-03-30,Group Stage,Week 2,DetonatioN FocusMe,DRX,Ascent,2,0,0.0,,0.0,,,1,0.0,,
+459525,2025-03-30,Group Stage,Week 2,Evil Geniuses,100 Thieves,Fracture,1,0,,,1.0,0.6666666666666666,,0,,,
+459525,2025-03-30,Group Stage,Week 2,Evil Geniuses,100 Thieves,Haven,2,0,0.6666666666666666,,0.6666666666666666,,,1,0.0,,
+450063,2025-03-30,Group Stage,Week 3,FunPlus Phoenix,Nova Esports,Icebox,1,0,0.8,0.5,0.8,0.6666666666666666,,0,,0.13333333333333341,
+450063,2025-03-30,Group Stage,Week 3,FunPlus Phoenix,Nova Esports,Split,2,0,0.6666666666666666,,0.6,0.5,,1,0.0,0.16666666666666663,
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Pearl,1,0,,,1.0,0.6666666666666666,,0,,,
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Haven,2,1,0.6666666666666666,,0.6666666666666666,0.75,,1,0.0,-0.08333333333333337,
+459526,2025-03-30,Group Stage,Week 2,G2 Esports,MIBR,Ascent,3,1,0.75,,0.75,,,2,1.0,,
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Lotus,1,1,,,0.0,0.3333333333333333,,0,,,
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Fracture,2,0,0.3333333333333333,,0.3333333333333333,0.25,,1,1.0,0.08333333333333331,
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Haven,3,1,0.25,,0.25,0.3333333333333333,,2,1.0,-0.08333333333333331,
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Pearl,1,1,,,1.0,1.0,,0,,,
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Haven,2,0,1.0,,1.0,0.75,,1,1.0,0.25,
+459526,2025-03-30,Group Stage,Week 2,MIBR,G2 Esports,Ascent,3,0,0.75,,0.75,,,2,1.0,,
+450063,2025-03-30,Group Stage,Week 3,Nova Esports,FunPlus Phoenix,Icebox,1,1,0.5,,0.5,0.6,,0,,-0.09999999999999998,
+450063,2025-03-30,Group Stage,Week 3,Nova Esports,FunPlus Phoenix,Split,2,1,0.6,,0.6,,,1,1.0,,
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Lotus,1,0,0.3333333333333333,,0.3333333333333333,0.25,,0,,0.08333333333333331,
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Fracture,2,1,0.25,,0.25,0.4,,1,0.0,-0.15000000000000002,
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Haven,3,0,0.4,,0.4,,,2,1.0,,
+459527,2025-03-31,Group Stage,Week 2,2Game Esports,LOUD,Lotus,1,1,,,0.0,0.3333333333333333,,0,,,
+459527,2025-03-31,Group Stage,Week 2,2Game Esports,LOUD,Pearl,2,1,0.3333333333333333,,0.3333333333333333,0.3333333333333333,,1,1.0,0.0,
+458816,2025-03-31,Group Stage,Week 2,BOOM Esports,Global Esports,Lotus,1,1,,,1.0,1.0,,0,,,
+458816,2025-03-31,Group Stage,Week 2,BOOM Esports,Global Esports,Haven,2,1,1.0,,1.0,,,1,1.0,,
+459528,2025-03-31,Group Stage,Week 2,Cloud9,LEVIATÁN,Split,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+459528,2025-03-31,Group Stage,Week 2,Cloud9,LEVIATÁN,Ascent,2,1,0.75,,0.75,,,1,1.0,,
+458816,2025-03-31,Group Stage,Week 2,Global Esports,BOOM Esports,Lotus,1,0,,,1.0,0.6666666666666666,,0,,,
+458816,2025-03-31,Group Stage,Week 2,Global Esports,BOOM Esports,Haven,2,0,0.6666666666666666,,0.6666666666666666,,,1,0.0,,
+459528,2025-03-31,Group Stage,Week 2,LEVIATÁN,Cloud9,Split,1,0,,,0.0,0.0,,0,,,
+459528,2025-03-31,Group Stage,Week 2,LEVIATÁN,Cloud9,Ascent,2,0,0.0,,0.0,,,1,0.0,,
+459527,2025-03-31,Group Stage,Week 2,LOUD,2Game Esports,Lotus,1,0,0.3333333333333333,,0.3333333333333333,0.25,,0,,0.08333333333333331,
+459527,2025-03-31,Group Stage,Week 2,LOUD,2Game Esports,Pearl,2,0,0.25,,0.25,,,1,0.0,,
+458815,2025-03-31,Group Stage,Week 2,Rex Regum Qeon,TALON,Lotus,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+458815,2025-03-31,Group Stage,Week 2,Rex Regum Qeon,TALON,Ascent,2,1,0.5,,0.5,0.6666666666666666,,1,1.0,-0.16666666666666663,
+458815,2025-03-31,Group Stage,Week 2,TALON,Rex Regum Qeon,Lotus,1,0,0.6666666666666666,,0.6666666666666666,0.5,,0,,0.16666666666666663,
+458815,2025-03-31,Group Stage,Week 2,TALON,Rex Regum Qeon,Ascent,2,0,0.5,,0.5,,,1,0.0,,
+459832,2025-04-02,Group Stage,Week 2,BBL Esports,Team Liquid,Fracture,1,0,0.6666666666666666,,0.6666666666666666,0.5,,0,,0.16666666666666663,
+459832,2025-04-02,Group Stage,Week 2,BBL Esports,Team Liquid,Haven,2,1,0.5,,0.5,0.6,,1,0.0,-0.09999999999999998,
+459832,2025-04-02,Group Stage,Week 2,BBL Esports,Team Liquid,Ascent,3,0,0.6,,0.6,0.3333333333333333,,2,1.0,0.26666666666666666,
+459832,2025-04-02,Group Stage,Week 2,Team Liquid,BBL Esports,Fracture,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+459832,2025-04-02,Group Stage,Week 2,Team Liquid,BBL Esports,Haven,2,0,0.5,,0.5,0.4,,1,1.0,0.09999999999999998,
+459832,2025-04-02,Group Stage,Week 2,Team Liquid,BBL Esports,Ascent,3,1,0.4,,0.4,,,2,1.0,,
+459833,2025-04-03,Group Stage,Week 2,Apeks,Natus Vincere,Lotus,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+459833,2025-04-03,Group Stage,Week 2,Apeks,Natus Vincere,Haven,2,0,0.5,,0.5,0.4,,1,1.0,0.09999999999999998,
+459833,2025-04-03,Group Stage,Week 2,Apeks,Natus Vincere,Split,3,0,0.4,,0.4,,,2,1.0,,
+450065,2025-04-03,Group Stage,Week 4,Dragon Ranger Gaming,FunPlus Phoenix,Ascent,1,1,0.5,,0.2,0.5555555555555556,,0,,-0.05555555555555558,
+450065,2025-04-03,Group Stage,Week 4,Dragon Ranger Gaming,FunPlus Phoenix,Haven,2,1,0.5555555555555556,,0.4,0.5714285714285714,,1,1.0,-0.015873015873015817,
+459834,2025-04-03,Group Stage,Week 2,FUT Esports,Gentle Mates,Icebox,1,0,,,1.0,0.6666666666666666,,0,,,
+459834,2025-04-03,Group Stage,Week 2,FUT Esports,Gentle Mates,Fracture,2,1,0.6666666666666666,,0.6666666666666666,0.75,,1,0.0,-0.08333333333333337,
+459834,2025-04-03,Group Stage,Week 2,FUT Esports,Gentle Mates,Lotus,3,1,0.75,,0.75,0.6666666666666666,,2,1.0,0.08333333333333337,
+450065,2025-04-03,Group Stage,Week 4,FunPlus Phoenix,Dragon Ranger Gaming,Ascent,1,0,0.5714285714285714,,0.4,0.5,1.0,0,,0.0714285714285714,
+450065,2025-04-03,Group Stage,Week 4,FunPlus Phoenix,Dragon Ranger Gaming,Haven,2,0,0.5,1.0,0.2,,,1,0.0,,
+459834,2025-04-03,Group Stage,Week 2,Gentle Mates,FUT Esports,Icebox,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+459834,2025-04-03,Group Stage,Week 2,Gentle Mates,FUT Esports,Fracture,2,0,0.75,,0.75,0.6,,1,1.0,0.15000000000000002,
+459834,2025-04-03,Group Stage,Week 2,Gentle Mates,FUT Esports,Lotus,3,0,0.6,,0.6,,,2,1.0,,
+459833,2025-04-03,Group Stage,Week 2,Natus Vincere,Apeks,Lotus,1,0,,,0.0,0.0,,0,,,
+459833,2025-04-03,Group Stage,Week 2,Natus Vincere,Apeks,Haven,2,1,0.0,,0.0,0.25,,1,0.0,-0.25,
+459833,2025-04-03,Group Stage,Week 2,Natus Vincere,Apeks,Split,3,1,0.25,,0.25,,,2,1.0,,
+450066,2025-04-04,Group Stage,Week 4,Bilibili Gaming,Wolves Esports,Haven,1,1,0.75,,0.8,0.7777777777777778,,0,,-0.02777777777777779,
+450066,2025-04-04,Group Stage,Week 4,Bilibili Gaming,Wolves Esports,Ascent,2,1,0.7777777777777778,,0.8,0.8,,1,1.0,-0.022222222222222254,
+450066,2025-04-04,Group Stage,Week 4,Bilibili Gaming,Wolves Esports,Lotus,3,0,0.8,,1.0,0.6666666666666666,,2,2.0,0.13333333333333341,
+459836,2025-04-04,Group Stage,Week 2,FNATIC,Team Vitality,Split,1,0,,,1.0,0.6666666666666666,,0,,,
+459836,2025-04-04,Group Stage,Week 2,FNATIC,Team Vitality,Lotus,2,1,0.6666666666666666,,0.6666666666666666,0.75,,1,0.0,-0.08333333333333337,
+459836,2025-04-04,Group Stage,Week 2,FNATIC,Team Vitality,Haven,3,1,0.75,,0.75,,,2,1.0,,
+459835,2025-04-04,Group Stage,Week 2,GIANTX,Team Heretics,Haven,1,0,,,0.0,0.0,,0,,,
+459835,2025-04-04,Group Stage,Week 2,GIANTX,Team Heretics,Split,2,1,0.0,,0.0,0.25,,1,0.0,-0.25,
+459835,2025-04-04,Group Stage,Week 2,GIANTX,Team Heretics,Lotus,3,0,0.25,,0.25,0.6666666666666666,,2,1.0,-0.41666666666666663,
+459835,2025-04-04,Group Stage,Week 2,Team Heretics,GIANTX,Haven,1,1,0.6666666666666666,,0.6666666666666666,0.75,,0,,-0.08333333333333337,
+459835,2025-04-04,Group Stage,Week 2,Team Heretics,GIANTX,Split,2,0,0.75,,0.75,0.6,,1,1.0,0.15000000000000002,
+459835,2025-04-04,Group Stage,Week 2,Team Heretics,GIANTX,Lotus,3,1,0.6,,0.6,,,2,1.0,,
+459836,2025-04-04,Group Stage,Week 2,Team Vitality,FNATIC,Split,1,1,,,1.0,1.0,,0,,,
+459836,2025-04-04,Group Stage,Week 2,Team Vitality,FNATIC,Lotus,2,0,1.0,,1.0,0.75,,1,1.0,0.25,
+459836,2025-04-04,Group Stage,Week 2,Team Vitality,FNATIC,Haven,3,0,0.75,,0.75,,,2,1.0,,
+450066,2025-04-04,Group Stage,Week 4,Wolves Esports,Bilibili Gaming,Haven,1,0,0.6666666666666666,,0.6,0.5714285714285714,,0,,0.09523809523809523,
+450066,2025-04-04,Group Stage,Week 4,Wolves Esports,Bilibili Gaming,Ascent,2,0,0.5714285714285714,,0.4,0.5,,1,0.0,0.0714285714285714,
+450066,2025-04-04,Group Stage,Week 4,Wolves Esports,Bilibili Gaming,Lotus,3,1,0.5,,0.2,,,2,0.0,,
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Haven,1,0,0.6,1.0,0.6,0.5,,0,,0.09999999999999998,
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Icebox,2,1,0.5,,0.6,0.5714285714285714,,1,0.0,-0.0714285714285714,
+459530,2025-04-05,Group Stage,Week 3,100 Thieves,LOUD,Split,3,1,0.5714285714285714,,0.6,0.2,,2,1.0,0.3714285714285714,
+450067,2025-04-05,Group Stage,Week 4,All Gamers,JDG Esports,Split,1,0,0.14285714285714285,,0.0,0.125,0.0,0,,0.01785714285714285,
+450067,2025-04-05,Group Stage,Week 4,All Gamers,JDG Esports,Pearl,2,0,0.125,0.0,0.0,0.14285714285714285,,1,0.0,-0.01785714285714285,
+458817,2025-04-05,Group Stage,Week 3,DetonatioN FocusMe,Gen.G,Lotus,1,0,0.0,0.0,0.0,0.0,,0,,0.0,
+458817,2025-04-05,Group Stage,Week 3,DetonatioN FocusMe,Gen.G,Fracture,2,0,0.0,,0.0,0.4,,1,0.0,-0.4,
+450068,2025-04-05,Group Stage,Week 4,EDward Gaming,Titan Esports Club,Lotus,1,0,0.5714285714285714,,0.4,0.5,,0,,0.0714285714285714,
+450068,2025-04-05,Group Stage,Week 4,EDward Gaming,Titan Esports Club,Icebox,2,1,0.5,,0.4,0.5555555555555556,,1,0.0,-0.05555555555555558,
+450068,2025-04-05,Group Stage,Week 4,EDward Gaming,Titan Esports Club,Haven,3,1,0.5555555555555556,,0.6,0.5,,2,1.0,0.05555555555555558,
+459529,2025-04-05,Group Stage,Week 3,Evil Geniuses,Sentinels,Haven,1,0,0.5,0.5,0.5,0.4,,0,,0.09999999999999998,
+459529,2025-04-05,Group Stage,Week 3,Evil Geniuses,Sentinels,Pearl,2,0,0.4,,0.4,0.4,,1,0.0,0.0,
+458817,2025-04-05,Group Stage,Week 3,Gen.G,DetonatioN FocusMe,Lotus,1,1,0.4,,0.4,0.5,,0,,-0.09999999999999998,
+458817,2025-04-05,Group Stage,Week 3,Gen.G,DetonatioN FocusMe,Fracture,2,1,0.5,,0.6,,,1,1.0,,
+450067,2025-04-05,Group Stage,Week 4,JDG Esports,All Gamers,Split,1,1,0.14285714285714285,,0.2,0.25,0.0,0,,-0.10714285714285715,
+450067,2025-04-05,Group Stage,Week 4,JDG Esports,All Gamers,Pearl,2,1,0.25,0.0,0.4,,,1,1.0,,
+459837,2025-04-05,Group Stage,Week 2,KOI,Karmine Corp,Lotus,1,0,,,0.0,0.0,,0,,,
+459837,2025-04-05,Group Stage,Week 2,KOI,Karmine Corp,Icebox,2,0,0.0,,0.0,0.3333333333333333,,1,0.0,-0.3333333333333333,
+459837,2025-04-05,Group Stage,Week 2,Karmine Corp,KOI,Lotus,1,1,0.3333333333333333,,0.3333333333333333,0.5,,0,,-0.16666666666666669,
+459837,2025-04-05,Group Stage,Week 2,Karmine Corp,KOI,Icebox,2,1,0.5,,0.5,,,1,1.0,,
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Haven,1,1,0.2,,0.2,0.3333333333333333,,0,,-0.1333333333333333,
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Icebox,2,0,0.3333333333333333,,0.2,0.2857142857142857,,1,1.0,0.047619047619047616,
+459530,2025-04-05,Group Stage,Week 3,LOUD,100 Thieves,Split,3,0,0.2857142857142857,,0.2,,,2,1.0,,
+458818,2025-04-05,Group Stage,Week 3,Rex Regum Qeon,ZETA DIVISION,Split,1,1,0.6,,0.6,0.6666666666666666,,0,,-0.06666666666666665,
+458818,2025-04-05,Group Stage,Week 3,Rex Regum Qeon,ZETA DIVISION,Haven,2,1,0.6666666666666666,,0.6,0.6,,1,1.0,0.06666666666666665,
+459529,2025-04-05,Group Stage,Week 3,Sentinels,Evil Geniuses,Haven,1,1,0.4,,0.4,0.5,,0,,-0.09999999999999998,
+459529,2025-04-05,Group Stage,Week 3,Sentinels,Evil Geniuses,Pearl,2,1,0.5,,0.4,,,1,1.0,,
+450068,2025-04-05,Group Stage,Week 4,Titan Esports Club,EDward Gaming,Lotus,1,1,0.5,,0.8,0.5555555555555556,0.6666666666666666,0,,-0.05555555555555558,
+450068,2025-04-05,Group Stage,Week 4,Titan Esports Club,EDward Gaming,Icebox,2,0,0.5555555555555556,0.6666666666666666,0.8,0.5,,1,1.0,0.05555555555555558,
+450068,2025-04-05,Group Stage,Week 4,Titan Esports Club,EDward Gaming,Haven,3,0,0.5,,0.6,,,2,1.0,,
+458818,2025-04-05,Group Stage,Week 3,ZETA DIVISION,Rex Regum Qeon,Split,1,0,0.6,,0.6,0.5,,0,,0.09999999999999998,
+458818,2025-04-05,Group Stage,Week 3,ZETA DIVISION,Rex Regum Qeon,Haven,2,0,0.5,,0.6,,,1,0.0,,
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Icebox,1,0,0.5,,0.5,0.4,,0,,0.09999999999999998,
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Ascent,2,1,0.4,,0.4,0.5,,1,0.0,-0.09999999999999998,
+459531,2025-04-06,Group Stage,Week 3,2Game Esports,KRÜ Esports,Pearl,3,0,0.5,,0.6,0.8,,2,1.0,-0.30000000000000004,
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Ascent,1,0,1.0,,1.0,0.8,,0,,0.19999999999999996,
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Fracture,2,1,0.8,,0.8,0.8333333333333334,,1,0.0,-0.033333333333333326,
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Pearl,3,1,0.8333333333333334,,0.8,0.3333333333333333,,2,1.0,0.5,
+459532,2025-04-06,Group Stage,Week 3,G2 Esports,NRG,Lotus,1,1,0.8,,0.8,0.8333333333333334,1.0,0,,-0.033333333333333326,
+459532,2025-04-06,Group Stage,Week 3,G2 Esports,NRG,Ascent,2,1,0.8333333333333334,1.0,0.8,0.5,0.5,1,1.0,0.33333333333333337,0.5
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Icebox,1,1,0.8,,0.8,0.8333333333333334,,0,,-0.033333333333333326,
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Ascent,2,0,0.8333333333333334,,1.0,0.7142857142857143,,1,1.0,0.11904761904761907,
+459531,2025-04-06,Group Stage,Week 3,KRÜ Esports,2Game Esports,Pearl,3,1,0.7142857142857143,,0.8,,,2,1.0,,
+459532,2025-04-06,Group Stage,Week 3,NRG,G2 Esports,Lotus,1,0,0.5,0.5,0.4,0.42857142857142855,,0,,0.07142857142857145,
+459532,2025-04-06,Group Stage,Week 3,NRG,G2 Esports,Ascent,2,0,0.42857142857142855,,0.4,,,1,0.0,,
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Haven,1,1,0.4,,0.4,0.5,,0,,-0.09999999999999998,
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Lotus,2,0,0.5,,0.6,0.42857142857142855,,1,1.0,0.07142857142857145,
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Fracture,3,0,0.42857142857142855,,0.4,0.4,,2,1.0,0.028571428571428525,
+450069,2025-04-06,Group Stage,Week 4,Nova Esports,TYLOO,Split,1,1,0.6666666666666666,,0.8,0.7142857142857143,,0,,-0.04761904761904767,
+450069,2025-04-06,Group Stage,Week 4,Nova Esports,TYLOO,Icebox,2,0,0.7142857142857143,,1.0,0.625,,1,1.0,0.0892857142857143,
+450069,2025-04-06,Group Stage,Week 4,Nova Esports,TYLOO,Pearl,3,1,0.625,,0.8,0.25,,2,1.0,0.375,
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Ascent,1,1,0.3333333333333333,,0.4,0.42857142857142855,,0,,-0.09523809523809523,
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Fracture,2,0,0.42857142857142855,,0.4,0.375,,1,1.0,0.05357142857142855,
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Pearl,3,0,0.375,,0.4,,,2,1.0,,
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Haven,1,0,0.4,,0.4,0.3333333333333333,,0,,0.06666666666666671,
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Lotus,2,1,0.3333333333333333,,0.4,0.42857142857142855,,1,0.0,-0.09523809523809523,
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Fracture,3,1,0.42857142857142855,,0.4,,,2,1.0,,
+450069,2025-04-06,Group Stage,Week 4,TYLOO,Nova Esports,Split,1,0,0.25,,0.4,0.2222222222222222,0.5,0,,0.02777777777777779,
+450069,2025-04-06,Group Stage,Week 4,TYLOO,Nova Esports,Icebox,2,1,0.2222222222222222,0.5,0.2,0.3,,1,0.0,-0.07777777777777778,
+450069,2025-04-06,Group Stage,Week 4,TYLOO,Nova Esports,Pearl,3,0,0.3,,0.4,,,2,1.0,,
+450070,2025-04-06,Group Stage,Week 4,Trace Esports,Xi Lai Gaming,Split,1,0,0.5714285714285714,,0.6,0.5,0.5,0,,0.0714285714285714,
+450070,2025-04-06,Group Stage,Week 4,Trace Esports,Xi Lai Gaming,Lotus,2,1,0.5,0.5,0.4,0.5555555555555556,0.5,1,0.0,-0.05555555555555558,0.0
+450070,2025-04-06,Group Stage,Week 4,Trace Esports,Xi Lai Gaming,Pearl,3,0,0.5555555555555556,0.5,0.6,0.7142857142857143,,2,1.0,-0.15873015873015872,
+450070,2025-04-06,Group Stage,Week 4,Xi Lai Gaming,Trace Esports,Split,1,1,0.7142857142857143,,0.8,0.75,,0,,-0.0357142857142857,
+450070,2025-04-06,Group Stage,Week 4,Xi Lai Gaming,Trace Esports,Lotus,2,0,0.75,,1.0,0.6666666666666666,,1,1.0,0.08333333333333337,
+450070,2025-04-06,Group Stage,Week 4,Xi Lai Gaming,Trace Esports,Pearl,3,1,0.6666666666666666,,0.8,,,2,1.0,,
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Pearl,1,1,0.8,,0.8,0.8333333333333334,,0,,-0.033333333333333326,
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Lotus,2,0,0.8333333333333334,,1.0,0.7142857142857143,,1,1.0,0.11904761904761907,
+459534,2025-04-07,Group Stage,Week 3,Cloud9,MIBR,Haven,3,0,0.7142857142857143,,0.8,0.6,,2,1.0,0.11428571428571432,
+458821,2025-04-07,Group Stage,Week 3,DRX,Global Esports,Ascent,1,1,0.8,,0.8,0.8333333333333334,,0,,-0.033333333333333326,
+458821,2025-04-07,Group Stage,Week 3,DRX,Global Esports,Split,2,1,0.8333333333333334,,0.8,0.5,,1,1.0,0.33333333333333337,
+459533,2025-04-07,Group Stage,Week 3,FURIA,LEVIATÁN,Ascent,1,0,0.2,,0.2,0.16666666666666666,,0,,0.033333333333333354,
+459533,2025-04-07,Group Stage,Week 3,FURIA,LEVIATÁN,Pearl,2,0,0.16666666666666666,,0.2,0.0,,1,0.0,0.16666666666666666,
+458821,2025-04-07,Group Stage,Week 3,Global Esports,DRX,Ascent,1,0,0.5,,0.5,0.4,,0,,0.09999999999999998,
+458821,2025-04-07,Group Stage,Week 3,Global Esports,DRX,Split,2,0,0.4,,0.4,,,1,0.0,,
+459533,2025-04-07,Group Stage,Week 3,LEVIATÁN,FURIA,Ascent,1,1,0.0,,0.0,0.2,,0,,-0.2,
+459533,2025-04-07,Group Stage,Week 3,LEVIATÁN,FURIA,Pearl,2,1,0.2,,0.2,,,1,1.0,,
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Pearl,1,0,0.6,,0.6,0.5,,0,,0.09999999999999998,
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Lotus,2,1,0.5,,0.4,0.5714285714285714,,1,0.0,-0.0714285714285714,
+459534,2025-04-07,Group Stage,Week 3,MIBR,Cloud9,Haven,3,1,0.5714285714285714,,0.4,,,2,1.0,,
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Haven,1,1,0.8,,0.8,0.8333333333333334,,0,,-0.033333333333333326,
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Icebox,2,0,0.8333333333333334,,0.8,0.7142857142857143,,1,1.0,0.11904761904761907,
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Lotus,3,1,0.7142857142857143,,0.8,0.2,,2,1.0,0.5142857142857142,
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Haven,1,0,0.2,,0.2,0.16666666666666666,,0,,0.033333333333333354,
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Icebox,2,1,0.16666666666666666,,0.0,0.2857142857142857,,1,0.0,-0.11904761904761904,
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Lotus,3,0,0.2857142857142857,,0.2,,,2,1.0,,
+459839,2025-04-09,Group Stage,Week 3,BBL Esports,KOI,Pearl,1,1,0.5,,0.6,0.5714285714285714,,0,,-0.0714285714285714,
+459839,2025-04-09,Group Stage,Week 3,BBL Esports,KOI,Icebox,2,1,0.5714285714285714,,0.6,0.0,,1,1.0,0.5714285714285714,
+459839,2025-04-09,Group Stage,Week 3,KOI,BBL Esports,Pearl,1,0,0.0,,0.0,0.0,,0,,0.0,
+459839,2025-04-09,Group Stage,Week 3,KOI,BBL Esports,Icebox,2,0,0.0,,0.0,,,1,0.0,,
+459841,2025-04-10,Group Stage,Week 3,FUT Esports,Team Liquid,Lotus,1,0,0.8,1.0,0.8,0.6666666666666666,,0,,0.13333333333333341,
+459841,2025-04-10,Group Stage,Week 3,FUT Esports,Team Liquid,Split,2,0,0.6666666666666666,,0.6,0.5,,1,0.0,0.16666666666666663,
+459840,2025-04-10,Group Stage,Week 3,GIANTX,Natus Vincere,Fracture,1,1,0.2,,0.2,0.3333333333333333,,0,,-0.1333333333333333,
+459840,2025-04-10,Group Stage,Week 3,GIANTX,Natus Vincere,Pearl,2,0,0.3333333333333333,,0.4,0.2857142857142857,0.5,1,1.0,0.047619047619047616,
+459840,2025-04-10,Group Stage,Week 3,GIANTX,Natus Vincere,Split,3,0,0.2857142857142857,0.5,0.4,0.4,,2,1.0,-0.11428571428571432,
+450071,2025-04-10,Group Stage,Week 5,JDG Esports,Xi Lai Gaming,Lotus,1,0,0.3333333333333333,,0.4,0.3,,0,,0.033333333333333326,
+450071,2025-04-10,Group Stage,Week 5,JDG Esports,Xi Lai Gaming,Fracture,2,0,0.3,,0.4,0.3,,1,0.0,0.0,
+450071,2025-04-10,Group Stage,Week 5,JDG Esports,Xi Lai Gaming,Icebox,3,1,0.3,,0.4,0.7,0.5,2,0.0,-0.39999999999999997,
+459840,2025-04-10,Group Stage,Week 3,Natus Vincere,GIANTX,Fracture,1,0,0.4,,0.4,0.3333333333333333,,0,,0.06666666666666671,
+459840,2025-04-10,Group Stage,Week 3,Natus Vincere,GIANTX,Pearl,2,1,0.3333333333333333,,0.4,0.42857142857142855,0.5,1,0.0,-0.09523809523809523,
+459840,2025-04-10,Group Stage,Week 3,Natus Vincere,GIANTX,Split,3,1,0.42857142857142855,0.5,0.6,,,2,1.0,,
+459842,2025-04-10,Group Stage,Week 3,Team Heretics,Team Vitality,Haven,1,1,0.6666666666666666,,0.8,0.7142857142857143,,0,,-0.04761904761904767,
+459842,2025-04-10,Group Stage,Week 3,Team Heretics,Team Vitality,Icebox,2,1,0.7142857142857143,,0.8,0.6,,1,1.0,0.11428571428571432,
+459841,2025-04-10,Group Stage,Week 3,Team Liquid,FUT Esports,Lotus,1,1,0.5,,0.4,0.5714285714285714,,0,,-0.0714285714285714,
+459841,2025-04-10,Group Stage,Week 3,Team Liquid,FUT Esports,Split,2,1,0.5714285714285714,,0.6,,,1,1.0,,
+459842,2025-04-10,Group Stage,Week 3,Team Vitality,Team Heretics,Haven,1,0,0.6,,0.6,0.5,,0,,0.09999999999999998,
+459842,2025-04-10,Group Stage,Week 3,Team Vitality,Team Heretics,Icebox,2,0,0.5,,0.4,,,1,0.0,,
+450071,2025-04-10,Group Stage,Week 5,Xi Lai Gaming,JDG Esports,Lotus,1,1,0.7,0.5,0.8,0.7,0.6666666666666666,0,,0.0,-0.16666666666666663
+450071,2025-04-10,Group Stage,Week 5,Xi Lai Gaming,JDG Esports,Fracture,2,1,0.7,0.6666666666666666,0.8,0.8,0.5,1,1.0,-0.10000000000000009,0.16666666666666663
+450071,2025-04-10,Group Stage,Week 5,Xi Lai Gaming,JDG Esports,Icebox,3,0,0.8,0.5,0.8,,,2,2.0,,
+459843,2025-04-11,Group Stage,Week 3,Apeks,FNATIC,Lotus,1,0,0.3333333333333333,,0.2,0.2857142857142857,0.0,0,,0.047619047619047616,
+459843,2025-04-11,Group Stage,Week 3,Apeks,FNATIC,Split,2,0,0.2857142857142857,0.0,0.2,0.8,,1,0.0,-0.5142857142857143,
+450072,2025-04-11,Group Stage,Week 5,Dragon Ranger Gaming,TYLOO,Haven,1,1,0.6,,0.6,0.6,,0,,0.0,
+450072,2025-04-11,Group Stage,Week 5,Dragon Ranger Gaming,TYLOO,Split,2,0,0.6,,0.8,0.5,0.5,1,1.0,0.09999999999999998,
+450072,2025-04-11,Group Stage,Week 5,Dragon Ranger Gaming,TYLOO,Fracture,3,0,0.5,0.5,0.6,0.3,0.0,2,1.0,0.2,0.5
+459843,2025-04-11,Group Stage,Week 3,FNATIC,Apeks,Lotus,1,1,0.8,,0.8,0.8333333333333334,0.5,0,,-0.033333333333333326,
+459843,2025-04-11,Group Stage,Week 3,FNATIC,Apeks,Split,2,1,0.8333333333333334,0.5,0.8,,,1,1.0,,
+450072,2025-04-11,Group Stage,Week 5,TYLOO,Dragon Ranger Gaming,Haven,1,0,0.3,0.0,0.2,0.3,0.0,0,,0.0,0.0
+450072,2025-04-11,Group Stage,Week 5,TYLOO,Dragon Ranger Gaming,Split,2,1,0.3,0.0,0.2,0.4,0.5,1,0.0,-0.10000000000000003,-0.5
+450072,2025-04-11,Group Stage,Week 5,TYLOO,Dragon Ranger Gaming,Fracture,3,1,0.4,0.5,0.4,,,2,1.0,,
+459535,2025-04-12,Group Stage,Week 4,100 Thieves,2Game Esports,Ascent,1,1,0.625,,0.8,0.6666666666666666,,0,,-0.04166666666666663,
+459535,2025-04-12,Group Stage,Week 4,100 Thieves,2Game Esports,Icebox,2,1,0.6666666666666666,,0.8,0.42857142857142855,,1,1.0,0.23809523809523808,
+459535,2025-04-12,Group Stage,Week 4,2Game Esports,100 Thieves,Ascent,1,0,0.42857142857142855,,0.6,0.375,,0,,0.05357142857142855,
+459535,2025-04-12,Group Stage,Week 4,2Game Esports,100 Thieves,Icebox,2,0,0.375,,0.4,,,1,0.0,,
+450073,2025-04-12,Group Stage,Week 5,All Gamers,Wolves Esports,Pearl,1,0,0.1111111111111111,0.0,0.0,0.1,0.0,0,,0.0111111111111111,0.0
+450073,2025-04-12,Group Stage,Week 5,All Gamers,Wolves Esports,Fracture,2,1,0.1,0.0,0.0,0.2,0.5,1,0.0,-0.1,-0.5
+450073,2025-04-12,Group Stage,Week 5,All Gamers,Wolves Esports,Lotus,3,0,0.2,0.5,0.2,0.5555555555555556,1.0,2,1.0,-0.35555555555555557,-0.5
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Icebox,1,1,0.8571428571428571,,0.8,0.875,1.0,0,,-0.017857142857142905,
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Haven,2,0,0.875,1.0,0.8,0.7777777777777778,0.5,1,1.0,0.09722222222222221,0.5
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Ascent,3,1,0.7777777777777778,0.5,0.6,0.8571428571428571,,2,1.0,-0.0793650793650793,
+450074,2025-04-12,Group Stage,Week 5,Bilibili Gaming,Trace Esports,Haven,1,0,0.8,,0.8,0.7,,0,,0.10000000000000009,
+450074,2025-04-12,Group Stage,Week 5,Bilibili Gaming,Trace Esports,Ascent,2,1,0.7,,0.6,0.7,,1,0.0,0.0,
+450074,2025-04-12,Group Stage,Week 5,Bilibili Gaming,Trace Esports,Split,3,0,0.7,,0.6,0.5,,2,1.0,0.19999999999999996,
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Icebox,1,0,0.8571428571428571,,1.0,0.75,,0,,0.1071428571428571,
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Haven,2,1,0.75,,0.8,0.7777777777777778,1.0,1,0.0,-0.02777777777777779,
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Ascent,3,0,0.7777777777777778,1.0,0.8,,,2,1.0,,
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Lotus,1,1,0.8571428571428571,1.0,0.8,0.875,,0,,-0.017857142857142905,
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Fracture,2,0,0.875,,1.0,0.7777777777777778,,1,1.0,0.09722222222222221,
+459536,2025-04-12,Group Stage,Week 4,G2 Esports,LEVIATÁN,Haven,3,1,0.7777777777777778,,0.8,0.3333333333333333,,2,1.0,0.4444444444444445,
+459844,2025-04-12,Group Stage,Week 3,Gentle Mates,Karmine Corp,Haven,1,0,0.5,,0.6,0.42857142857142855,,0,,0.07142857142857145,
+459844,2025-04-12,Group Stage,Week 3,Gentle Mates,Karmine Corp,Pearl,2,0,0.42857142857142855,,0.4,0.6,,1,0.0,-0.17142857142857143,
+459844,2025-04-12,Group Stage,Week 3,Karmine Corp,Gentle Mates,Haven,1,1,0.6,,0.6,0.6666666666666666,,0,,-0.06666666666666665,
+459844,2025-04-12,Group Stage,Week 3,Karmine Corp,Gentle Mates,Pearl,2,1,0.6666666666666666,,0.6,,,1,1.0,,
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Lotus,1,0,0.3333333333333333,,0.4,0.2857142857142857,,0,,0.047619047619047616,
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Fracture,2,1,0.2857142857142857,,0.4,0.375,,1,0.0,-0.0892857142857143,
+459536,2025-04-12,Group Stage,Week 4,LEVIATÁN,G2 Esports,Haven,3,0,0.375,,0.6,,,2,1.0,,
+458823,2025-04-12,Group Stage,Week 4,Nongshim RedForce,Team Secret,Pearl,1,1,0.375,,0.2,0.4444444444444444,0.5,0,,-0.06944444444444442,
+458823,2025-04-12,Group Stage,Week 4,Nongshim RedForce,Team Secret,Split,2,1,0.4444444444444444,0.5,0.4,0.25,,1,1.0,0.19444444444444442,
+458823,2025-04-12,Group Stage,Week 4,Team Secret,Nongshim RedForce,Pearl,1,0,0.25,,0.2,0.2222222222222222,,0,,0.02777777777777779,
+458823,2025-04-12,Group Stage,Week 4,Team Secret,Nongshim RedForce,Split,2,0,0.2222222222222222,,0.2,,,1,0.0,,
+450074,2025-04-12,Group Stage,Week 5,Trace Esports,Bilibili Gaming,Haven,1,1,0.5,,0.6,0.5,,0,,0.0,
+450074,2025-04-12,Group Stage,Week 5,Trace Esports,Bilibili Gaming,Ascent,2,0,0.5,,0.6,0.5,0.5,1,1.0,0.0,
+450074,2025-04-12,Group Stage,Week 5,Trace Esports,Bilibili Gaming,Split,3,1,0.5,0.5,0.4,,,2,1.0,,
+450073,2025-04-12,Group Stage,Week 5,Wolves Esports,All Gamers,Pearl,1,1,0.5555555555555556,1.0,0.2,0.6,0.5,0,,-0.0444444444444444,0.5
+450073,2025-04-12,Group Stage,Week 5,Wolves Esports,All Gamers,Fracture,2,0,0.6,0.5,0.4,0.5,,1,1.0,0.09999999999999998,
+450073,2025-04-12,Group Stage,Week 5,Wolves Esports,All Gamers,Lotus,3,1,0.5,,0.4,,,2,1.0,,
+459537,2025-04-13,Group Stage,Week 4,Cloud9,FURIA,Lotus,1,1,0.625,0.0,0.6,0.6666666666666666,1.0,0,,-0.04166666666666663,-1.0
+459537,2025-04-13,Group Stage,Week 4,Cloud9,FURIA,Pearl,2,1,0.6666666666666666,1.0,0.6,0.14285714285714285,0.5,1,1.0,0.5238095238095237,0.5
+450076,2025-04-13,Group Stage,Week 5,EDward Gaming,FunPlus Phoenix,Split,1,1,0.6,,0.6,0.6,0.5,0,,0.0,
+450076,2025-04-13,Group Stage,Week 5,EDward Gaming,FunPlus Phoenix,Fracture,2,1,0.6,0.5,0.8,0.4444444444444444,,1,1.0,0.15555555555555556,
+459537,2025-04-13,Group Stage,Week 4,FURIA,Cloud9,Lotus,1,0,0.14285714285714285,0.5,0.2,0.125,0.0,0,,0.01785714285714285,0.5
+459537,2025-04-13,Group Stage,Week 4,FURIA,Cloud9,Pearl,2,0,0.125,0.0,0.0,,,1,0.0,,
+450076,2025-04-13,Group Stage,Week 5,FunPlus Phoenix,EDward Gaming,Split,1,0,0.4444444444444444,,0.2,0.4,,0,,0.0444444444444444,
+450076,2025-04-13,Group Stage,Week 5,FunPlus Phoenix,EDward Gaming,Fracture,2,0,0.4,,0.0,,,1,0.0,,
+458826,2025-04-13,Group Stage,Week 4,Gen.G,Global Esports,Haven,1,1,0.5714285714285714,0.5,0.8,0.625,,0,,-0.0535714285714286,
+458826,2025-04-13,Group Stage,Week 4,Gen.G,Global Esports,Pearl,2,1,0.625,,0.8,0.3333333333333333,,1,1.0,0.2916666666666667,
+458826,2025-04-13,Group Stage,Week 4,Global Esports,Gen.G,Haven,1,0,0.3333333333333333,,0.2,0.2857142857142857,,0,,0.047619047619047616,
+458826,2025-04-13,Group Stage,Week 4,Global Esports,Gen.G,Pearl,2,0,0.2857142857142857,,0.0,,,1,0.0,,
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Split,1,0,0.25,0.0,0.2,0.2222222222222222,,0,,0.02777777777777779,
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Lotus,2,1,0.2222222222222222,,0.2,0.3,0.5,1,0.0,-0.07777777777777778,
+459538,2025-04-13,Group Stage,Week 4,LOUD,Sentinels,Haven,3,0,0.3,0.5,0.4,0.5714285714285714,,2,1.0,-0.2714285714285714,
+450075,2025-04-13,Group Stage,Week 5,Nova Esports,Titan Esports Club,Fracture,1,0,0.6666666666666666,0.5,0.8,0.6,1.0,0,,0.06666666666666665,-0.5
+450075,2025-04-13,Group Stage,Week 5,Nova Esports,Titan Esports Club,Split,2,0,0.6,1.0,0.6,0.5,0.5,1,0.0,0.09999999999999998,0.5
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Pearl,1,0,0.7142857142857143,,0.8,0.625,,0,,0.0892857142857143,
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Icebox,2,1,0.625,,0.8,0.6666666666666666,,1,0.0,-0.04166666666666663,
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Lotus,3,1,0.6666666666666666,,0.8,0.75,,2,1.0,-0.08333333333333337,
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Split,1,1,0.5714285714285714,,0.6,0.625,,0,,-0.0535714285714286,
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Lotus,2,0,0.625,,0.6,0.5555555555555556,0.5,1,1.0,0.06944444444444442,
+459538,2025-04-13,Group Stage,Week 4,Sentinels,LOUD,Haven,3,1,0.5555555555555556,0.5,0.6,,,2,1.0,,
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Pearl,1,1,0.75,,0.8,0.7777777777777778,0.5,0,,-0.02777777777777779,
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Icebox,2,0,0.7777777777777778,0.5,0.8,0.7,,1,1.0,0.07777777777777783,
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Lotus,3,0,0.7,,0.6,,,2,1.0,,
+450075,2025-04-13,Group Stage,Week 5,Titan Esports Club,Nova Esports,Fracture,1,1,0.5,0.5,0.6,0.6,,0,,-0.09999999999999998,
+450075,2025-04-13,Group Stage,Week 5,Titan Esports Club,Nova Esports,Split,2,1,0.6,,0.6,,,1,1.0,,
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Ascent,1,1,0.0,,0.0,0.14285714285714285,0.0,0,,-0.14285714285714285,
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Lotus,2,0,0.14285714285714285,0.0,0.2,0.125,,1,1.0,0.01785714285714285,
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Pearl,3,0,0.125,,0.2,0.3333333333333333,,2,1.0,-0.20833333333333331,
+459539,2025-04-14,Group Stage,Week 4,Evil Geniuses,KRÜ Esports,Lotus,1,1,0.3333333333333333,,0.2,0.42857142857142855,,0,,-0.09523809523809523,
+459539,2025-04-14,Group Stage,Week 4,Evil Geniuses,KRÜ Esports,Pearl,2,1,0.42857142857142855,,0.2,0.75,,1,1.0,-0.32142857142857145,
+459539,2025-04-14,Group Stage,Week 4,KRÜ Esports,Evil Geniuses,Lotus,1,0,0.75,,0.8,0.6666666666666666,,0,,0.08333333333333337,
+459539,2025-04-14,Group Stage,Week 4,KRÜ Esports,Evil Geniuses,Pearl,2,0,0.6666666666666666,,0.6,,,1,0.0,,
+459540,2025-04-14,Group Stage,Week 4,MIBR,NRG,Haven,1,1,0.625,0.5,0.4,0.6666666666666666,,0,,-0.04166666666666663,
+459540,2025-04-14,Group Stage,Week 4,MIBR,NRG,Icebox,2,1,0.6666666666666666,,0.6,0.375,,1,1.0,0.29166666666666663,
+459540,2025-04-14,Group Stage,Week 4,NRG,MIBR,Haven,1,0,0.375,,0.4,0.3333333333333333,,0,,0.041666666666666685,
+459540,2025-04-14,Group Stage,Week 4,NRG,MIBR,Icebox,2,0,0.3333333333333333,,0.4,,,1,0.0,,
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Ascent,1,0,0.3333333333333333,,0.4,0.3,0.0,0,,0.033333333333333326,
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Lotus,2,1,0.3,0.0,0.2,0.4,,1,0.0,-0.10000000000000003,
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Pearl,3,1,0.4,,0.4,,,2,1.0,,
+458827,2025-04-14,Group Stage,Week 4,TALON,ZETA DIVISION,Lotus,1,0,0.5,0.5,0.4,0.4444444444444444,,0,,0.05555555555555558,
+458827,2025-04-14,Group Stage,Week 4,TALON,ZETA DIVISION,Split,2,0,0.4444444444444444,,0.4,0.42857142857142855,,1,0.0,0.015873015873015872,
+458827,2025-04-14,Group Stage,Week 4,ZETA DIVISION,TALON,Lotus,1,1,0.42857142857142855,,0.4,0.5,0.5,0,,-0.07142857142857145,
+458827,2025-04-14,Group Stage,Week 4,ZETA DIVISION,TALON,Split,2,1,0.5,0.5,0.6,,,1,1.0,,
+459845,2025-04-16,Group Stage,Week 4,Apeks,Team Vitality,Ascent,1,0,0.25,,0.2,0.2222222222222222,0.5,0,,0.02777777777777779,
+459845,2025-04-16,Group Stage,Week 4,Apeks,Team Vitality,Lotus,2,0,0.2222222222222222,0.5,0.0,0.42857142857142855,,1,0.0,-0.20634920634920634,
+459845,2025-04-16,Group Stage,Week 4,Team Vitality,Apeks,Ascent,1,1,0.42857142857142855,,0.2,0.5,0.5,0,,-0.07142857142857145,
+459845,2025-04-16,Group Stage,Week 4,Team Vitality,Apeks,Lotus,2,1,0.5,0.5,0.2,,,1,1.0,,
+459847,2025-04-17,Group Stage,Week 4,BBL Esports,Gentle Mates,Lotus,1,1,0.625,,0.6,0.6666666666666666,,0,,-0.04166666666666663,
+459847,2025-04-17,Group Stage,Week 4,BBL Esports,Gentle Mates,Haven,2,1,0.6666666666666666,,0.8,0.375,,1,1.0,0.29166666666666663,
+459847,2025-04-17,Group Stage,Week 4,Gentle Mates,BBL Esports,Lotus,1,0,0.375,,0.2,0.3333333333333333,0.5,0,,0.041666666666666685,
+459847,2025-04-17,Group Stage,Week 4,Gentle Mates,BBL Esports,Haven,2,0,0.3333333333333333,0.5,0.0,,,1,0.0,,
+459846,2025-04-17,Group Stage,Week 4,KOI,Team Liquid,Split,1,0,0.0,,0.0,0.0,0.0,0,,0.0,
+459846,2025-04-17,Group Stage,Week 4,KOI,Team Liquid,Lotus,2,0,0.0,0.0,0.0,0.625,1.0,1,0.0,-0.625,-1.0
+473234,2025-04-17,Playoffs,Upper Round 1,Nova Esports,Xi Lai Gaming,Lotus,1,0,0.6,,0.4,0.6,,0,,0.0,
+473234,2025-04-17,Playoffs,Upper Round 1,Nova Esports,Xi Lai Gaming,Ascent,2,0,0.6,,0.2,0.8,0.6666666666666666,1,0.0,-0.20000000000000007,
+459846,2025-04-17,Group Stage,Week 4,Team Liquid,KOI,Split,1,1,0.625,1.0,0.8,0.6666666666666666,,0,,-0.04166666666666663,
+459846,2025-04-17,Group Stage,Week 4,Team Liquid,KOI,Lotus,2,1,0.6666666666666666,,0.8,,,1,1.0,,
+473233,2025-04-17,Playoffs,Upper Round 1,Titan Esports Club,Wolves Esports,Haven,1,0,0.7,0.0,0.6,0.6,0.5,0,,0.09999999999999998,-0.5
+473233,2025-04-17,Playoffs,Upper Round 1,Titan Esports Club,Wolves Esports,Icebox,2,0,0.6,0.5,0.4,0.5,0.5,1,0.0,0.09999999999999998,0.0
+473233,2025-04-17,Playoffs,Upper Round 1,Wolves Esports,Titan Esports Club,Haven,1,1,0.5,0.5,0.6,0.5,,0,,0.0,
+473233,2025-04-17,Playoffs,Upper Round 1,Wolves Esports,Titan Esports Club,Icebox,2,1,0.5,,0.8,,,1,1.0,,
+473234,2025-04-17,Playoffs,Upper Round 1,Xi Lai Gaming,Nova Esports,Lotus,1,1,0.8,0.6666666666666666,0.6,0.8,,0,,0.0,
+473234,2025-04-17,Playoffs,Upper Round 1,Xi Lai Gaming,Nova Esports,Ascent,2,1,0.8,,0.8,,,1,1.0,,
+473235,2025-04-18,Playoffs,Lower Round 1,Dragon Ranger Gaming,Titan Esports Club,Ascent,1,0,0.4,1.0,0.6,0.4,0.3333333333333333,3,1.0,0.0,0.6666666666666667
+473235,2025-04-18,Playoffs,Lower Round 1,Dragon Ranger Gaming,Titan Esports Club,Fracture,2,1,0.4,0.3333333333333333,0.4,0.5,1.0,4,1.0,-0.09999999999999998,-0.6666666666666667
+473235,2025-04-18,Playoffs,Lower Round 1,Dragon Ranger Gaming,Titan Esports Club,Lotus,3,1,0.5,1.0,0.4,0.5,,5,2.0,0.0,
+459848,2025-04-18,Group Stage,Week 4,FNATIC,GIANTX,Ascent,1,0,0.8571428571428571,,0.8,0.75,1.0,0,,0.1071428571428571,
+459848,2025-04-18,Group Stage,Week 4,FNATIC,GIANTX,Lotus,2,1,0.75,1.0,0.8,0.7777777777777778,,1,0.0,-0.02777777777777779,
+459848,2025-04-18,Group Stage,Week 4,FNATIC,GIANTX,Haven,3,1,0.7777777777777778,,0.8,0.25,,2,1.0,0.5277777777777778,
+459849,2025-04-18,Group Stage,Week 4,FUT Esports,Karmine Corp,Lotus,1,1,0.5714285714285714,0.6666666666666666,0.4,0.625,,0,,-0.0535714285714286,
+459849,2025-04-18,Group Stage,Week 4,FUT Esports,Karmine Corp,Ascent,2,1,0.625,,0.6,0.6666666666666666,,1,1.0,-0.04166666666666663,
+459849,2025-04-18,Group Stage,Week 4,FUT Esports,Karmine Corp,Pearl,3,0,0.6666666666666666,,0.6,0.7142857142857143,,2,2.0,-0.04761904761904767,
+459848,2025-04-18,Group Stage,Week 4,GIANTX,FNATIC,Ascent,1,1,0.25,,0.4,0.3333333333333333,0.0,0,,-0.08333333333333331,
+459848,2025-04-18,Group Stage,Week 4,GIANTX,FNATIC,Lotus,2,0,0.3333333333333333,0.0,0.4,0.3,,1,1.0,0.033333333333333326,
+459848,2025-04-18,Group Stage,Week 4,GIANTX,FNATIC,Haven,3,0,0.3,,0.4,,,2,1.0,,
+459849,2025-04-18,Group Stage,Week 4,Karmine Corp,FUT Esports,Lotus,1,0,0.7142857142857143,,0.8,0.625,,0,,0.0892857142857143,
+459849,2025-04-18,Group Stage,Week 4,Karmine Corp,FUT Esports,Ascent,2,0,0.625,,0.8,0.5555555555555556,0.5,1,0.0,0.06944444444444442,
+459849,2025-04-18,Group Stage,Week 4,Karmine Corp,FUT Esports,Pearl,3,1,0.5555555555555556,0.5,0.6,,,2,0.0,,
+473236,2025-04-18,Playoffs,Lower Round 1,Nova Esports,Trace Esports,Split,1,0,0.5,0.6666666666666666,0.2,0.4,0.0,0,,0.09999999999999998,0.6666666666666666
+473236,2025-04-18,Playoffs,Lower Round 1,Nova Esports,Trace Esports,Lotus,2,0,0.4,0.0,0.0,0.5,0.6666666666666666,1,0.0,-0.09999999999999998,-0.6666666666666666
+473235,2025-04-18,Playoffs,Lower Round 1,Titan Esports Club,Dragon Ranger Gaming,Ascent,1,1,0.5,,0.4,0.6,0.6666666666666666,3,2.0,-0.09999999999999998,
+473235,2025-04-18,Playoffs,Lower Round 1,Titan Esports Club,Dragon Ranger Gaming,Fracture,2,0,0.6,0.6666666666666666,0.6,0.5,0.5,4,3.0,0.09999999999999998,0.16666666666666663
+473235,2025-04-18,Playoffs,Lower Round 1,Titan Esports Club,Dragon Ranger Gaming,Lotus,3,0,0.5,0.5,0.4,,,5,3.0,,
+473236,2025-04-18,Playoffs,Lower Round 1,Trace Esports,Nova Esports,Split,1,1,0.5,0.6666666666666666,0.6,0.6,0.6666666666666666,0,,-0.09999999999999998,0.0
+473236,2025-04-18,Playoffs,Lower Round 1,Trace Esports,Nova Esports,Lotus,2,1,0.6,0.6666666666666666,0.6,,,1,1.0,,
+473237,2025-04-19,Playoffs,Upper Semifinals,Bilibili Gaming,Wolves Esports,Split,1,0,0.6,,0.4,0.6,0.5,3,2.0,0.0,
+473237,2025-04-19,Playoffs,Upper Semifinals,Bilibili Gaming,Wolves Esports,Haven,2,0,0.6,0.5,0.2,0.5,,4,2.0,0.09999999999999998,
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Icebox,1,0,0.7,,0.6,0.7,,0,,0.0,
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Haven,2,1,0.7,,0.4,0.7,1.0,1,0.0,0.0,
+459541,2025-04-19,Group Stage,Week 5,Cloud9,G2 Esports,Pearl,3,0,0.7,1.0,0.6,0.8,,2,1.0,-0.10000000000000009,
+473238,2025-04-19,Playoffs,Upper Semifinals,EDward Gaming,Xi Lai Gaming,Lotus,1,0,0.6,,0.8,0.6,1.0,0,,0.0,
+473238,2025-04-19,Playoffs,Upper Semifinals,EDward Gaming,Xi Lai Gaming,Haven,2,0,0.6,1.0,0.8,0.8,0.75,1,0.0,-0.20000000000000007,0.25
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Icebox,1,0,0.1111111111111111,,0.0,0.1,0.0,0,,0.0111111111111111,
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Ascent,2,1,0.1,0.0,0.0,0.2,,1,0.0,-0.1,
+459542,2025-04-19,Group Stage,Week 5,FURIA,MIBR,Split,3,0,0.2,,0.2,0.7,1.0,2,1.0,-0.49999999999999994,
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Icebox,1,1,0.8,,0.8,0.8,1.0,0,,0.0,
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Haven,2,0,0.8,1.0,0.8,0.7,,1,1.0,0.10000000000000009,
+459541,2025-04-19,Group Stage,Week 5,G2 Esports,Cloud9,Pearl,3,1,0.7,,0.6,,,2,1.0,,
+458830,2025-04-19,Group Stage,Week 5,Global Esports,Paper Rex,Split,1,0,0.25,,0.0,0.2222222222222222,0.5,0,,0.02777777777777779,
+458830,2025-04-19,Group Stage,Week 5,Global Esports,Paper Rex,Lotus,2,0,0.2222222222222222,0.5,0.0,0.4,,1,0.0,-0.1777777777777778,
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Icebox,1,1,0.7,1.0,0.8,0.7,,0,,0.0,
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Ascent,2,0,0.7,,1.0,0.6,,1,1.0,0.09999999999999998,
+459542,2025-04-19,Group Stage,Week 5,MIBR,FURIA,Split,3,1,0.6,,0.8,,,2,1.0,,
+459850,2025-04-19,Group Stage,Week 4,Natus Vincere,Team Heretics,Haven,1,0,0.5,,0.8,0.4444444444444444,,0,,0.05555555555555558,
+459850,2025-04-19,Group Stage,Week 4,Natus Vincere,Team Heretics,Pearl,2,0,0.4444444444444444,,0.6,0.75,1.0,1,0.0,-0.3055555555555556,
+458830,2025-04-19,Group Stage,Week 5,Paper Rex,Global Esports,Split,1,1,0.4,,0.4,0.5,0.3333333333333333,0,,-0.09999999999999998,
+458830,2025-04-19,Group Stage,Week 5,Paper Rex,Global Esports,Lotus,2,1,0.5,0.3333333333333333,0.6,,,1,1.0,,
+458831,2025-04-19,Group Stage,Week 5,T1,TALON,Icebox,1,0,0.6,0.3333333333333333,0.4,0.6,1.0,0,,0.0,-0.6666666666666667
+458831,2025-04-19,Group Stage,Week 5,T1,TALON,Haven,2,0,0.6,1.0,0.4,0.4,,1,0.0,0.19999999999999996,
+458831,2025-04-19,Group Stage,Week 5,TALON,T1,Icebox,1,1,0.4,,0.4,0.5,0.5,0,,-0.09999999999999998,
+458831,2025-04-19,Group Stage,Week 5,TALON,T1,Haven,2,1,0.5,0.5,0.6,,,1,1.0,,
+459850,2025-04-19,Group Stage,Week 4,Team Heretics,Natus Vincere,Haven,1,1,0.75,1.0,0.8,0.7777777777777778,,0,,-0.02777777777777779,
+459850,2025-04-19,Group Stage,Week 4,Team Heretics,Natus Vincere,Pearl,2,1,0.7777777777777778,,0.8,,,1,1.0,,
+473237,2025-04-19,Playoffs,Upper Semifinals,Wolves Esports,Bilibili Gaming,Split,1,1,0.5,,0.8,0.6,0.6666666666666666,3,1.0,-0.09999999999999998,
+473237,2025-04-19,Playoffs,Upper Semifinals,Wolves Esports,Bilibili Gaming,Haven,2,1,0.6,0.6666666666666666,0.8,,,4,2.0,,
+473238,2025-04-19,Playoffs,Upper Semifinals,Xi Lai Gaming,EDward Gaming,Lotus,1,1,0.8,0.75,0.8,0.8,,0,,0.0,
+473238,2025-04-19,Playoffs,Upper Semifinals,Xi Lai Gaming,EDward Gaming,Haven,2,1,0.8,,0.8,,,1,1.0,,
+459544,2025-04-20,Group Stage,Week 5,100 Thieves,KRÜ Esports,Fracture,1,0,0.7,,0.8,0.7,1.0,0,,0.0,
+459544,2025-04-20,Group Stage,Week 5,100 Thieves,KRÜ Esports,Icebox,2,0,0.7,1.0,0.8,0.6,,1,0.0,0.09999999999999998,
+459543,2025-04-20,Group Stage,Week 5,2Game Esports,Sentinels,Haven,1,0,0.3333333333333333,,0.2,0.3,0.5,0,,0.033333333333333326,
+459543,2025-04-20,Group Stage,Week 5,2Game Esports,Sentinels,Pearl,2,0,0.3,0.5,0.2,0.6,0.6666666666666666,1,0.0,-0.3,-0.16666666666666663
+473240,2025-04-20,Playoffs,Lower Round 2,Bilibili Gaming,Trace Esports,Fracture,1,1,0.5,1.0,0.2,0.5,,3,1.0,0.0,
+473240,2025-04-20,Playoffs,Lower Round 2,Bilibili Gaming,Trace Esports,Lotus,2,1,0.5,,0.4,0.7,,4,2.0,-0.19999999999999996,
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Lotus,1,0,0.7,1.0,0.6,0.6,,0,,0.09999999999999998,
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Split,2,1,0.6,,0.4,0.7,0.6666666666666666,1,0.0,-0.09999999999999998,
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Ascent,3,1,0.7,0.6666666666666666,0.4,0.6666666666666666,1.0,2,1.0,0.033333333333333326,-0.33333333333333337
+473239,2025-04-20,Playoffs,Lower Round 2,Dragon Ranger Gaming,EDward Gaming,Lotus,1,0,0.6,1.0,0.4,0.5,,3,1.0,0.09999999999999998,
+473239,2025-04-20,Playoffs,Lower Round 2,Dragon Ranger Gaming,EDward Gaming,Split,2,1,0.5,,0.4,0.6,0.6666666666666666,4,1.0,-0.09999999999999998,
+473239,2025-04-20,Playoffs,Lower Round 2,Dragon Ranger Gaming,EDward Gaming,Ascent,3,0,0.6,0.6666666666666666,0.6,0.6,0.0,5,2.0,0.0,0.6666666666666666
+473239,2025-04-20,Playoffs,Lower Round 2,EDward Gaming,Dragon Ranger Gaming,Lotus,1,1,0.6,0.0,0.6,0.6,,3,2.0,0.0,
+473239,2025-04-20,Playoffs,Lower Round 2,EDward Gaming,Dragon Ranger Gaming,Split,2,0,0.6,,0.6,0.6,0.0,4,3.0,0.0,
+473239,2025-04-20,Playoffs,Lower Round 2,EDward Gaming,Dragon Ranger Gaming,Ascent,3,1,0.6,0.0,0.4,,,5,3.0,,
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Lotus,1,1,0.6666666666666666,1.0,1.0,0.7,,0,,-0.033333333333333326,
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Split,2,0,0.7,,1.0,0.7,,1,1.0,0.0,
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Ascent,3,0,0.7,,0.8,,,2,1.0,,
+459544,2025-04-20,Group Stage,Week 5,KRÜ Esports,100 Thieves,Fracture,1,1,0.6,,0.4,0.7,1.0,0,,-0.09999999999999998,
+459544,2025-04-20,Group Stage,Week 5,KRÜ Esports,100 Thieves,Icebox,2,1,0.7,1.0,0.4,,,1,1.0,,
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Lotus,1,1,0.5,,0.6,0.6,1.0,0,,-0.09999999999999998,
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Pearl,2,0,0.6,1.0,0.6,0.5,0.6666666666666666,1,1.0,0.09999999999999998,0.33333333333333337
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Split,3,1,0.5,0.6666666666666666,0.6,0.5555555555555556,1.0,2,1.0,-0.05555555555555558,-0.33333333333333337
+459543,2025-04-20,Group Stage,Week 5,Sentinels,2Game Esports,Haven,1,1,0.6,0.6666666666666666,0.8,0.6,1.0,0,,0.0,-0.33333333333333337
+459543,2025-04-20,Group Stage,Week 5,Sentinels,2Game Esports,Pearl,2,1,0.6,1.0,0.8,,,1,1.0,,
+473240,2025-04-20,Playoffs,Lower Round 2,Trace Esports,Bilibili Gaming,Fracture,1,0,0.7,,0.8,0.6,0.75,3,2.0,0.09999999999999998,
+473240,2025-04-20,Playoffs,Lower Round 2,Trace Esports,Bilibili Gaming,Lotus,2,0,0.6,0.75,0.6,,,4,2.0,,
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Lotus,1,0,0.5555555555555556,1.0,0.6,0.5,,0,,0.05555555555555558,
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Pearl,2,1,0.5,,0.4,0.6,0.6666666666666666,1,0.0,-0.09999999999999998,
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Split,3,0,0.6,0.6666666666666666,0.6,,,2,1.0,,
+458834,2025-04-21,Group Stage,Week 5,BOOM Esports,DetonatioN FocusMe,Fracture,1,1,0.8,,0.8,0.8,0.6666666666666666,0,,0.0,
+458834,2025-04-21,Group Stage,Week 5,BOOM Esports,DetonatioN FocusMe,Ascent,2,1,0.8,0.6666666666666666,0.8,0.1111111111111111,,1,1.0,0.6888888888888889,
+458834,2025-04-21,Group Stage,Week 5,DetonatioN FocusMe,BOOM Esports,Fracture,1,0,0.1111111111111111,,0.2,0.1,0.5,0,,0.0111111111111111,
+458834,2025-04-21,Group Stage,Week 5,DetonatioN FocusMe,BOOM Esports,Ascent,2,0,0.1,0.5,0.2,,,1,0.0,,
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Lotus,1,0,0.5,1.0,0.4,0.4444444444444444,0.5,0,,0.05555555555555558,0.5
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Pearl,2,1,0.4444444444444444,0.5,0.4,0.5,,1,0.0,-0.05555555555555558,
+459545,2025-04-21,Group Stage,Week 5,Evil Geniuses,LOUD,Split,3,1,0.5,,0.6,0.2,0.5,2,1.0,0.3,
+459546,2025-04-21,Group Stage,Week 5,LEVIATÁN,NRG,Fracture,1,0,0.3333333333333333,,0.6,0.3,,0,,0.033333333333333326,
+459546,2025-04-21,Group Stage,Week 5,LEVIATÁN,NRG,Icebox,2,0,0.3,,0.4,0.3,0.5,1,0.0,0.0,
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Lotus,1,1,0.2,0.5,0.2,0.3,,0,,-0.09999999999999998,
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Pearl,2,0,0.3,,0.4,0.3,0.0,1,1.0,0.0,
+459545,2025-04-21,Group Stage,Week 5,LOUD,Evil Geniuses,Split,3,0,0.3,0.0,0.4,,,2,1.0,,
+459546,2025-04-21,Group Stage,Week 5,NRG,LEVIATÁN,Fracture,1,1,0.3,0.5,0.2,0.3,,0,,0.0,
+459546,2025-04-21,Group Stage,Week 5,NRG,LEVIATÁN,Icebox,2,1,0.3,,0.2,,,1,1.0,,
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Haven,1,1,0.7,,0.8,0.7,1.0,0,,0.0,
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Ascent,2,0,0.7,1.0,0.8,0.7,1.0,1,1.0,0.0,0.0
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Lotus,3,0,0.7,1.0,0.6,0.2,0.0,2,1.0,0.49999999999999994,1.0
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Haven,1,0,0.2,0.0,0.2,0.1,,0,,0.1,
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Ascent,2,1,0.1,,0.2,0.2,0.0,1,0.0,-0.1,
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Lotus,3,1,0.2,0.0,0.2,,,2,1.0,,
+459852,2025-04-23,Group Stage,Week 5,BBL Esports,FUT Esports,Ascent,1,1,0.7,,0.8,0.8,0.5,0,,-0.10000000000000009,
+459852,2025-04-23,Group Stage,Week 5,BBL Esports,FUT Esports,Icebox,2,1,0.8,0.5,1.0,0.6,,1,1.0,0.20000000000000007,
+459852,2025-04-23,Group Stage,Week 5,FUT Esports,BBL Esports,Ascent,1,0,0.6,,0.4,0.5,,0,,0.09999999999999998,
+459852,2025-04-23,Group Stage,Week 5,FUT Esports,BBL Esports,Icebox,2,0,0.5,,0.4,,,1,0.0,,
+459853,2025-04-24,Group Stage,Week 5,Apeks,GIANTX,Lotus,1,0,0.2,0.3333333333333333,0.0,0.1,0.5,0,,0.1,-0.16666666666666669
+459853,2025-04-24,Group Stage,Week 5,Apeks,GIANTX,Ascent,2,0,0.1,0.5,0.0,0.3,0.0,1,0.0,-0.19999999999999998,0.5
+459853,2025-04-24,Group Stage,Week 5,GIANTX,Apeks,Lotus,1,1,0.3,0.0,0.2,0.4,,0,,-0.10000000000000003,
+459853,2025-04-24,Group Stage,Week 5,GIANTX,Apeks,Ascent,2,1,0.4,,0.4,,,1,1.0,,
+459854,2025-04-24,Group Stage,Week 5,Gentle Mates,KOI,Split,1,1,0.3,,0.0,0.4,1.0,0,,-0.10000000000000003,
+459854,2025-04-24,Group Stage,Week 5,Gentle Mates,KOI,Icebox,2,0,0.4,1.0,0.2,0.3,,1,1.0,0.10000000000000003,
+459854,2025-04-24,Group Stage,Week 5,Gentle Mates,KOI,Fracture,3,0,0.3,,0.2,0.0,,2,1.0,0.3,
+459854,2025-04-24,Group Stage,Week 5,KOI,Gentle Mates,Split,1,0,0.0,,0.0,0.0,0.0,0,,0.0,
+459854,2025-04-24,Group Stage,Week 5,KOI,Gentle Mates,Icebox,2,1,0.0,0.0,0.0,0.1,,1,0.0,-0.1,
+459854,2025-04-24,Group Stage,Week 5,KOI,Gentle Mates,Fracture,3,1,0.1,,0.2,,,2,1.0,,
+475897,2025-04-25,Playoffs,Upper Round 1,100 Thieves,MIBR,Split,1,0,0.6,0.5,0.6,0.6,0.6666666666666666,0,,0.0,-0.16666666666666663
+475897,2025-04-25,Playoffs,Upper Round 1,100 Thieves,MIBR,Icebox,2,0,0.6,0.6666666666666666,0.4,0.6,1.0,1,0.0,0.0,-0.33333333333333337
+475898,2025-04-25,Playoffs,Upper Round 1,Cloud9,Sentinels,Ascent,1,0,0.6,,0.6,0.5,0.75,0,,0.09999999999999998,
+475898,2025-04-25,Playoffs,Upper Round 1,Cloud9,Sentinels,Pearl,2,0,0.5,0.75,0.4,0.7,,1,0.0,-0.19999999999999996,
+475897,2025-04-25,Playoffs,Upper Round 1,MIBR,100 Thieves,Split,1,1,0.6,1.0,0.8,0.7,1.0,0,,-0.09999999999999998,0.0
+475897,2025-04-25,Playoffs,Upper Round 1,MIBR,100 Thieves,Icebox,2,1,0.7,1.0,0.8,,,1,1.0,,
+459855,2025-04-25,Group Stage,Week 5,Natus Vincere,Team Vitality,Haven,1,1,0.4,0.5,0.4,0.5,,0,,-0.09999999999999998,
+459855,2025-04-25,Group Stage,Week 5,Natus Vincere,Team Vitality,Icebox,2,1,0.5,,0.6,0.5555555555555556,0.0,1,1.0,-0.05555555555555558,
+475898,2025-04-25,Playoffs,Upper Round 1,Sentinels,Cloud9,Ascent,1,1,0.7,,0.8,0.7,1.0,0,,0.0,
+475898,2025-04-25,Playoffs,Upper Round 1,Sentinels,Cloud9,Pearl,2,1,0.7,1.0,0.8,,,1,1.0,,
+459855,2025-04-25,Group Stage,Week 5,Team Vitality,Natus Vincere,Haven,1,0,0.5555555555555556,0.0,0.4,0.5,,0,,0.05555555555555558,
+459855,2025-04-25,Group Stage,Week 5,Team Vitality,Natus Vincere,Icebox,2,0,0.5,,0.4,,,1,0.0,,
+475903,2025-04-26,Playoffs,Lower Round 1,100 Thieves,NRG,Fracture,1,1,0.5,0.5,0.2,0.5,0.6666666666666666,0,,0.0,-0.16666666666666663
+475903,2025-04-26,Playoffs,Lower Round 1,100 Thieves,NRG,Haven,2,1,0.5,0.6666666666666666,0.2,0.4,0.6666666666666666,1,1.0,0.09999999999999998,0.0
+475904,2025-04-26,Playoffs,Lower Round 1,Cloud9,Evil Geniuses,Fracture,1,0,0.4,,0.2,0.3,,0,,0.10000000000000003,
+475904,2025-04-26,Playoffs,Lower Round 1,Cloud9,Evil Geniuses,Icebox,2,0,0.3,,0.2,0.5,,1,0.0,-0.2,
+473834,2025-04-26,Playoffs,Upper Round 1,DRX,T1,Lotus,1,1,0.7,0.6666666666666666,0.6,0.7,,0,,0.0,
+473834,2025-04-26,Playoffs,Upper Round 1,DRX,T1,Fracture,2,1,0.7,,0.6,0.5,0.5,1,1.0,0.19999999999999996,
+475904,2025-04-26,Playoffs,Lower Round 1,Evil Geniuses,Cloud9,Fracture,1,1,0.5,,0.8,0.5,,0,,0.0,
+475904,2025-04-26,Playoffs,Lower Round 1,Evil Geniuses,Cloud9,Icebox,2,1,0.5,,0.8,,,1,1.0,,
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Haven,1,0,0.7,0.6666666666666666,0.6,0.6,,0,,0.09999999999999998,
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Icebox,2,1,0.6,,0.4,0.7,,1,0.0,-0.09999999999999998,
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Pearl,3,1,0.7,,0.4,0.5,0.6666666666666666,2,1.0,0.19999999999999996,
+475903,2025-04-26,Playoffs,Lower Round 1,NRG,100 Thieves,Fracture,1,0,0.4,0.6666666666666666,0.4,0.4,,0,,0.0,
+475903,2025-04-26,Playoffs,Lower Round 1,NRG,100 Thieves,Haven,2,0,0.4,,0.4,,,1,0.0,,
+473834,2025-04-26,Playoffs,Upper Round 1,T1,DRX,Lotus,1,0,0.5,0.5,0.2,0.4,,0,,0.09999999999999998,
+473834,2025-04-26,Playoffs,Upper Round 1,T1,DRX,Fracture,2,0,0.4,,0.0,,,1,0.0,,
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Haven,1,1,0.5,0.6666666666666666,0.6,0.5,,0,,0.0,
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Icebox,2,0,0.5,,0.6,0.5,,1,1.0,0.0,
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Pearl,3,0,0.5,,0.6,,,2,1.0,,
+473837,2025-04-27,Playoffs,Upper Semifinals,BOOM Esports,Gen.G,Split,1,0,0.8,,0.8,0.7,0.75,2,2.0,0.10000000000000009,
+473837,2025-04-27,Playoffs,Upper Semifinals,BOOM Esports,Gen.G,Ascent,2,0,0.7,0.75,0.6,0.7,,3,2.0,0.0,
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Fracture,1,1,0.7,,0.8,0.7,0.0,0,,0.0,
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Icebox,2,0,0.7,0.0,1.0,0.6,0.75,1,1.0,0.09999999999999998,-0.75
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Lotus,3,0,0.6,0.75,0.8,0.7,,2,1.0,-0.09999999999999998,
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Split,1,1,0.8,,0.6,0.8,,0,,0.0,
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Icebox,2,0,0.8,,0.8,0.7,1.0,1,1.0,0.10000000000000009,
+475900,2025-04-27,Playoffs,Upper Semifinals,G2 Esports,Sentinels,Ascent,3,0,0.7,1.0,0.6,0.8,1.0,2,1.0,-0.10000000000000009,0.0
+473837,2025-04-27,Playoffs,Upper Semifinals,Gen.G,BOOM Esports,Split,1,1,0.7,,0.4,0.7,0.0,2,0.0,0.0,
+473837,2025-04-27,Playoffs,Upper Semifinals,Gen.G,BOOM Esports,Ascent,2,1,0.7,0.0,0.6,,,3,1.0,,
+475899,2025-04-27,Playoffs,Upper Semifinals,KRÜ Esports,MIBR,Lotus,1,0,0.7,0.5,0.6,0.6,1.0,0,,0.09999999999999998,-0.5
+475899,2025-04-27,Playoffs,Upper Semifinals,KRÜ Esports,MIBR,Icebox,2,0,0.6,1.0,0.4,0.8,,1,0.0,-0.20000000000000007,
+475899,2025-04-27,Playoffs,Upper Semifinals,MIBR,KRÜ Esports,Lotus,1,1,0.8,,0.8,0.9,1.0,0,,-0.09999999999999998,
+475899,2025-04-27,Playoffs,Upper Semifinals,MIBR,KRÜ Esports,Icebox,2,1,0.9,1.0,0.8,,,1,1.0,,
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Fracture,1,0,0.7,,0.6,0.6,,0,,0.09999999999999998,
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Icebox,2,1,0.6,,0.4,0.6,0.6666666666666666,1,0.0,0.0,
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Lotus,3,1,0.6,0.6666666666666666,0.4,,,2,1.0,,
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Split,1,0,0.8,1.0,1.0,0.8,,0,,0.0,
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Icebox,2,1,0.8,,0.8,0.8,,1,0.0,0.0,
+475900,2025-04-27,Playoffs,Upper Semifinals,Sentinels,G2 Esports,Ascent,3,1,0.8,,0.8,,,2,1.0,,
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Haven,1,0,0.6,0.75,0.4,0.5,0.3333333333333333,0,,0.09999999999999998,0.4166666666666667
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Split,2,1,0.5,0.3333333333333333,0.4,0.5,,1,0.0,0.0,
+475905,2025-04-28,Playoffs,Lower Round 2,100 Thieves,G2 Esports,Pearl,3,0,0.5,,0.6,0.6,0.6666666666666666,2,1.0,-0.09999999999999998,
+475906,2025-04-28,Playoffs,Lower Round 2,Evil Geniuses,KRÜ Esports,Lotus,1,1,0.6,0.6666666666666666,0.8,0.7,,2,2.0,-0.09999999999999998,
+475906,2025-04-28,Playoffs,Lower Round 2,Evil Geniuses,KRÜ Esports,Icebox,2,1,0.7,,1.0,0.5,0.3333333333333333,3,3.0,0.19999999999999996,
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Haven,1,1,0.6,0.6666666666666666,0.4,0.6,,0,,0.0,
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Split,2,0,0.6,,0.6,0.5,0.5,1,1.0,0.09999999999999998,
+475905,2025-04-28,Playoffs,Lower Round 2,G2 Esports,100 Thieves,Pearl,3,1,0.5,0.5,0.4,,,2,1.0,,
+475906,2025-04-28,Playoffs,Lower Round 2,KRÜ Esports,Evil Geniuses,Lotus,1,0,0.5,0.3333333333333333,0.4,0.4,0.75,2,0.0,0.09999999999999998,-0.4166666666666667
+475906,2025-04-28,Playoffs,Lower Round 2,KRÜ Esports,Evil Geniuses,Icebox,2,0,0.4,0.75,0.4,,,3,0.0,,
+473242,2025-05-02,Playoffs,Lower Round 3,Bilibili Gaming,EDward Gaming,Fracture,1,0,0.5,1.0,0.4,0.4,0.5,0,,0.09999999999999998,0.5
+473242,2025-05-02,Playoffs,Lower Round 3,Bilibili Gaming,EDward Gaming,Icebox,2,1,0.4,0.5,0.4,0.4,0.6666666666666666,1,0.0,0.0,-0.16666666666666663
+473242,2025-05-02,Playoffs,Lower Round 3,Bilibili Gaming,EDward Gaming,Pearl,3,1,0.4,0.6666666666666666,0.6,0.6,0.6666666666666666,2,1.0,-0.19999999999999996,0.0
+473242,2025-05-02,Playoffs,Lower Round 3,EDward Gaming,Bilibili Gaming,Fracture,1,1,0.6,0.6666666666666666,0.4,0.7,1.0,0,,-0.09999999999999998,-0.33333333333333337
+473242,2025-05-02,Playoffs,Lower Round 3,EDward Gaming,Bilibili Gaming,Icebox,2,0,0.7,1.0,0.6,0.6,,1,1.0,0.09999999999999998,
+473242,2025-05-02,Playoffs,Lower Round 3,EDward Gaming,Bilibili Gaming,Pearl,3,0,0.6,,0.6,,,2,1.0,,
+459856,2025-05-02,Group Stage,Week 5,Karmine Corp,Team Liquid,Icebox,1,1,0.6,1.0,0.6,0.6,0.5,0,,0.0,0.5
+459856,2025-05-02,Group Stage,Week 5,Karmine Corp,Team Liquid,Lotus,2,0,0.6,0.5,0.6,0.6,,1,1.0,0.0,
+459856,2025-05-02,Group Stage,Week 5,Karmine Corp,Team Liquid,Split,3,0,0.6,,0.4,0.7,,2,1.0,-0.09999999999999998,
+459856,2025-05-02,Group Stage,Week 5,Team Liquid,Karmine Corp,Icebox,1,0,0.7,,1.0,0.6,1.0,0,,0.09999999999999998,
+459856,2025-05-02,Group Stage,Week 5,Team Liquid,Karmine Corp,Lotus,2,1,0.6,1.0,0.8,0.7,1.0,1,0.0,-0.09999999999999998,0.0
+459856,2025-05-02,Group Stage,Week 5,Team Liquid,Karmine Corp,Split,3,1,0.7,1.0,0.8,,,2,1.0,,
+473241,2025-05-02,Playoffs,Upper Final,Wolves Esports,Xi Lai Gaming,Pearl,1,0,0.7,1.0,1.0,0.7,1.0,2,0.0,0.0,0.0
+473241,2025-05-02,Playoffs,Upper Final,Wolves Esports,Xi Lai Gaming,Lotus,2,0,0.7,1.0,0.8,0.8,1.0,3,0.0,-0.10000000000000009,0.0
+473241,2025-05-02,Playoffs,Upper Final,Xi Lai Gaming,Wolves Esports,Pearl,1,1,0.8,1.0,0.8,0.8,0.8,2,2.0,0.0,0.19999999999999996
+473241,2025-05-02,Playoffs,Upper Final,Xi Lai Gaming,Wolves Esports,Lotus,2,1,0.8,0.8,1.0,,,3,3.0,,
+473243,2025-05-03,Playoffs,Lower Final,Bilibili Gaming,Wolves Esports,Pearl,1,1,0.5,0.75,0.8,0.6,0.5,5,2.0,-0.09999999999999998,0.25
+473243,2025-05-03,Playoffs,Lower Final,Bilibili Gaming,Wolves Esports,Lotus,2,1,0.6,0.5,0.8,0.6,0.6666666666666666,6,3.0,0.0,-0.16666666666666663
+473243,2025-05-03,Playoffs,Lower Final,Bilibili Gaming,Wolves Esports,Icebox,3,1,0.6,0.6666666666666666,0.8,0.7,0.75,7,4.0,-0.09999999999999998,-0.08333333333333337
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Lotus,1,1,0.8,0.75,1.0,0.9,,0,,-0.09999999999999998,
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Split,2,0,0.9,,1.0,0.8,0.6666666666666666,1,1.0,0.09999999999999998,
+475907,2025-05-03,Playoffs,Lower Round 3,Evil Geniuses,G2 Esports,Pearl,3,0,0.8,0.6666666666666666,0.8,0.6,1.0,2,1.0,0.20000000000000007,-0.33333333333333337
+459857,2025-05-03,Group Stage,Week 5,FNATIC,Team Heretics,Haven,1,0,0.8,1.0,0.8,0.7,1.0,0,,0.10000000000000009,0.0
+459857,2025-05-03,Group Stage,Week 5,FNATIC,Team Heretics,Lotus,2,0,0.7,1.0,0.6,0.8,1.0,1,0.0,-0.10000000000000009,0.0
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Lotus,1,0,0.6,1.0,0.4,0.5,0.5,0,,0.09999999999999998,0.5
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Split,2,1,0.5,0.5,0.4,0.5,0.6666666666666666,1,0.0,0.0,-0.16666666666666663
+475907,2025-05-03,Playoffs,Lower Round 3,G2 Esports,Evil Geniuses,Pearl,3,1,0.5,0.6666666666666666,0.6,,,2,1.0,,
+475901,2025-05-03,Playoffs,Upper Final,MIBR,Sentinels,Lotus,1,0,0.9,1.0,1.0,0.8,1.0,0,,0.09999999999999998,0.0
+475901,2025-05-03,Playoffs,Upper Final,MIBR,Sentinels,Split,2,0,0.8,1.0,0.8,0.8,0.0,1,0.0,0.0,1.0
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Haven,1,0,0.5,,0.8,0.5,0.6666666666666666,3,1.0,0.0,
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Pearl,2,1,0.5,0.6666666666666666,0.6,0.6,,4,1.0,-0.09999999999999998,
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Ascent,3,0,0.6,,0.6,0.5,0.75,5,2.0,0.09999999999999998,
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Fracture,1,0,0.6,0.5,0.8,0.5,0.5,0,,0.09999999999999998,0.0
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Ascent,2,1,0.5,0.5,0.8,0.6,0.5,1,0.0,-0.09999999999999998,0.0
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Lotus,3,1,0.6,0.5,0.8,0.3,0.5,2,1.0,0.3,0.0
+475901,2025-05-03,Playoffs,Upper Final,Sentinels,MIBR,Lotus,1,1,0.8,0.0,0.8,0.8,0.6666666666666666,0,,0.0,-0.6666666666666666
+475901,2025-05-03,Playoffs,Upper Final,Sentinels,MIBR,Split,2,1,0.8,0.6666666666666666,0.8,,,1,1.0,,
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Fracture,1,1,0.3,0.5,0.0,0.3,,0,,0.0,
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Ascent,2,0,0.3,,0.2,0.3,0.3333333333333333,1,1.0,0.0,
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Lotus,3,0,0.3,0.3333333333333333,0.2,,,2,1.0,,
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Haven,1,1,0.5,0.75,0.6,0.6,0.0,3,2.0,-0.09999999999999998,0.75
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Pearl,2,0,0.6,0.0,0.6,0.5,,4,3.0,0.09999999999999998,
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Ascent,3,1,0.5,,0.4,,,5,3.0,,
+459857,2025-05-03,Group Stage,Week 5,Team Heretics,FNATIC,Haven,1,1,0.8,1.0,1.0,0.9,,0,,-0.09999999999999998,
+459857,2025-05-03,Group Stage,Week 5,Team Heretics,FNATIC,Lotus,2,1,0.9,,1.0,,,1,1.0,,
+473243,2025-05-03,Playoffs,Lower Final,Wolves Esports,Bilibili Gaming,Pearl,1,0,0.7,0.75,0.6,0.6,0.6666666666666666,5,3.0,0.09999999999999998,0.08333333333333337
+473243,2025-05-03,Playoffs,Lower Final,Wolves Esports,Bilibili Gaming,Lotus,2,0,0.6,0.6666666666666666,0.4,0.5,0.5,6,3.0,0.09999999999999998,0.16666666666666663
+473243,2025-05-03,Playoffs,Lower Final,Wolves Esports,Bilibili Gaming,Icebox,3,0,0.5,0.5,0.2,,,7,3.0,,
+473840,2025-05-04,Playoffs,Lower Round 2,BOOM Esports,Paper Rex,Lotus,1,0,0.6,,0.6,0.6,1.0,3,2.0,0.0,
+473840,2025-05-04,Playoffs,Lower Round 2,BOOM Esports,Paper Rex,Fracture,2,0,0.6,1.0,0.4,0.6,0.6,4,2.0,0.0,0.4
+473244,2025-05-04,Playoffs,Grand Final,Bilibili Gaming,Xi Lai Gaming,Fracture,1,0,0.7,0.8,1.0,0.7,0.6666666666666666,3,2.0,0.0,0.13333333333333341
+473244,2025-05-04,Playoffs,Grand Final,Bilibili Gaming,Xi Lai Gaming,Lotus,2,0,0.7,0.6666666666666666,0.8,0.7,0.8,4,2.0,0.0,-0.13333333333333341
+473244,2025-05-04,Playoffs,Grand Final,Bilibili Gaming,Xi Lai Gaming,Pearl,3,1,0.7,0.8,0.6,0.7,0.3333333333333333,5,2.0,0.0,0.46666666666666673
+473244,2025-05-04,Playoffs,Grand Final,Bilibili Gaming,Xi Lai Gaming,Haven,4,0,0.7,0.3333333333333333,0.6,0.9,0.75,6,3.0,-0.20000000000000007,-0.4166666666666667
+473839,2025-05-04,Playoffs,Lower Round 2,DRX,TALON,Icebox,1,1,0.6,0.0,0.6,0.6,1.0,0,,0.0,-1.0
+473839,2025-05-04,Playoffs,Lower Round 2,DRX,TALON,Fracture,2,1,0.6,1.0,0.6,0.5,0.5,1,1.0,0.09999999999999998,0.5
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Haven,1,0,0.6,0.75,0.6,0.5,0.75,3,2.0,0.09999999999999998,0.0
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Lotus,2,1,0.5,0.75,0.6,0.5,0.6666666666666666,4,2.0,0.0,0.08333333333333337
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Split,3,1,0.5,0.6666666666666666,0.6,0.6,0.75,5,3.0,-0.09999999999999998,-0.08333333333333337
+475908,2025-05-04,Playoffs,Lower Final,G2 Esports,MIBR,Ascent,4,1,0.6,0.75,0.8,0.7,0.6666666666666666,6,4.0,-0.09999999999999998,0.08333333333333337
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Haven,1,1,0.7,0.6666666666666666,0.6,0.7,0.6666666666666666,3,1.0,0.0,0.0
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Lotus,2,0,0.7,0.6666666666666666,0.6,0.6,0.75,4,2.0,0.09999999999999998,-0.08333333333333337
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Split,3,0,0.6,0.75,0.4,0.6,0.0,5,2.0,0.0,0.75
+475908,2025-05-04,Playoffs,Lower Final,MIBR,G2 Esports,Ascent,4,0,0.6,0.0,0.2,,,6,2.0,,
+473840,2025-05-04,Playoffs,Lower Round 2,Paper Rex,BOOM Esports,Lotus,1,1,0.6,0.6,0.8,0.7,0.3333333333333333,3,1.0,-0.09999999999999998,0.26666666666666666
+473840,2025-05-04,Playoffs,Lower Round 2,Paper Rex,BOOM Esports,Fracture,2,1,0.7,0.3333333333333333,0.8,,,4,2.0,,
+473839,2025-05-04,Playoffs,Lower Round 2,TALON,DRX,Icebox,1,0,0.5,0.5,0.4,0.5,1.0,0,,0.0,-0.5
+473839,2025-05-04,Playoffs,Lower Round 2,TALON,DRX,Fracture,2,0,0.5,1.0,0.4,,,1,0.0,,
+473244,2025-05-04,Playoffs,Grand Final,Xi Lai Gaming,Bilibili Gaming,Fracture,1,1,0.9,0.75,1.0,0.9,0.8333333333333334,3,1.0,0.0,-0.08333333333333337
+473244,2025-05-04,Playoffs,Grand Final,Xi Lai Gaming,Bilibili Gaming,Lotus,2,1,0.9,0.8333333333333334,1.0,0.9,1.0,4,2.0,0.0,-0.16666666666666663
+473244,2025-05-04,Playoffs,Grand Final,Xi Lai Gaming,Bilibili Gaming,Pearl,3,0,0.9,1.0,1.0,0.8,,5,3.0,0.09999999999999998,
+473244,2025-05-04,Playoffs,Grand Final,Xi Lai Gaming,Bilibili Gaming,Haven,4,1,0.8,,0.8,,,6,3.0,,
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Haven,1,1,0.7,0.6,0.8,0.7,0.75,3,1.0,0.0,-0.15000000000000002
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Split,2,1,0.7,0.75,0.8,0.8,0.75,4,2.0,-0.10000000000000009,0.0
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Pearl,3,0,0.8,0.75,1.0,0.7,0.8,5,3.0,0.10000000000000009,-0.050000000000000044
+475902,2025-05-05,Playoffs,Grand Final,G2 Esports,Sentinels,Ascent,4,1,0.7,0.8,0.8,0.9,0.75,6,3.0,-0.20000000000000007,0.050000000000000044
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Haven,1,0,0.9,0.75,0.8,0.8,0.75,3,2.0,0.09999999999999998,0.0
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Split,2,0,0.8,0.75,0.8,0.7,1.0,4,2.0,0.10000000000000009,-0.25
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Pearl,3,1,0.7,1.0,0.6,0.7,1.0,5,2.0,0.0,0.0
+475902,2025-05-05,Playoffs,Grand Final,Sentinels,G2 Esports,Ascent,4,0,0.7,1.0,0.6,,,6,3.0,,
+482503,2025-05-08,Playoffs,Upper Round 1,BBL Esports,Natus Vincere,Lotus,1,1,0.8,,1.0,0.8,0.5,0,,0.0,
+482503,2025-05-08,Playoffs,Upper Round 1,BBL Esports,Natus Vincere,Fracture,2,1,0.8,0.5,1.0,0.6,,1,1.0,0.20000000000000007,
+482503,2025-05-08,Playoffs,Upper Round 1,Natus Vincere,BBL Esports,Lotus,1,0,0.6,,0.6,0.6,0.0,0,,0.0,
+482503,2025-05-08,Playoffs,Upper Round 1,Natus Vincere,BBL Esports,Fracture,2,0,0.6,0.0,0.4,,,1,0.0,,
+473842,2025-05-09,Playoffs,Lower Round 3,DRX,Paper Rex,Lotus,1,0,0.7,0.6,0.6,0.7,0.25,3,2.0,0.0,0.35
+473842,2025-05-09,Playoffs,Lower Round 3,DRX,Paper Rex,Icebox,2,0,0.7,0.25,0.4,0.8,0.6666666666666666,4,2.0,-0.10000000000000009,-0.41666666666666663
+482504,2025-05-09,Playoffs,Upper Round 1,FNATIC,FUT Esports,Split,1,1,0.6,0.6666666666666666,0.4,0.7,0.75,0,,-0.09999999999999998,-0.08333333333333337
+482504,2025-05-09,Playoffs,Upper Round 1,FNATIC,FUT Esports,Lotus,2,1,0.7,0.75,0.6,0.4,,1,1.0,0.29999999999999993,
+482504,2025-05-09,Playoffs,Upper Round 1,FUT Esports,FNATIC,Split,1,0,0.4,,0.4,0.4,0.75,0,,0.0,
+482504,2025-05-09,Playoffs,Upper Round 1,FUT Esports,FNATIC,Lotus,2,0,0.4,0.75,0.2,,,1,0.0,,
+473841,2025-05-09,Playoffs,Upper Final,Gen.G,Rex Regum Qeon,Lotus,1,1,0.7,1.0,0.8,0.7,,0,,0.0,
+473841,2025-05-09,Playoffs,Upper Final,Gen.G,Rex Regum Qeon,Icebox,2,1,0.7,,1.0,0.6,0.75,1,1.0,0.09999999999999998,
+482505,2025-05-09,Playoffs,Lower Round 1,Karmine Corp,Natus Vincere,Icebox,1,1,0.6,1.0,0.4,0.6,,0,,0.0,
+482505,2025-05-09,Playoffs,Lower Round 1,Karmine Corp,Natus Vincere,Split,2,0,0.6,,0.6,0.5,,1,1.0,0.09999999999999998,
+482505,2025-05-09,Playoffs,Lower Round 1,Karmine Corp,Natus Vincere,Ascent,3,0,0.5,,0.4,0.5,,2,1.0,0.0,
+482505,2025-05-09,Playoffs,Lower Round 1,Natus Vincere,Karmine Corp,Icebox,1,0,0.5,,0.4,0.4,0.6666666666666666,0,,0.09999999999999998,
+482505,2025-05-09,Playoffs,Lower Round 1,Natus Vincere,Karmine Corp,Split,2,1,0.4,0.6666666666666666,0.4,0.5,,1,0.0,-0.09999999999999998,
+482505,2025-05-09,Playoffs,Lower Round 1,Natus Vincere,Karmine Corp,Ascent,3,1,0.5,,0.4,,,2,1.0,,
+473842,2025-05-09,Playoffs,Lower Round 3,Paper Rex,DRX,Lotus,1,1,0.8,0.6666666666666666,0.8,0.9,,3,1.0,-0.09999999999999998,
+473842,2025-05-09,Playoffs,Lower Round 3,Paper Rex,DRX,Icebox,2,1,0.9,,1.0,,,4,2.0,,
+473841,2025-05-09,Playoffs,Upper Final,Rex Regum Qeon,Gen.G,Lotus,1,0,0.6,0.75,0.4,0.5,1.0,0,,0.09999999999999998,-0.25
+473841,2025-05-09,Playoffs,Upper Final,Rex Regum Qeon,Gen.G,Icebox,2,0,0.5,1.0,0.4,,,1,0.0,,
+482507,2025-05-10,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Icebox,1,0,0.9,0.6666666666666666,1.0,0.8,0.5,0,,0.09999999999999998,0.16666666666666663
+482507,2025-05-10,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Ascent,2,0,0.8,0.5,0.8,0.9,1.0,1,0.0,-0.09999999999999998,-0.5
+482506,2025-05-10,Playoffs,Lower Round 1,FUT Esports,Team Vitality,Split,1,1,0.3,0.0,0.0,0.3,,0,,0.0,
+482506,2025-05-10,Playoffs,Lower Round 1,FUT Esports,Team Vitality,Fracture,2,1,0.3,,0.2,0.4,1.0,1,1.0,-0.10000000000000003,
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Fracture,1,1,0.9,0.5,1.0,0.9,,0,,0.0,
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Split,2,0,0.9,,1.0,0.8,0.5,1,1.0,0.09999999999999998,
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Pearl,3,0,0.8,0.5,0.8,0.7,1.0,2,1.0,0.10000000000000009,-0.5
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Icebox,4,1,0.7,1.0,0.6,0.8,0.6666666666666666,3,1.0,-0.10000000000000009,0.33333333333333337
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Ascent,5,0,0.8,0.6666666666666666,0.6,0.5,,4,2.0,0.30000000000000004,
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Fracture,1,0,0.5,,0.4,0.4,0.5,0,,0.09999999999999998,
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Split,2,1,0.4,0.5,0.4,0.4,0.0,1,0.0,0.0,0.5
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Pearl,3,1,0.4,0.0,0.4,0.4,0.6666666666666666,2,1.0,0.0,-0.6666666666666666
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Icebox,4,0,0.4,0.6666666666666666,0.4,0.4,0.6666666666666666,3,2.0,0.0,0.0
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Ascent,5,1,0.4,0.6666666666666666,0.4,,,4,2.0,,
+482507,2025-05-10,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Icebox,1,1,0.9,1.0,1.0,0.9,,0,,0.0,
+482507,2025-05-10,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Ascent,2,1,0.9,,1.0,,,1,1.0,,
+482506,2025-05-10,Playoffs,Lower Round 1,Team Vitality,FUT Esports,Split,1,0,0.4,1.0,0.4,0.3,,0,,0.10000000000000003,
+482506,2025-05-10,Playoffs,Lower Round 1,Team Vitality,FUT Esports,Fracture,2,0,0.3,,0.4,,,1,0.0,,
+482510,2025-05-11,Playoffs,Lower Round 2,BBL Esports,FUT Esports,Ascent,1,1,0.8,0.3333333333333333,0.6,0.8,,2,2.0,0.0,
+482510,2025-05-11,Playoffs,Lower Round 2,BBL Esports,FUT Esports,Split,2,1,0.8,,0.6,0.8,1.0,3,3.0,0.0,
+482510,2025-05-11,Playoffs,Lower Round 2,BBL Esports,FUT Esports,Haven,3,0,0.8,1.0,0.6,0.4,0.5,4,4.0,0.4,0.5
+482508,2025-05-11,Playoffs,Upper Semifinals,FNATIC,Team Liquid,Split,1,1,0.7,0.75,0.6,0.7,,0,,0.0,
+482508,2025-05-11,Playoffs,Upper Semifinals,FNATIC,Team Liquid,Icebox,2,0,0.7,,0.6,0.6,,1,1.0,0.09999999999999998,
+482508,2025-05-11,Playoffs,Upper Semifinals,FNATIC,Team Liquid,Fracture,3,1,0.6,,0.6,0.8,1.0,2,1.0,-0.20000000000000007,
+482510,2025-05-11,Playoffs,Lower Round 2,FUT Esports,BBL Esports,Ascent,1,0,0.4,0.5,0.4,0.4,0.3333333333333333,2,0.0,0.0,0.16666666666666669
+482510,2025-05-11,Playoffs,Lower Round 2,FUT Esports,BBL Esports,Split,2,0,0.4,0.3333333333333333,0.4,0.3,,3,0.0,0.10000000000000003,
+482510,2025-05-11,Playoffs,Lower Round 2,FUT Esports,BBL Esports,Haven,3,1,0.3,,0.4,,,4,0.0,,
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Haven,1,1,0.7,0.5,1.0,0.7,0.3333333333333333,2,2.0,0.0,0.16666666666666669
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Ascent,2,0,0.7,0.3333333333333333,1.0,0.7,1.0,3,3.0,0.0,-0.6666666666666667
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Lotus,3,0,0.7,1.0,0.8,0.7,1.0,4,3.0,0.0,0.0
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Icebox,4,0,0.7,1.0,0.6,0.5,1.0,5,3.0,0.19999999999999996,0.0
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Haven,1,0,0.5,1.0,0.6,0.5,0.75,2,0.0,0.0,0.25
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Ascent,2,1,0.5,0.75,0.6,0.5,0.6,3,0.0,0.0,0.15000000000000002
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Lotus,3,1,0.5,0.6,0.6,0.5,0.5,4,1.0,0.0,0.09999999999999998
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Icebox,4,1,0.5,0.5,0.6,,,5,2.0,,
+482508,2025-05-11,Playoffs,Upper Semifinals,Team Liquid,FNATIC,Split,1,0,0.8,1.0,0.8,0.7,0.0,0,,0.10000000000000009,1.0
+482508,2025-05-11,Playoffs,Upper Semifinals,Team Liquid,FNATIC,Icebox,2,1,0.7,0.0,0.6,0.8,,1,0.0,-0.10000000000000009,
+482508,2025-05-11,Playoffs,Upper Semifinals,Team Liquid,FNATIC,Fracture,3,0,0.8,,0.6,,,2,1.0,,
+482509,2025-05-12,Playoffs,Lower Round 2,Natus Vincere,Team Liquid,Icebox,1,1,0.5,0.5,0.4,0.5,0.75,0,,0.0,-0.25
+482509,2025-05-12,Playoffs,Lower Round 2,Natus Vincere,Team Liquid,Split,2,0,0.5,0.75,0.6,0.5,,1,1.0,0.0,
+482509,2025-05-12,Playoffs,Lower Round 2,Natus Vincere,Team Liquid,Ascent,3,0,0.5,,0.6,0.7,0.3333333333333333,2,1.0,-0.19999999999999996,
+482509,2025-05-12,Playoffs,Lower Round 2,Team Liquid,Natus Vincere,Icebox,1,0,0.7,0.3333333333333333,0.6,0.6,0.8,0,,0.09999999999999998,-0.46666666666666673
+482509,2025-05-12,Playoffs,Lower Round 2,Team Liquid,Natus Vincere,Split,2,1,0.6,0.8,0.4,0.6,,1,0.0,0.0,
+482509,2025-05-12,Playoffs,Lower Round 2,Team Liquid,Natus Vincere,Ascent,3,1,0.6,,0.4,,,2,1.0,,
+482515,2025-05-16,Playoffs,Upper Final,FNATIC,Team Heretics,Fracture,1,1,0.6,1.0,0.8,0.7,,2,0.0,-0.09999999999999998,
+482515,2025-05-16,Playoffs,Upper Final,FNATIC,Team Heretics,Icebox,2,1,0.7,,0.8,0.9,,3,1.0,-0.20000000000000007,
+482515,2025-05-16,Playoffs,Upper Final,Team Heretics,FNATIC,Fracture,1,0,0.9,,1.0,0.9,1.0,2,2.0,0.0,
+482515,2025-05-16,Playoffs,Upper Final,Team Heretics,FNATIC,Icebox,2,0,0.9,1.0,0.8,,,3,2.0,,
+482511,2025-05-17,Playoffs,Lower Round 3,BBL Esports,Team Liquid,Haven,1,0,0.7,0.6666666666666666,0.4,0.6,,3,1.0,0.09999999999999998,
+482511,2025-05-17,Playoffs,Lower Round 3,BBL Esports,Team Liquid,Split,2,1,0.6,,0.4,0.6,0.6666666666666666,4,1.0,0.0,
+482511,2025-05-17,Playoffs,Lower Round 3,BBL Esports,Team Liquid,Fracture,3,0,0.6,0.6666666666666666,0.6,0.6,0.0,5,2.0,0.0,0.6666666666666666
+482512,2025-05-17,Playoffs,Lower Final,Team Heretics,Team Liquid,Haven,1,1,0.8,1.0,0.6,0.8,0.5,0,,0.0,0.5
+482512,2025-05-17,Playoffs,Lower Final,Team Heretics,Team Liquid,Ascent,2,1,0.8,0.5,0.6,0.8,0.75,1,1.0,0.0,-0.25
+482512,2025-05-17,Playoffs,Lower Final,Team Heretics,Team Liquid,Icebox,3,1,0.8,0.75,0.6,0.6,0.3333333333333333,2,2.0,0.20000000000000007,0.4166666666666667
+482511,2025-05-17,Playoffs,Lower Round 3,Team Liquid,BBL Esports,Haven,1,1,0.6,0.0,0.6,0.6,0.8333333333333334,3,2.0,0.0,-0.8333333333333334
+482512,2025-05-17,Playoffs,Lower Final,Team Liquid,Team Heretics,Haven,1,0,0.6,0.3333333333333333,0.6,0.5,1.0,0,,0.09999999999999998,-0.6666666666666667
+482511,2025-05-17,Playoffs,Lower Round 3,Team Liquid,BBL Esports,Split,2,0,0.6,0.8333333333333334,0.6,0.4,0.5,4,3.0,0.19999999999999996,0.33333333333333337
+482512,2025-05-17,Playoffs,Lower Final,Team Liquid,Team Heretics,Ascent,2,0,0.5,1.0,0.6,0.5,0.25,1,0.0,0.0,0.75
+482511,2025-05-17,Playoffs,Lower Round 3,Team Liquid,BBL Esports,Fracture,3,1,0.4,0.5,0.4,,,5,3.0,,
+482512,2025-05-17,Playoffs,Lower Final,Team Liquid,Team Heretics,Icebox,3,0,0.5,0.25,0.4,,,2,0.0,,
+482513,2025-05-18,Playoffs,Grand Final,FNATIC,Team Heretics,Split,1,1,0.7,0.8,0.8,0.7,0.5,4,2.0,0.0,0.30000000000000004
+482513,2025-05-18,Playoffs,Grand Final,FNATIC,Team Heretics,Icebox,2,1,0.7,0.5,0.8,0.8,1.0,5,3.0,-0.10000000000000009,-0.5
+482513,2025-05-18,Playoffs,Grand Final,FNATIC,Team Heretics,Fracture,3,1,0.8,1.0,1.0,0.8,0.5,6,4.0,0.0,0.5
+482513,2025-05-18,Playoffs,Grand Final,Team Heretics,FNATIC,Split,1,0,0.8,0.5,0.6,0.7,0.8,4,2.0,0.10000000000000009,-0.30000000000000004
+482513,2025-05-18,Playoffs,Grand Final,Team Heretics,FNATIC,Icebox,2,0,0.7,0.8,0.6,0.6,,5,2.0,0.09999999999999998,
+482513,2025-05-18,Playoffs,Grand Final,Team Heretics,FNATIC,Fracture,3,0,0.6,,0.6,,,6,2.0,,
+506930,2025-07-03,Group Stage,Week 1,EDward Gaming,Titan Esports Club,Sunset,1,1,0.5,,0.4,0.5,,3,2.0,0.0,
+506930,2025-07-03,Group Stage,Week 1,EDward Gaming,Titan Esports Club,Corrode,2,1,0.5,,0.6,0.4,,4,3.0,0.09999999999999998,
+506930,2025-07-03,Group Stage,Week 1,Titan Esports Club,EDward Gaming,Sunset,1,0,0.4,,0.2,0.3,,3,1.0,0.10000000000000003,
+506930,2025-07-03,Group Stage,Week 1,Titan Esports Club,EDward Gaming,Corrode,2,0,0.3,,0.2,,,4,1.0,,
+506931,2025-07-04,Group Stage,Week 1,Bilibili Gaming,TYLOO,Bind,1,1,0.6,,0.4,0.7,0.5,0,,-0.09999999999999998,
+506931,2025-07-04,Group Stage,Week 1,Bilibili Gaming,TYLOO,Lotus,2,1,0.7,0.5,0.4,0.4,,1,1.0,0.29999999999999993,
+506931,2025-07-04,Group Stage,Week 1,TYLOO,Bilibili Gaming,Bind,1,0,0.4,,0.6,0.4,,0,,0.0,
+506931,2025-07-04,Group Stage,Week 1,TYLOO,Bilibili Gaming,Lotus,2,0,0.4,,0.4,,,1,0.0,,
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Sunset,1,1,0.1,,0.2,0.2,0.3333333333333333,2,0.0,-0.1,
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Lotus,2,0,0.2,0.3333333333333333,0.4,0.2,,3,1.0,0.0,
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Ascent,3,0,0.2,,0.4,0.9,,4,1.0,-0.7,
+506933,2025-07-05,Group Stage,Week 1,FunPlus Phoenix,Wolves Esports,Sunset,1,1,0.3,,0.0,0.3,,0,,0.0,
+506933,2025-07-05,Group Stage,Week 1,FunPlus Phoenix,Wolves Esports,Corrode,2,1,0.3,,0.2,0.5,,1,1.0,-0.2,
+506933,2025-07-05,Group Stage,Week 1,Wolves Esports,FunPlus Phoenix,Sunset,1,0,0.5,,0.0,0.4,,0,,0.09999999999999998,
+506933,2025-07-05,Group Stage,Week 1,Wolves Esports,FunPlus Phoenix,Corrode,2,0,0.4,,0.0,,,1,0.0,,
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Sunset,1,0,0.9,,0.8,0.8,0.8571428571428571,2,2.0,0.09999999999999998,
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Lotus,2,1,0.8,0.8571428571428571,0.6,0.8,,3,2.0,0.0,
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Ascent,3,1,0.8,,0.6,,,4,3.0,,
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Lotus,1,1,0.5,0.75,0.6,0.5,0.0,2,2.0,0.0,0.75
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Icebox,2,0,0.5,0.0,0.6,0.4,0.5,3,3.0,0.09999999999999998,-0.5
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Ascent,3,1,0.4,0.5,0.4,0.3,0.0,4,3.0,0.10000000000000003,0.5
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Icebox,1,0,0.4,1.0,0.6,0.4,0.0,2,0.0,0.0,1.0
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Lotus,2,1,0.4,0.0,0.4,0.4,0.0,3,0.0,0.0,0.0
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Haven,3,0,0.4,0.0,0.4,0.5,,4,1.0,-0.09999999999999998,
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Lotus,1,0,0.3,0.0,0.0,0.2,0.5,2,0.0,0.09999999999999998,-0.5
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Icebox,2,1,0.2,0.5,0.0,0.2,0.5,3,0.0,0.0,0.0
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Ascent,3,0,0.2,0.5,0.2,,,4,1.0,,
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Icebox,1,1,0.5,,0.6,0.6,0.6,2,2.0,-0.09999999999999998,
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Lotus,2,0,0.6,0.6,0.6,0.5,1.0,3,3.0,0.09999999999999998,-0.4
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Haven,3,1,0.5,1.0,0.4,,,4,3.0,,
+508815,2025-07-15,Group Stage,Week 1,BOOM Esports,TALON,Bind,1,0,0.5,,0.2,0.4,,0,,0.09999999999999998,
+508815,2025-07-15,Group Stage,Week 1,BOOM Esports,TALON,Icebox,2,0,0.4,,0.0,0.5,,1,0.0,-0.09999999999999998,
+508816,2025-07-15,Group Stage,Week 1,Nongshim RedForce,Team Secret,Sunset,1,0,0.5,,0.4,0.5,0.0,2,2.0,0.0,
+508816,2025-07-15,Group Stage,Week 1,Nongshim RedForce,Team Secret,Ascent,2,1,0.5,0.0,0.4,0.6,0.5,3,2.0,-0.09999999999999998,-0.5
+508816,2025-07-15,Group Stage,Week 1,Nongshim RedForce,Team Secret,Lotus,3,1,0.6,0.5,0.4,0.3,,4,3.0,0.3,
+508815,2025-07-15,Group Stage,Week 1,TALON,BOOM Esports,Bind,1,1,0.5,,0.4,0.5,0.3333333333333333,0,,0.0,
+508815,2025-07-15,Group Stage,Week 1,TALON,BOOM Esports,Icebox,2,1,0.5,0.3333333333333333,0.4,,,1,1.0,,
+508816,2025-07-15,Group Stage,Week 1,Team Secret,Nongshim RedForce,Sunset,1,1,0.3,,0.4,0.4,,2,0.0,-0.10000000000000003,
+508816,2025-07-15,Group Stage,Week 1,Team Secret,Nongshim RedForce,Ascent,2,0,0.4,,0.6,0.4,0.3333333333333333,3,1.0,0.0,
+508816,2025-07-15,Group Stage,Week 1,Team Secret,Nongshim RedForce,Lotus,3,0,0.4,0.3333333333333333,0.6,,,4,1.0,,
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Icebox,1,0,0.1,,0.0,0.1,,3,1.0,0.0,
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Sunset,2,1,0.1,,0.0,0.1,,4,1.0,0.0,
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Corrode,3,0,0.1,,0.2,0.5,0.6666666666666666,5,2.0,-0.4,
+508818,2025-07-16,Group Stage,Week 1,DRX,Gen.G,Haven,1,0,0.6,1.0,0.4,0.5,,3,2.0,0.09999999999999998,
+508818,2025-07-16,Group Stage,Week 1,DRX,Gen.G,Corrode,2,0,0.5,,0.4,0.7,0.6,4,2.0,-0.19999999999999996,
+508818,2025-07-16,Group Stage,Week 1,Gen.G,DRX,Haven,1,1,0.7,0.6,0.4,0.7,,3,1.0,0.0,
+508818,2025-07-16,Group Stage,Week 1,Gen.G,DRX,Corrode,2,1,0.7,,0.4,,,4,2.0,,
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Icebox,1,1,0.5,0.6666666666666666,0.6,0.5,,3,2.0,0.0,
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Sunset,2,0,0.5,,0.6,0.4,,4,3.0,0.09999999999999998,
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Corrode,3,1,0.4,,0.4,,,5,3.0,,
+508817,2025-07-16,Group Stage,Week 1,Paper Rex,T1,Haven,1,1,0.7,0.0,0.4,0.7,0.7142857142857143,3,2.0,0.0,-0.7142857142857143
+508817,2025-07-16,Group Stage,Week 1,Paper Rex,T1,Lotus,2,1,0.7,0.7142857142857143,0.4,0.2,0.6666666666666666,4,3.0,0.49999999999999994,0.04761904761904767
+508817,2025-07-16,Group Stage,Week 1,T1,Paper Rex,Haven,1,0,0.2,0.6666666666666666,0.2,0.1,0.25,3,1.0,0.1,0.41666666666666663
+508817,2025-07-16,Group Stage,Week 1,T1,Paper Rex,Lotus,2,0,0.1,0.25,0.2,,,4,1.0,,
+506936,2025-07-16,Group Stage,Week 2,TYLOO,Trace Esports,Corrode,1,1,0.3,,0.4,0.4,,0,,-0.10000000000000003,
+506936,2025-07-16,Group Stage,Week 2,TYLOO,Trace Esports,Bind,2,1,0.4,,0.6,0.6,,1,1.0,-0.19999999999999996,
+506936,2025-07-16,Group Stage,Week 2,Trace Esports,TYLOO,Corrode,1,0,0.6,,0.4,0.5,,0,,0.09999999999999998,
+506936,2025-07-16,Group Stage,Week 2,Trace Esports,TYLOO,Bind,2,0,0.5,,0.4,,,1,0.0,,
+508820,2025-07-17,Group Stage,Week 1,DetonatioN FocusMe,ZETA DIVISION,Haven,1,1,0.1,,0.2,0.2,0.0,0,,-0.1,
+508820,2025-07-17,Group Stage,Week 1,DetonatioN FocusMe,ZETA DIVISION,Lotus,2,0,0.2,0.0,0.2,0.2,,1,1.0,0.0,
+508820,2025-07-17,Group Stage,Week 1,DetonatioN FocusMe,ZETA DIVISION,Icebox,3,1,0.2,,0.2,0.5,0.0,2,1.0,-0.3,
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Bind,1,0,0.3,,0.6,0.3,,3,2.0,0.0,
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Sunset,2,1,0.3,,0.4,0.4,0.6,4,2.0,-0.10000000000000003,
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Lotus,3,1,0.4,0.6,0.4,0.2,,5,3.0,0.2,
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Haven,1,0,0.3,0.6666666666666666,0.4,0.3,,2,0.0,0.0,
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Ascent,2,1,0.3,,0.4,0.3,,3,0.0,0.0,
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Bind,3,1,0.3,,0.6,0.2,,4,1.0,0.09999999999999998,
+511544,2025-07-17,Group Stage,Week 1,GIANTX,Team Vitality,Sunset,1,1,0.5,,0.6,0.5,,2,0.0,0.0,
+511544,2025-07-17,Group Stage,Week 1,GIANTX,Team Vitality,Bind,2,1,0.5,,0.6,0.2,,3,1.0,0.3,
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Bind,1,1,0.2,,0.2,0.2,,3,1.0,0.0,
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Sunset,2,0,0.2,,0.4,0.2,0.0,4,2.0,0.0,
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Lotus,3,0,0.2,0.0,0.4,,,5,2.0,,
+508819,2025-07-17,Group Stage,Week 1,Global Esports,Rex Regum Qeon,Corrode,1,1,0.2,,0.0,0.2,0.0,0,,0.0,
+508819,2025-07-17,Group Stage,Week 1,Global Esports,Rex Regum Qeon,Haven,2,1,0.2,0.0,0.2,0.6,,1,1.0,-0.39999999999999997,
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Haven,1,1,0.2,,0.2,0.2,0.3333333333333333,2,2.0,0.0,
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Ascent,2,0,0.2,0.3333333333333333,0.4,0.2,,3,3.0,0.0,
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Bind,3,0,0.2,,0.4,,,4,3.0,,
+508819,2025-07-17,Group Stage,Week 1,Rex Regum Qeon,Global Esports,Corrode,1,0,0.6,,0.8,0.6,0.6666666666666666,0,,0.0,
+508819,2025-07-17,Group Stage,Week 1,Rex Regum Qeon,Global Esports,Haven,2,0,0.6,0.6666666666666666,0.6,,,1,0.0,,
+511544,2025-07-17,Group Stage,Week 1,Team Vitality,GIANTX,Sunset,1,0,0.2,,0.2,0.2,,2,2.0,0.0,
+511544,2025-07-17,Group Stage,Week 1,Team Vitality,GIANTX,Bind,2,0,0.2,,0.0,,,3,2.0,,
+508820,2025-07-17,Group Stage,Week 1,ZETA DIVISION,DetonatioN FocusMe,Haven,1,0,0.5,0.0,0.6,0.5,0.6666666666666666,0,,0.0,-0.6666666666666666
+508820,2025-07-17,Group Stage,Week 1,ZETA DIVISION,DetonatioN FocusMe,Lotus,2,1,0.5,0.6666666666666666,0.4,0.5,,1,0.0,0.0,
+508820,2025-07-17,Group Stage,Week 1,ZETA DIVISION,DetonatioN FocusMe,Icebox,3,0,0.5,,0.4,,,2,1.0,,
+506938,2025-07-18,Group Stage,Week 2,All Gamers,Wolves Esports,Bind,1,1,0.2,,0.4,0.3,,3,1.0,-0.09999999999999998,
+506938,2025-07-18,Group Stage,Week 2,All Gamers,Wolves Esports,Corrode,2,1,0.3,,0.4,0.3,,4,2.0,0.0,
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Icebox,1,1,0.5,0.5,0.4,0.5,0.5,2,0.0,0.0,0.0
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Haven,2,0,0.5,0.5,0.4,0.4,,3,1.0,0.09999999999999998,
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Sunset,3,0,0.4,,0.4,0.5,0.6666666666666666,4,1.0,-0.09999999999999998,
+508822,2025-07-18,Group Stage,Week 1,BOOM Esports,T1,Ascent,1,0,0.3,0.6,0.0,0.3,,0,,0.0,
+508822,2025-07-18,Group Stage,Week 1,BOOM Esports,T1,Corrode,2,0,0.3,,0.0,0.1,,1,0.0,0.19999999999999998,
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Sunset,1,1,0.7,,0.6,0.7,1.0,3,2.0,0.0,
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Ascent,2,0,0.7,1.0,0.8,0.6,0.75,4,3.0,0.09999999999999998,0.25
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Icebox,3,1,0.6,0.75,0.6,0.4,,5,3.0,0.19999999999999996,
+508821,2025-07-18,Group Stage,Week 1,DRX,Nongshim RedForce,Icebox,1,1,0.4,0.2,0.2,0.4,,0,,0.0,
+508821,2025-07-18,Group Stage,Week 1,DRX,Nongshim RedForce,Bind,2,0,0.4,,0.2,0.3,0.5,1,1.0,0.10000000000000003,
+508821,2025-07-18,Group Stage,Week 1,DRX,Nongshim RedForce,Lotus,3,1,0.3,0.5,0.2,0.6,,2,1.0,-0.3,
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Sunset,1,0,0.4,,0.4,0.4,,3,1.0,0.0,
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Ascent,2,1,0.4,,0.4,0.5,0.6666666666666666,4,1.0,-0.09999999999999998,
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Icebox,3,0,0.5,0.6666666666666666,0.4,,,5,2.0,,
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Bind,1,0,0.2,,0.4,0.2,0.3333333333333333,2,0.0,0.0,
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Icebox,2,1,0.2,0.3333333333333333,0.4,0.3,0.0,3,0.0,-0.09999999999999998,0.3333333333333333
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Lotus,3,0,0.3,0.0,0.6,0.4,,4,1.0,-0.10000000000000003,
+508821,2025-07-18,Group Stage,Week 1,Nongshim RedForce,DRX,Icebox,1,0,0.6,,0.6,0.5,,0,,0.09999999999999998,
+508821,2025-07-18,Group Stage,Week 1,Nongshim RedForce,DRX,Bind,2,1,0.5,,0.4,0.5,0.6666666666666666,1,0.0,0.0,
+508821,2025-07-18,Group Stage,Week 1,Nongshim RedForce,DRX,Lotus,3,0,0.5,0.6666666666666666,0.6,,,2,1.0,,
+508822,2025-07-18,Group Stage,Week 1,T1,BOOM Esports,Ascent,1,1,0.1,,0.2,0.2,,0,,-0.1,
+508822,2025-07-18,Group Stage,Week 1,T1,BOOM Esports,Corrode,2,1,0.2,,0.2,,,1,1.0,,
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Icebox,1,0,0.5,0.6666666666666666,0.4,0.4,1.0,2,2.0,0.09999999999999998,-0.33333333333333337
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Haven,2,1,0.4,1.0,0.2,0.4,,3,2.0,0.0,
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Sunset,3,1,0.4,,0.2,,,4,3.0,,
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Bind,1,1,0.4,,0.2,0.5,0.2,2,2.0,-0.09999999999999998,
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Icebox,2,0,0.5,0.2,0.4,0.5,1.0,3,3.0,0.0,-0.8
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Lotus,3,1,0.5,1.0,0.4,,,4,3.0,,
+506938,2025-07-18,Group Stage,Week 2,Wolves Esports,All Gamers,Bind,1,0,0.3,,0.0,0.2,,3,2.0,0.09999999999999998,
+506938,2025-07-18,Group Stage,Week 2,Wolves Esports,All Gamers,Corrode,2,0,0.2,,0.0,,,4,2.0,,
+509801,2025-07-19,Group Stage,Week 1,Cloud9,FURIA,Haven,1,1,0.3,0.5,0.0,0.4,,2,2.0,-0.10000000000000003,
+509801,2025-07-19,Group Stage,Week 1,Cloud9,FURIA,Bind,2,1,0.4,,0.2,0.2,,3,3.0,0.2,
+508824,2025-07-19,Group Stage,Week 1,DetonatioN FocusMe,Paper Rex,Haven,1,0,0.3,,0.4,0.3,0.0,3,1.0,0.0,
+508824,2025-07-19,Group Stage,Week 1,DetonatioN FocusMe,Paper Rex,Lotus,2,0,0.3,0.0,0.4,0.7,0.3333333333333333,4,1.0,-0.39999999999999997,-0.3333333333333333
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Sunset,1,0,0.5,,0.6,0.5,,0,,0.0,
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Bind,2,1,0.5,,0.4,0.6,0.6666666666666666,1,0.0,-0.09999999999999998,
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Icebox,3,0,0.6,0.6666666666666666,0.6,0.5,,2,1.0,0.09999999999999998,
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Bind,1,1,0.9,,1.0,0.9,0.8,0,,0.0,
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Lotus,2,0,0.9,0.8,1.0,0.8,0.6666666666666666,1,1.0,0.09999999999999998,0.13333333333333341
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Icebox,3,1,0.8,0.6666666666666666,0.8,0.4,,2,1.0,0.4,
+509801,2025-07-19,Group Stage,Week 1,FURIA,Cloud9,Haven,1,0,0.2,,0.2,0.1,,2,0.0,0.1,
+509801,2025-07-19,Group Stage,Week 1,FURIA,Cloud9,Bind,2,0,0.1,,0.2,,,3,0.0,,
+508823,2025-07-19,Group Stage,Week 1,Global Esports,Team Secret,Bind,1,0,0.2,,0.4,0.2,,0,,0.0,
+508823,2025-07-19,Group Stage,Week 1,Global Esports,Team Secret,Corrode,2,1,0.2,,0.4,0.3,0.3333333333333333,1,0.0,-0.09999999999999998,
+508823,2025-07-19,Group Stage,Week 1,Global Esports,Team Secret,Lotus,3,0,0.3,0.3333333333333333,0.6,0.4,,2,1.0,-0.10000000000000003,
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Bind,1,0,0.4,,0.2,0.3,0.3333333333333333,0,,0.10000000000000003,
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Lotus,2,1,0.3,0.3333333333333333,0.2,0.4,1.0,1,0.0,-0.10000000000000003,-0.6666666666666667
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Icebox,3,0,0.4,1.0,0.4,,,2,1.0,,
+509802,2025-07-19,Group Stage,Week 1,LEVIATÁN,LOUD,Bind,1,1,0.3,,0.2,0.4,0.5,0,,-0.10000000000000003,
+509802,2025-07-19,Group Stage,Week 1,LEVIATÁN,LOUD,Ascent,2,0,0.4,0.5,0.4,0.4,0.0,1,1.0,0.0,0.5
+509802,2025-07-19,Group Stage,Week 1,LEVIATÁN,LOUD,Icebox,3,0,0.4,0.0,0.2,0.3,,2,1.0,0.10000000000000003,
+509802,2025-07-19,Group Stage,Week 1,LOUD,LEVIATÁN,Bind,1,0,0.3,,0.4,0.3,,0,,0.0,
+509802,2025-07-19,Group Stage,Week 1,LOUD,LEVIATÁN,Ascent,2,1,0.3,,0.2,0.3,,1,0.0,0.0,
+509802,2025-07-19,Group Stage,Week 1,LOUD,LEVIATÁN,Icebox,3,1,0.3,,0.4,,,2,1.0,,
+508824,2025-07-19,Group Stage,Week 1,Paper Rex,DetonatioN FocusMe,Haven,1,1,0.7,0.3333333333333333,0.6,0.7,0.75,3,2.0,0.0,-0.4166666666666667
+508824,2025-07-19,Group Stage,Week 1,Paper Rex,DetonatioN FocusMe,Lotus,2,1,0.7,0.75,0.8,,,4,3.0,,
+506940,2025-07-19,Group Stage,Week 2,TYLOO,Titan Esports Club,Haven,1,1,0.5,0.0,0.6,0.6,,3,1.0,-0.09999999999999998,
+506940,2025-07-19,Group Stage,Week 2,TYLOO,Titan Esports Club,Lotus,2,1,0.6,,0.6,0.3,0.0,4,2.0,0.3,
+508823,2025-07-19,Group Stage,Week 1,Team Secret,Global Esports,Bind,1,1,0.4,,0.6,0.4,,0,,0.0,
+508823,2025-07-19,Group Stage,Week 1,Team Secret,Global Esports,Corrode,2,0,0.4,,0.6,0.4,0.25,1,1.0,0.0,
+508823,2025-07-19,Group Stage,Week 1,Team Secret,Global Esports,Lotus,3,1,0.4,0.25,0.4,,,2,1.0,,
+506940,2025-07-19,Group Stage,Week 2,Titan Esports Club,TYLOO,Haven,1,0,0.3,0.0,0.2,0.3,0.3333333333333333,3,2.0,0.0,-0.3333333333333333
+506940,2025-07-19,Group Stage,Week 2,Titan Esports Club,TYLOO,Lotus,2,0,0.3,0.3333333333333333,0.0,,,4,2.0,,
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Sunset,1,1,0.5,,0.4,0.5,,0,,0.0,
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Bind,2,0,0.5,,0.4,0.4,,1,1.0,0.09999999999999998,
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Icebox,3,1,0.4,,0.4,,,2,1.0,,
+509803,2025-07-20,Group Stage,Week 1,2Game Esports,Evil Geniuses,Sunset,1,1,0.3,,0.0,0.4,0.5,2,0.0,-0.10000000000000003,
+509803,2025-07-20,Group Stage,Week 1,2Game Esports,Evil Geniuses,Lotus,2,0,0.4,0.5,0.2,0.3,0.5,3,1.0,0.10000000000000003,0.0
+509803,2025-07-20,Group Stage,Week 1,2Game Esports,Evil Geniuses,Ascent,3,0,0.3,0.5,0.2,0.7,,4,1.0,-0.39999999999999997,
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Lotus,1,1,0.4,0.25,0.6,0.5,,0,,-0.09999999999999998,
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Corrode,2,0,0.5,,0.6,0.5,,1,1.0,0.0,
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Sunset,3,0,0.5,,0.6,0.5,0.8,2,1.0,0.0,
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Lotus,1,0,0.5,0.8,0.6,0.5,,0,,0.0,
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Corrode,2,1,0.5,,0.4,0.6,,1,0.0,-0.09999999999999998,
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Sunset,3,1,0.6,,0.6,,,2,1.0,,
+509803,2025-07-20,Group Stage,Week 1,Evil Geniuses,2Game Esports,Sunset,1,0,0.7,,0.6,0.7,0.8,2,2.0,0.0,
+509803,2025-07-20,Group Stage,Week 1,Evil Geniuses,2Game Esports,Lotus,2,1,0.7,0.8,0.4,0.7,,3,2.0,0.0,
+509803,2025-07-20,Group Stage,Week 1,Evil Geniuses,2Game Esports,Ascent,3,1,0.7,,0.4,,,4,3.0,,
+508826,2025-07-20,Group Stage,Week 1,Gen.G,Rex Regum Qeon,Ascent,1,1,0.7,0.25,0.4,0.7,0.6666666666666666,6,3.0,0.0,-0.41666666666666663
+508826,2025-07-20,Group Stage,Week 1,Gen.G,Rex Regum Qeon,Haven,2,0,0.7,0.6666666666666666,0.6,0.6,,7,4.0,0.09999999999999998,
+508826,2025-07-20,Group Stage,Week 1,Gen.G,Rex Regum Qeon,Sunset,3,0,0.6,,0.6,0.6,0.8,8,4.0,0.0,
+509804,2025-07-20,Group Stage,Week 1,KRÜ Esports,MIBR,Corrode,1,0,0.3,,0.2,0.3,,2,0.0,0.0,
+509804,2025-07-20,Group Stage,Week 1,KRÜ Esports,MIBR,Ascent,2,1,0.3,,0.0,0.3,,3,0.0,0.0,
+509804,2025-07-20,Group Stage,Week 1,KRÜ Esports,MIBR,Haven,3,1,0.3,,0.2,0.5,,4,1.0,-0.2,
+509804,2025-07-20,Group Stage,Week 1,MIBR,KRÜ Esports,Corrode,1,1,0.5,,0.2,0.5,0.0,2,2.0,0.0,
+509804,2025-07-20,Group Stage,Week 1,MIBR,KRÜ Esports,Ascent,2,0,0.5,0.0,0.4,0.4,0.75,3,3.0,0.09999999999999998,-0.75
+509804,2025-07-20,Group Stage,Week 1,MIBR,KRÜ Esports,Haven,3,0,0.4,0.75,0.2,,,4,3.0,,
+508826,2025-07-20,Group Stage,Week 1,Rex Regum Qeon,Gen.G,Ascent,1,0,0.6,0.8,0.6,0.5,0.5,6,3.0,0.09999999999999998,0.30000000000000004
+508826,2025-07-20,Group Stage,Week 1,Rex Regum Qeon,Gen.G,Haven,2,1,0.5,0.5,0.4,0.5,,7,3.0,0.0,
+508826,2025-07-20,Group Stage,Week 1,Rex Regum Qeon,Gen.G,Sunset,3,1,0.5,,0.4,,,8,4.0,,
+508825,2025-07-20,Group Stage,Week 1,TALON,ZETA DIVISION,Icebox,1,1,0.5,0.5,0.6,0.5,,2,0.0,0.0,
+508825,2025-07-20,Group Stage,Week 1,TALON,ZETA DIVISION,Bind,2,1,0.5,,0.6,0.4,0.5,3,1.0,0.09999999999999998,
+506943,2025-07-20,Group Stage,Week 2,Wolves Esports,Xi Lai Gaming,Haven,1,0,0.1,0.75,0.0,0.0,0.5,4,0.0,0.1,0.25
+506943,2025-07-20,Group Stage,Week 2,Wolves Esports,Xi Lai Gaming,Lotus,2,0,0.0,0.5,0.0,0.8,1.0,5,0.0,-0.8,-0.5
+506943,2025-07-20,Group Stage,Week 2,Xi Lai Gaming,Wolves Esports,Haven,1,1,0.8,1.0,0.6,0.8,0.875,4,4.0,0.0,0.125
+506943,2025-07-20,Group Stage,Week 2,Xi Lai Gaming,Wolves Esports,Lotus,2,1,0.8,0.875,0.8,,,5,5.0,,
+508825,2025-07-20,Group Stage,Week 1,ZETA DIVISION,TALON,Icebox,1,0,0.4,0.5,0.4,0.4,,2,2.0,0.0,
+508825,2025-07-20,Group Stage,Week 1,ZETA DIVISION,TALON,Bind,2,0,0.4,,0.2,,,3,2.0,,
+509805,2025-07-21,Group Stage,Week 1,100 Thieves,NRG,Bind,1,1,0.4,,0.6,0.4,,2,2.0,0.0,
+509805,2025-07-21,Group Stage,Week 1,100 Thieves,NRG,Sunset,2,1,0.4,,0.6,0.4,,3,3.0,0.0,
+509806,2025-07-21,Group Stage,Week 1,G2 Esports,Sentinels,Corrode,1,0,0.8,,0.8,0.7,0.8333333333333334,7,4.0,0.10000000000000009,
+509806,2025-07-21,Group Stage,Week 1,G2 Esports,Sentinels,Ascent,2,1,0.7,0.8333333333333334,0.6,0.7,0.8,8,4.0,0.0,0.033333333333333326
+509806,2025-07-21,Group Stage,Week 1,G2 Esports,Sentinels,Lotus,3,0,0.7,0.8,0.6,0.6,,9,5.0,0.09999999999999998,
+509805,2025-07-21,Group Stage,Week 1,NRG,100 Thieves,Bind,1,0,0.4,,0.4,0.3,,2,0.0,0.10000000000000003,
+509805,2025-07-21,Group Stage,Week 1,NRG,100 Thieves,Sunset,2,0,0.3,,0.4,,,3,0.0,,
+509806,2025-07-21,Group Stage,Week 1,Sentinels,G2 Esports,Corrode,1,1,0.6,,0.4,0.6,0.6666666666666666,7,3.0,0.0,
+509806,2025-07-21,Group Stage,Week 1,Sentinels,G2 Esports,Ascent,2,0,0.6,0.6666666666666666,0.4,0.6,0.3333333333333333,8,4.0,0.0,0.3333333333333333
+509806,2025-07-21,Group Stage,Week 1,Sentinels,G2 Esports,Lotus,3,1,0.6,0.3333333333333333,0.4,,,9,4.0,,
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Icebox,1,0,0.1,0.0,0.2,0.1,,0,,0.0,
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Sunset,2,1,0.1,,0.2,0.2,0.25,1,0.0,-0.1,
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Lotus,3,0,0.2,0.25,0.4,0.4,0.8,2,1.0,-0.2,-0.55
+506945,2025-07-23,Group Stage,Week 3,Bilibili Gaming,Titan Esports Club,Bind,1,1,0.6,,0.8,0.6,0.6666666666666666,0,,0.0,
+506945,2025-07-23,Group Stage,Week 3,Bilibili Gaming,Titan Esports Club,Ascent,2,1,0.6,0.6666666666666666,0.8,0.2,,1,1.0,0.39999999999999997,
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Icebox,1,1,0.4,0.8,0.2,0.4,,0,,0.0,
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Sunset,2,0,0.4,,0.4,0.3,0.5,1,1.0,0.10000000000000003,
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Lotus,3,1,0.3,0.5,0.4,,,2,1.0,,
+506945,2025-07-23,Group Stage,Week 3,Titan Esports Club,Bilibili Gaming,Bind,1,0,0.2,,0.0,0.1,,0,,0.1,
+506945,2025-07-23,Group Stage,Week 3,Titan Esports Club,Bilibili Gaming,Ascent,2,0,0.1,,0.0,,,1,0.0,,
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Icebox,1,0,0.4,0.6,0.4,0.4,1.0,0,,0.0,-0.4
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Lotus,2,1,0.4,1.0,0.2,0.4,,1,0.0,0.0,
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Corrode,3,0,0.4,,0.4,0.6,,2,1.0,-0.19999999999999996,
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Haven,1,0,0.6,1.0,0.6,0.5,0.6,2,2.0,0.09999999999999998,0.4
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Ascent,2,1,0.5,0.6,0.6,0.6,,3,2.0,-0.09999999999999998,
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Sunset,3,0,0.6,,0.6,0.4,0.5,4,3.0,0.19999999999999996,
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Haven,1,1,0.4,0.5,0.8,0.5,0.5,2,0.0,-0.09999999999999998,0.0
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Ascent,2,0,0.5,0.5,0.8,0.5,,3,1.0,0.0,
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Sunset,3,1,0.5,,0.6,,,4,1.0,,
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Icebox,1,1,0.6,,0.8,0.6,0.25,0,,0.0,
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Lotus,2,0,0.6,0.25,1.0,0.6,,1,1.0,0.0,
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Corrode,3,1,0.6,,0.8,,,2,1.0,,
+511551,2025-07-24,Group Stage,Week 2,Natus Vincere,Team Liquid,Corrode,1,0,0.5,,0.4,0.5,,3,1.0,0.0,
+511551,2025-07-24,Group Stage,Week 2,Natus Vincere,Team Liquid,Sunset,2,0,0.5,,0.4,0.5,,4,1.0,0.0,
+511551,2025-07-24,Group Stage,Week 2,Team Liquid,Natus Vincere,Corrode,1,1,0.5,,0.6,0.5,,3,2.0,0.0,
+511551,2025-07-24,Group Stage,Week 2,Team Liquid,Natus Vincere,Sunset,2,1,0.5,,0.6,,,4,3.0,,
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Haven,1,0,0.5,,0.6,0.4,0.5,0,,0.09999999999999998,
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Corrode,2,1,0.4,0.5,0.4,0.5,0.4,1,0.0,-0.09999999999999998,0.09999999999999998
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Lotus,3,1,0.5,0.4,0.4,0.2,,2,1.0,0.3,
+508829,2025-07-25,Group Stage,Week 2,DetonatioN FocusMe,TALON,Corrode,1,0,0.3,,0.4,0.2,,0,,0.09999999999999998,
+508829,2025-07-25,Group Stage,Week 2,DetonatioN FocusMe,TALON,Icebox,2,1,0.2,,0.2,0.3,,1,0.0,-0.09999999999999998,
+508829,2025-07-25,Group Stage,Week 2,DetonatioN FocusMe,TALON,Sunset,3,1,0.3,,0.4,0.6,,2,1.0,-0.3,
+506948,2025-07-25,Group Stage,Week 3,EDward Gaming,TYLOO,Corrode,1,1,0.5,,0.6,0.6,0.3333333333333333,2,2.0,-0.09999999999999998,
+506948,2025-07-25,Group Stage,Week 3,EDward Gaming,TYLOO,Ascent,2,1,0.6,0.3333333333333333,0.6,0.6,,3,3.0,0.0,
+511554,2025-07-25,Group Stage,Week 2,FNATIC,KOI,Ascent,1,1,0.8,,0.8,0.9,0.6666666666666666,0,,-0.09999999999999998,
+511554,2025-07-25,Group Stage,Week 2,FNATIC,KOI,Haven,2,1,0.9,0.6666666666666666,0.8,0.3,,1,1.0,0.6000000000000001,
+511553,2025-07-25,Group Stage,Week 2,FUT Esports,Team Vitality,Haven,1,0,0.5,,0.6,0.5,0.6666666666666666,2,2.0,0.0,
+511553,2025-07-25,Group Stage,Week 2,FUT Esports,Team Vitality,Lotus,2,0,0.5,0.6666666666666666,0.6,0.2,0.0,3,2.0,0.3,0.6666666666666666
+508828,2025-07-25,Group Stage,Week 2,Gen.G,Global Esports,Icebox,1,0,0.5,0.6666666666666666,0.6,0.4,0.5714285714285714,2,2.0,0.09999999999999998,0.09523809523809523
+508828,2025-07-25,Group Stage,Week 2,Gen.G,Global Esports,Haven,2,1,0.4,0.5714285714285714,0.4,0.4,,3,2.0,0.0,
+508828,2025-07-25,Group Stage,Week 2,Gen.G,Global Esports,Corrode,3,1,0.4,,0.4,0.3,,4,3.0,0.10000000000000003,
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Corrode,1,0,0.2,,0.2,0.2,,0,,0.0,
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Ascent,2,1,0.2,,0.2,0.3,,1,0.0,-0.09999999999999998,
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Bind,3,0,0.3,,0.4,0.5,,2,1.0,-0.2,
+508828,2025-07-25,Group Stage,Week 2,Global Esports,Gen.G,Icebox,1,1,0.3,,0.6,0.4,0.3333333333333333,2,0.0,-0.10000000000000003,
+508828,2025-07-25,Group Stage,Week 2,Global Esports,Gen.G,Haven,2,0,0.4,0.3333333333333333,0.6,0.4,1.0,3,1.0,0.0,-0.6666666666666667
+508828,2025-07-25,Group Stage,Week 2,Global Esports,Gen.G,Corrode,3,0,0.4,1.0,0.4,,,4,1.0,,
+511554,2025-07-25,Group Stage,Week 2,KOI,FNATIC,Ascent,1,0,0.3,,0.6,0.3,,0,,0.0,
+511554,2025-07-25,Group Stage,Week 2,KOI,FNATIC,Haven,2,0,0.3,,0.4,,,1,0.0,,
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Haven,1,1,0.2,,0.4,0.3,,0,,-0.09999999999999998,
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Corrode,2,0,0.3,,0.4,0.3,0.0,1,1.0,0.0,
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Lotus,3,0,0.3,0.0,0.4,,,2,1.0,,
+508829,2025-07-25,Group Stage,Week 2,TALON,DetonatioN FocusMe,Corrode,1,1,0.6,,0.8,0.7,0.6,0,,-0.09999999999999998,
+508829,2025-07-25,Group Stage,Week 2,TALON,DetonatioN FocusMe,Icebox,2,0,0.7,0.6,1.0,0.6,,1,1.0,0.09999999999999998,
+508829,2025-07-25,Group Stage,Week 2,TALON,DetonatioN FocusMe,Sunset,3,0,0.6,,0.8,,,2,1.0,,
+506948,2025-07-25,Group Stage,Week 3,TYLOO,EDward Gaming,Corrode,1,0,0.6,,0.8,0.6,,2,0.0,0.0,
+506948,2025-07-25,Group Stage,Week 3,TYLOO,EDward Gaming,Ascent,2,0,0.6,,0.8,,,3,0.0,,
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Corrode,1,1,0.5,,0.4,0.6,0.6666666666666666,0,,-0.09999999999999998,
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Ascent,2,0,0.6,0.6666666666666666,0.6,0.5,,1,1.0,0.09999999999999998,
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Bind,3,1,0.5,,0.6,,,2,1.0,,
+511553,2025-07-25,Group Stage,Week 2,Team Vitality,FUT Esports,Haven,1,1,0.2,0.0,0.0,0.3,0.6666666666666666,2,0.0,-0.09999999999999998,-0.6666666666666666
+511553,2025-07-25,Group Stage,Week 2,Team Vitality,FUT Esports,Lotus,2,1,0.3,0.6666666666666666,0.2,,,3,1.0,,
+509807,2025-07-26,Group Stage,Week 2,2Game Esports,G2 Esports,Ascent,1,0,0.2,0.3333333333333333,0.2,0.2,0.0,0,,0.0,0.3333333333333333
+509807,2025-07-26,Group Stage,Week 2,2Game Esports,G2 Esports,Haven,2,0,0.2,0.0,0.2,0.7,0.8571428571428571,1,0.0,-0.49999999999999994,-0.8571428571428571
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Haven,1,1,0.7,0.25,0.8,0.8,0.8,5,3.0,-0.10000000000000009,-0.55
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Icebox,2,0,0.8,0.8,0.8,0.7,0.75,6,4.0,0.10000000000000009,0.050000000000000044
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Ascent,3,0,0.7,0.75,0.8,0.4,1.0,7,4.0,0.29999999999999993,-0.25
+509808,2025-07-26,Group Stage,Week 2,FURIA,Sentinels,Sunset,1,0,0.1,,0.2,0.1,,0,,0.0,
+509808,2025-07-26,Group Stage,Week 2,FURIA,Sentinels,Icebox,2,0,0.1,,0.2,0.6,,1,0.0,-0.5,
+509807,2025-07-26,Group Stage,Week 2,G2 Esports,2Game Esports,Ascent,1,1,0.7,0.8571428571428571,0.4,0.7,0.6666666666666666,0,,0.0,0.19047619047619047
+509807,2025-07-26,Group Stage,Week 2,G2 Esports,2Game Esports,Haven,2,1,0.7,0.6666666666666666,0.6,,,1,1.0,,
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Lotus,1,1,0.4,0.3333333333333333,0.4,0.4,0.0,0,,0.0,0.3333333333333333
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Haven,2,0,0.4,0.0,0.4,0.4,,1,1.0,0.0,
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Sunset,3,1,0.4,,0.4,0.1,0.25,2,1.0,0.30000000000000004,
+508831,2025-07-26,Group Stage,Week 2,Nongshim RedForce,Rex Regum Qeon,Corrode,1,1,0.5,,0.6,0.5,0.5,3,2.0,0.0,
+508831,2025-07-26,Group Stage,Week 2,Nongshim RedForce,Rex Regum Qeon,Haven,2,0,0.5,0.5,0.6,0.5,0.0,4,3.0,0.0,0.5
+508831,2025-07-26,Group Stage,Week 2,Nongshim RedForce,Rex Regum Qeon,Icebox,3,0,0.5,0.0,0.4,0.6,,5,3.0,-0.09999999999999998,
+508831,2025-07-26,Group Stage,Week 2,Rex Regum Qeon,Nongshim RedForce,Corrode,1,0,0.6,,0.4,0.5,0.6,3,1.0,0.09999999999999998,
+508831,2025-07-26,Group Stage,Week 2,Rex Regum Qeon,Nongshim RedForce,Haven,2,1,0.5,0.6,0.4,0.6,0.6,4,1.0,-0.09999999999999998,0.0
+508831,2025-07-26,Group Stage,Week 2,Rex Regum Qeon,Nongshim RedForce,Icebox,3,1,0.6,0.6,0.6,,,5,2.0,,
+509808,2025-07-26,Group Stage,Week 2,Sentinels,FURIA,Sunset,1,1,0.6,,0.6,0.6,0.5,0,,0.0,
+509808,2025-07-26,Group Stage,Week 2,Sentinels,FURIA,Icebox,2,1,0.6,0.5,0.6,,,1,1.0,,
+508830,2025-07-26,Group Stage,Week 2,T1,ZETA DIVISION,Corrode,1,1,0.3,,0.4,0.4,,3,2.0,-0.10000000000000003,
+508830,2025-07-26,Group Stage,Week 2,T1,ZETA DIVISION,Sunset,2,1,0.4,,0.6,0.4,,4,3.0,0.0,
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Lotus,1,0,0.1,0.25,0.0,0.1,0.0,0,,0.0,0.25
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Haven,2,1,0.1,0.0,0.0,0.1,,1,0.0,0.0,
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Sunset,3,0,0.1,,0.2,,,2,1.0,,
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Haven,1,0,0.4,1.0,0.4,0.4,1.0,5,2.0,0.0,0.0
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Icebox,2,1,0.4,1.0,0.4,0.5,,6,2.0,-0.09999999999999998,
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Ascent,3,1,0.5,,0.6,,,7,3.0,,
+508830,2025-07-26,Group Stage,Week 2,ZETA DIVISION,T1,Corrode,1,0,0.4,,0.2,0.3,,3,1.0,0.10000000000000003,
+508830,2025-07-26,Group Stage,Week 2,ZETA DIVISION,T1,Sunset,2,0,0.3,,0.2,,,4,1.0,,
+509809,2025-07-27,Group Stage,Week 2,100 Thieves,KRÜ Esports,Corrode,1,1,0.5,,0.6,0.6,,2,0.0,-0.09999999999999998,
+509809,2025-07-27,Group Stage,Week 2,100 Thieves,KRÜ Esports,Bind,2,1,0.6,,0.8,0.4,,3,1.0,0.19999999999999996,
+508833,2025-07-27,Group Stage,Week 2,BOOM Esports,Paper Rex,Bind,1,0,0.2,,0.0,0.1,0.5,5,2.0,0.1,
+508833,2025-07-27,Group Stage,Week 2,BOOM Esports,Paper Rex,Lotus,2,0,0.1,0.5,0.0,0.7,,6,2.0,-0.6,
+508832,2025-07-27,Group Stage,Week 2,DRX,Team Secret,Corrode,1,1,0.4,,0.4,0.5,0.3333333333333333,0,,-0.09999999999999998,
+508832,2025-07-27,Group Stage,Week 2,DRX,Team Secret,Icebox,2,1,0.5,0.3333333333333333,0.6,0.5,,1,1.0,0.0,
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Lotus,1,0,0.5,0.6666666666666666,0.6,0.5,0.0,0,,0.0,0.6666666666666666
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Icebox,2,1,0.5,0.0,0.4,0.5,0.6666666666666666,1,0.0,0.0,-0.6666666666666666
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Ascent,3,0,0.5,0.6666666666666666,0.4,0.0,0.4,2,1.0,0.5,0.2666666666666666
+506952,2025-07-27,Group Stage,Week 3,FunPlus Phoenix,Xi Lai Gaming,Haven,1,0,0.6,0.6,0.8,0.6,1.0,0,,0.0,-0.4
+506952,2025-07-27,Group Stage,Week 3,FunPlus Phoenix,Xi Lai Gaming,Sunset,2,0,0.6,1.0,0.6,0.8,1.0,1,0.0,-0.20000000000000007,0.0
+509809,2025-07-27,Group Stage,Week 2,KRÜ Esports,100 Thieves,Corrode,1,0,0.4,,0.4,0.4,,2,2.0,0.0,
+509809,2025-07-27,Group Stage,Week 2,KRÜ Esports,100 Thieves,Bind,2,0,0.4,,0.4,,,3,2.0,,
+509810,2025-07-27,Group Stage,Week 2,LOUD,NRG,Haven,1,0,0.4,0.3333333333333333,0.4,0.4,,0,,0.0,
+509810,2025-07-27,Group Stage,Week 2,LOUD,NRG,Corrode,2,0,0.4,,0.4,0.2,0.0,1,0.0,0.2,
+509810,2025-07-27,Group Stage,Week 2,NRG,LOUD,Haven,1,1,0.2,0.0,0.2,0.3,,0,,-0.09999999999999998,
+509810,2025-07-27,Group Stage,Week 2,NRG,LOUD,Corrode,2,1,0.3,,0.2,,,1,1.0,,
+508833,2025-07-27,Group Stage,Week 2,Paper Rex,BOOM Esports,Bind,1,1,0.7,,0.8,0.7,0.7777777777777778,5,3.0,0.0,
+508833,2025-07-27,Group Stage,Week 2,Paper Rex,BOOM Esports,Lotus,2,1,0.7,0.7777777777777778,1.0,,,6,4.0,,
+508832,2025-07-27,Group Stage,Week 2,Team Secret,DRX,Corrode,1,0,0.5,,0.4,0.5,0.5,0,,0.0,
+508832,2025-07-27,Group Stage,Week 2,Team Secret,DRX,Icebox,2,0,0.5,0.5,0.4,,,1,0.0,,
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Lotus,1,1,0.0,0.4,0.0,0.1,0.3333333333333333,0,,-0.1,0.06666666666666671
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Icebox,2,0,0.1,0.3333333333333333,0.2,0.1,,1,1.0,0.0,
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Ascent,3,1,0.1,,0.2,,,2,1.0,,
+506952,2025-07-27,Group Stage,Week 3,Xi Lai Gaming,FunPlus Phoenix,Haven,1,1,0.8,1.0,0.8,0.8,,0,,0.0,
+506952,2025-07-27,Group Stage,Week 3,Xi Lai Gaming,FunPlus Phoenix,Sunset,2,1,0.8,,1.0,,,1,1.0,,
+509811,2025-07-28,Group Stage,Week 2,Cloud9,Evil Geniuses,Lotus,1,1,0.4,0.3333333333333333,0.4,0.4,0.6666666666666666,2,0.0,0.0,-0.3333333333333333
+509811,2025-07-28,Group Stage,Week 2,Cloud9,Evil Geniuses,Haven,2,1,0.4,0.6666666666666666,0.6,0.7,0.8333333333333334,3,1.0,-0.29999999999999993,-0.16666666666666674
+509811,2025-07-28,Group Stage,Week 2,Evil Geniuses,Cloud9,Lotus,1,0,0.7,0.8333333333333334,0.4,0.6,0.3333333333333333,2,2.0,0.09999999999999998,0.5
+509811,2025-07-28,Group Stage,Week 2,Evil Geniuses,Cloud9,Haven,2,0,0.6,0.3333333333333333,0.4,,,3,2.0,,
+509812,2025-07-28,Group Stage,Week 2,LEVIATÁN,MIBR,Lotus,1,1,0.4,,0.2,0.4,,2,0.0,0.0,
+509812,2025-07-28,Group Stage,Week 2,LEVIATÁN,MIBR,Sunset,2,1,0.4,,0.4,0.3,0.5,3,1.0,0.10000000000000003,
+509812,2025-07-28,Group Stage,Week 2,MIBR,LEVIATÁN,Lotus,1,0,0.3,0.5,0.2,0.2,,2,2.0,0.09999999999999998,
+509812,2025-07-28,Group Stage,Week 2,MIBR,LEVIATÁN,Sunset,2,0,0.2,,0.2,,,3,2.0,,
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Sunset,1,0,0.5,,0.4,0.4,0.5,0,,0.09999999999999998,
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Haven,2,1,0.4,0.5,0.4,0.4,,1,0.0,0.0,
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Bind,3,1,0.4,,0.4,0.7,,2,1.0,-0.29999999999999993,
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Sunset,1,1,0.7,,0.8,0.7,0.0,0,,0.0,
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Haven,2,0,0.7,0.0,0.8,0.7,,1,1.0,0.0,
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Bind,3,0,0.7,,0.6,,,2,1.0,,
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Ascent,1,0,0.2,0.3333333333333333,0.4,0.2,,0,,0.0,
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Corrode,2,1,0.2,,0.2,0.3,0.2,1,0.0,-0.09999999999999998,
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Lotus,3,0,0.3,0.2,0.4,0.5,0.6666666666666666,2,1.0,-0.2,-0.4666666666666666
+511563,2025-07-31,Group Stage,Week 3,BBL Esports,Gentle Mates,Sunset,1,1,0.3,,0.2,0.4,1.0,2,2.0,-0.10000000000000003,
+511563,2025-07-31,Group Stage,Week 3,BBL Esports,Gentle Mates,Lotus,2,1,0.4,1.0,0.4,0.3,,3,3.0,0.10000000000000003,
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Corrode,1,1,0.6,1.0,0.6,0.6,0.3333333333333333,0,,0.0,0.6666666666666667
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Lotus,2,0,0.6,0.3333333333333333,0.8,0.6,0.6666666666666666,1,1.0,0.0,-0.3333333333333333
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Haven,3,1,0.6,0.6666666666666666,0.6,0.5,,2,1.0,0.09999999999999998,
+511563,2025-07-31,Group Stage,Week 3,Gentle Mates,BBL Esports,Sunset,1,0,0.3,,0.2,0.3,0.0,2,0.0,0.0,
+511563,2025-07-31,Group Stage,Week 3,Gentle Mates,BBL Esports,Lotus,2,0,0.3,0.0,0.2,,,3,0.0,,
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Corrode,1,0,0.5,,0.6,0.4,0.5,0,,0.09999999999999998,
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Lotus,2,1,0.4,0.5,0.4,0.5,0.0,1,0.0,-0.09999999999999998,0.5
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Haven,3,0,0.5,0.0,0.6,,,2,1.0,,
+506953,2025-07-31,Group Stage,Week 4,Nova Esports,Xi Lai Gaming,Sunset,1,0,0.3,,0.2,0.3,1.0,2,0.0,0.0,
+506953,2025-07-31,Group Stage,Week 4,Nova Esports,Xi Lai Gaming,Haven,2,0,0.3,1.0,0.2,0.8,0.5,3,0.0,-0.5,0.5
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Ascent,1,1,0.5,0.6666666666666666,0.8,0.6,,0,,-0.09999999999999998,
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Corrode,2,0,0.6,,0.8,0.6,1.0,1,1.0,0.0,
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Lotus,3,1,0.6,1.0,0.8,,,2,1.0,,
+506953,2025-07-31,Group Stage,Week 4,Xi Lai Gaming,Nova Esports,Sunset,1,1,0.8,0.5,1.0,0.8,1.0,2,2.0,0.0,-0.5
+506953,2025-07-31,Group Stage,Week 4,Xi Lai Gaming,Nova Esports,Haven,2,1,0.8,1.0,1.0,,,3,3.0,,
+506955,2025-08-01,Group Stage,Week 4,All Gamers,FunPlus Phoenix,Icebox,1,1,0.5,,0.4,0.6,,0,,-0.09999999999999998,
+506955,2025-08-01,Group Stage,Week 4,All Gamers,FunPlus Phoenix,Bind,2,1,0.6,,0.6,0.6,0.3333333333333333,1,1.0,0.0,
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Ascent,1,0,0.9,0.5,0.8,0.8,0.75,2,2.0,0.09999999999999998,-0.25
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Icebox,2,1,0.8,0.75,0.6,0.8,,3,2.0,0.0,
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Bind,3,1,0.8,,0.8,0.5,0.5,4,3.0,0.30000000000000004,
+506955,2025-08-01,Group Stage,Week 4,FunPlus Phoenix,All Gamers,Icebox,1,0,0.6,0.3333333333333333,0.4,0.5,,0,,0.09999999999999998,
+506955,2025-08-01,Group Stage,Week 4,FunPlus Phoenix,All Gamers,Bind,2,0,0.5,,0.2,,,1,0.0,,
+508834,2025-08-01,Group Stage,Week 3,Gen.G,Team Secret,Lotus,1,1,0.5,0.8,0.4,0.6,0.4,0,,-0.09999999999999998,0.4
+508834,2025-08-01,Group Stage,Week 3,Gen.G,Team Secret,Ascent,2,1,0.6,0.4,0.6,0.5,0.4,1,1.0,0.09999999999999998,0.0
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Lotus,1,1,0.3,0.0,0.2,0.4,,2,0.0,-0.10000000000000003,
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Sunset,2,0,0.4,,0.4,0.4,,3,1.0,0.0,
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Haven,3,0,0.4,,0.2,0.4,0.6,4,1.0,0.0,
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Lotus,1,0,0.4,0.6,0.6,0.4,,2,2.0,0.0,
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Sunset,2,1,0.4,,0.4,0.4,,3,2.0,0.0,
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Haven,3,1,0.4,,0.6,,,4,3.0,,
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Ascent,1,1,0.5,0.5,0.4,0.5,0.75,2,0.0,0.0,-0.25
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Icebox,2,0,0.5,0.75,0.4,0.4,,3,1.0,0.09999999999999998,
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Bind,3,0,0.4,,0.4,,,4,1.0,,
+508835,2025-08-01,Group Stage,Week 3,T1,TALON,Corrode,1,0,0.5,1.0,0.8,0.5,0.2,2,0.0,0.0,0.8
+508835,2025-08-01,Group Stage,Week 3,T1,TALON,Lotus,2,0,0.5,0.2,0.8,0.6,,3,0.0,-0.09999999999999998,
+508835,2025-08-01,Group Stage,Week 3,TALON,T1,Corrode,1,1,0.6,,0.6,0.6,0.3333333333333333,2,2.0,0.0,
+508835,2025-08-01,Group Stage,Week 3,TALON,T1,Lotus,2,1,0.6,0.3333333333333333,0.6,,,3,3.0,,
+508834,2025-08-01,Group Stage,Week 3,Team Secret,Gen.G,Lotus,1,0,0.5,0.4,0.4,0.4,0.5,0,,0.09999999999999998,-0.09999999999999998
+508834,2025-08-01,Group Stage,Week 3,Team Secret,Gen.G,Ascent,2,0,0.4,0.5,0.2,,,1,0.0,,
+506956,2025-08-01,Group Stage,Week 4,Titan Esports Club,Trace Esports,Sunset,1,1,0.1,0.0,0.2,0.2,0.2,0,,-0.1,-0.2
+506956,2025-08-01,Group Stage,Week 4,Titan Esports Club,Trace Esports,Haven,2,1,0.2,0.2,0.4,0.5,,1,1.0,-0.3,
+506956,2025-08-01,Group Stage,Week 4,Trace Esports,Titan Esports Club,Sunset,1,0,0.5,,0.6,0.5,0.75,0,,0.0,
+506956,2025-08-01,Group Stage,Week 4,Trace Esports,Titan Esports Club,Haven,2,0,0.5,0.75,0.6,,,1,0.0,,
+509813,2025-08-02,Group Stage,Week 3,2Game Esports,FURIA,Corrode,1,0,0.1,,0.2,0.1,,0,,0.0,
+509813,2025-08-02,Group Stage,Week 3,2Game Esports,FURIA,Sunset,2,1,0.1,,0.0,0.2,0.25,1,0.0,-0.1,
+509813,2025-08-02,Group Stage,Week 3,2Game Esports,FURIA,Ascent,3,1,0.2,0.25,0.2,0.1,,2,1.0,0.1,
+508836,2025-08-02,Group Stage,Week 3,BOOM Esports,DetonatioN FocusMe,Lotus,1,0,0.0,0.3333333333333333,0.0,0.0,,2,2.0,0.0,
+508836,2025-08-02,Group Stage,Week 3,BOOM Esports,DetonatioN FocusMe,Corrode,2,0,0.0,,0.0,0.4,0.0,3,2.0,-0.4,
+508837,2025-08-02,Group Stage,Week 3,DRX,Rex Regum Qeon,Bind,1,1,0.5,,0.8,0.5,0.75,3,1.0,0.0,
+508837,2025-08-02,Group Stage,Week 3,DRX,Rex Regum Qeon,Ascent,2,1,0.5,0.75,0.8,0.6,,4,2.0,-0.09999999999999998,
+508836,2025-08-02,Group Stage,Week 3,DetonatioN FocusMe,BOOM Esports,Lotus,1,1,0.4,0.0,0.4,0.5,,2,0.0,-0.09999999999999998,
+508836,2025-08-02,Group Stage,Week 3,DetonatioN FocusMe,BOOM Esports,Corrode,2,1,0.5,,0.6,,,3,1.0,,
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Ascent,1,1,0.5,0.5714285714285714,0.4,0.5,0.6666666666666666,0,,0.0,-0.09523809523809523
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Haven,2,0,0.5,0.6666666666666666,0.4,0.5,0.5714285714285714,1,1.0,0.0,0.09523809523809523
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Lotus,3,1,0.5,0.5714285714285714,0.4,0.9,1.0,2,1.0,-0.4,-0.4285714285714286
+509813,2025-08-02,Group Stage,Week 3,FURIA,2Game Esports,Corrode,1,1,0.1,,0.0,0.2,,0,,-0.1,
+509813,2025-08-02,Group Stage,Week 3,FURIA,2Game Esports,Sunset,2,0,0.2,,0.2,0.2,0.3333333333333333,1,1.0,0.0,
+509813,2025-08-02,Group Stage,Week 3,FURIA,2Game Esports,Ascent,3,0,0.2,0.3333333333333333,0.2,,,2,1.0,,
+509814,2025-08-02,Group Stage,Week 3,LEVIATÁN,NRG,Lotus,1,0,0.4,0.5,0.6,0.4,,2,0.0,0.0,
+509814,2025-08-02,Group Stage,Week 3,LEVIATÁN,NRG,Haven,2,1,0.4,,0.4,0.4,0.0,3,0.0,0.0,
+509814,2025-08-02,Group Stage,Week 3,LEVIATÁN,NRG,Icebox,3,0,0.4,0.0,0.6,0.4,0.3333333333333333,4,1.0,0.0,-0.3333333333333333
+509814,2025-08-02,Group Stage,Week 3,NRG,LEVIATÁN,Lotus,1,1,0.4,0.3333333333333333,0.4,0.5,0.3333333333333333,2,2.0,-0.09999999999999998,0.0
+509814,2025-08-02,Group Stage,Week 3,NRG,LEVIATÁN,Haven,2,0,0.5,0.3333333333333333,0.6,0.5,0.5,3,3.0,0.0,-0.16666666666666669
+509814,2025-08-02,Group Stage,Week 3,NRG,LEVIATÁN,Icebox,3,1,0.5,0.5,0.6,,,4,3.0,,
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Haven,1,0,0.3,0.6666666666666666,0.2,0.2,,0,,0.09999999999999998,
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Corrode,2,1,0.2,,0.0,0.3,,1,0.0,-0.09999999999999998,
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Bind,3,1,0.3,,0.2,0.2,0.6,2,1.0,0.09999999999999998,
+508837,2025-08-02,Group Stage,Week 3,Rex Regum Qeon,DRX,Bind,1,0,0.6,,0.8,0.5,0.6666666666666666,3,2.0,0.09999999999999998,
+508837,2025-08-02,Group Stage,Week 3,Rex Regum Qeon,DRX,Ascent,2,0,0.5,0.6666666666666666,0.6,,,4,2.0,,
+511567,2025-08-02,Group Stage,Week 3,Team Heretics,Team Vitality,Haven,1,1,0.5,1.0,0.8,0.5,0.5,2,2.0,0.0,0.5
+511567,2025-08-02,Group Stage,Week 3,Team Heretics,Team Vitality,Ascent,2,1,0.5,0.5,0.8,0.4,0.25,3,3.0,0.09999999999999998,0.25
+511567,2025-08-02,Group Stage,Week 3,Team Vitality,Team Heretics,Haven,1,0,0.4,0.25,0.4,0.3,,2,0.0,0.10000000000000003,
+511567,2025-08-02,Group Stage,Week 3,Team Vitality,Team Heretics,Ascent,2,0,0.3,,0.4,,,3,0.0,,
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Haven,1,1,0.2,0.6,0.4,0.3,0.0,0,,-0.09999999999999998,0.6
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Corrode,2,0,0.3,0.0,0.6,0.3,,1,1.0,0.0,
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Bind,3,0,0.3,,0.6,,,2,1.0,,
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Ascent,1,0,0.9,1.0,1.0,0.8,1.0,0,,0.09999999999999998,0.0
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Haven,2,1,0.8,1.0,0.8,0.9,0.8888888888888888,1,0.0,-0.09999999999999998,0.11111111111111116
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Lotus,3,0,0.9,0.8888888888888888,0.8,,,2,1.0,,
+509816,2025-08-03,Group Stage,Week 3,100 Thieves,MIBR,Icebox,1,0,0.7,0.5,0.8,0.7,1.0,2,0.0,0.0,-0.5
+509816,2025-08-03,Group Stage,Week 3,100 Thieves,MIBR,Bind,2,0,0.7,1.0,0.8,0.2,1.0,3,0.0,0.49999999999999994,0.0
+506960,2025-08-03,Group Stage,Week 4,Bilibili Gaming,EDward Gaming,Lotus,1,1,0.7,0.6,0.6,0.7,,3,2.0,0.0,
+506960,2025-08-03,Group Stage,Week 4,Bilibili Gaming,EDward Gaming,Sunset,2,1,0.7,,0.6,0.7,0.25,4,3.0,0.0,
+509815,2025-08-03,Group Stage,Week 3,Cloud9,Sentinels,Lotus,1,0,0.5,0.5,0.8,0.4,0.75,2,0.0,0.09999999999999998,-0.25
+509815,2025-08-03,Group Stage,Week 3,Cloud9,Sentinels,Haven,2,0,0.4,0.75,0.8,0.6,0.5,3,0.0,-0.19999999999999996,0.25
+506960,2025-08-03,Group Stage,Week 4,EDward Gaming,Bilibili Gaming,Lotus,1,0,0.7,0.25,0.8,0.6,0.5,3,1.0,0.09999999999999998,-0.25
+506960,2025-08-03,Group Stage,Week 4,EDward Gaming,Bilibili Gaming,Sunset,2,0,0.6,0.5,0.6,,,4,1.0,,
+508838,2025-08-03,Group Stage,Week 3,Global Esports,Nongshim RedForce,Corrode,1,0,0.4,0.6666666666666666,0.4,0.4,,0,,0.0,
+508838,2025-08-03,Group Stage,Week 3,Global Esports,Nongshim RedForce,Bind,2,0,0.4,,0.2,0.4,,1,0.0,0.0,
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Haven,1,1,0.4,0.0,0.4,0.5,,0,,-0.09999999999999998,
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Ascent,2,0,0.5,,0.6,0.5,,1,1.0,0.0,
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Corrode,3,0,0.5,,0.4,0.6,0.25,2,1.0,-0.09999999999999998,
+509816,2025-08-03,Group Stage,Week 3,MIBR,100 Thieves,Icebox,1,1,0.2,1.0,0.2,0.3,,2,2.0,-0.09999999999999998,
+509816,2025-08-03,Group Stage,Week 3,MIBR,100 Thieves,Bind,2,1,0.3,,0.2,,,3,3.0,,
+508838,2025-08-03,Group Stage,Week 3,Nongshim RedForce,Global Esports,Corrode,1,1,0.4,,0.4,0.5,,0,,-0.09999999999999998,
+508838,2025-08-03,Group Stage,Week 3,Nongshim RedForce,Global Esports,Bind,2,1,0.5,,0.4,,,1,1.0,,
+508839,2025-08-03,Group Stage,Week 3,Paper Rex,ZETA DIVISION,Lotus,1,0,0.7,0.8,1.0,0.7,,0,,0.0,
+508839,2025-08-03,Group Stage,Week 3,Paper Rex,ZETA DIVISION,Sunset,2,0,0.7,,0.8,0.2,0.75,1,0.0,0.49999999999999994,
+509815,2025-08-03,Group Stage,Week 3,Sentinels,Cloud9,Lotus,1,1,0.6,0.5,0.8,0.6,0.6,2,2.0,0.0,-0.09999999999999998
+509815,2025-08-03,Group Stage,Week 3,Sentinels,Cloud9,Haven,2,1,0.6,0.6,0.8,,,3,3.0,,
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Haven,1,0,0.6,0.25,0.6,0.5,,0,,0.09999999999999998,
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Ascent,2,1,0.5,,0.4,0.5,0.5,1,0.0,0.0,
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Corrode,3,1,0.5,0.5,0.4,,,2,1.0,,
+508839,2025-08-03,Group Stage,Week 3,ZETA DIVISION,Paper Rex,Lotus,1,1,0.2,0.75,0.0,0.3,,0,,-0.09999999999999998,
+508839,2025-08-03,Group Stage,Week 3,ZETA DIVISION,Paper Rex,Sunset,2,1,0.3,,0.2,,,1,1.0,,
+509817,2025-08-04,Group Stage,Week 3,Evil Geniuses,G2 Esports,Corrode,1,1,0.5,,0.4,0.5,0.25,3,1.0,0.0,
+509817,2025-08-04,Group Stage,Week 3,Evil Geniuses,G2 Esports,Haven,2,0,0.5,0.25,0.6,0.4,,4,2.0,0.09999999999999998,
+509817,2025-08-04,Group Stage,Week 3,Evil Geniuses,G2 Esports,Ascent,3,0,0.4,,0.4,0.7,,5,2.0,-0.29999999999999993,
+509817,2025-08-04,Group Stage,Week 3,G2 Esports,Evil Geniuses,Corrode,1,0,0.7,,0.6,0.6,0.7142857142857143,3,2.0,0.09999999999999998,
+509817,2025-08-04,Group Stage,Week 3,G2 Esports,Evil Geniuses,Haven,2,1,0.6,0.7142857142857143,0.6,0.6,0.875,4,2.0,0.0,-0.1607142857142857
+509817,2025-08-04,Group Stage,Week 3,G2 Esports,Evil Geniuses,Ascent,3,1,0.6,0.875,0.6,,,5,3.0,,
+509818,2025-08-04,Group Stage,Week 3,KRÜ Esports,LOUD,Haven,1,1,0.3,1.0,0.4,0.3,,3,2.0,0.0,
+509818,2025-08-04,Group Stage,Week 3,KRÜ Esports,LOUD,Bind,2,0,0.3,,0.6,0.3,0.5,4,3.0,0.0,
+509818,2025-08-04,Group Stage,Week 3,KRÜ Esports,LOUD,Ascent,3,1,0.3,0.5,0.4,0.4,0.25,5,3.0,-0.10000000000000003,0.25
+509818,2025-08-04,Group Stage,Week 3,LOUD,KRÜ Esports,Haven,1,0,0.4,0.25,0.4,0.3,,3,1.0,0.10000000000000003,
+509818,2025-08-04,Group Stage,Week 3,LOUD,KRÜ Esports,Bind,2,1,0.3,,0.4,0.4,,4,1.0,-0.10000000000000003,
+509818,2025-08-04,Group Stage,Week 3,LOUD,KRÜ Esports,Ascent,3,0,0.4,,0.4,,,5,2.0,,
+511568,2025-08-06,Group Stage,Week 4,FUT Esports,Team Heretics,Haven,1,0,0.5,0.6666666666666666,0.4,0.5,0.5,0,,0.0,0.16666666666666663
+511568,2025-08-06,Group Stage,Week 4,FUT Esports,Team Heretics,Bind,2,0,0.5,0.5,0.4,0.6,1.0,1,0.0,-0.09999999999999998,-0.5
+511568,2025-08-06,Group Stage,Week 4,Team Heretics,FUT Esports,Haven,1,1,0.6,1.0,0.8,0.7,,0,,-0.09999999999999998,
+511568,2025-08-06,Group Stage,Week 4,Team Heretics,FUT Esports,Bind,2,1,0.7,,0.8,,,1,1.0,,
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Lotus,1,1,0.3,0.16666666666666666,0.4,0.4,0.25,0,,-0.10000000000000003,-0.08333333333333334
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Ascent,2,0,0.4,0.25,0.4,0.4,,1,1.0,0.0,
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Haven,3,0,0.4,,0.4,0.4,0.2,2,1.0,0.0,
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Corrode,1,0,0.7,,0.4,0.6,1.0,0,,0.09999999999999998,
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Ascent,2,1,0.6,1.0,0.4,0.6,0.0,1,0.0,0.0,1.0
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Haven,3,1,0.6,0.0,0.4,0.2,,2,1.0,0.39999999999999997,
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Corrode,1,1,0.2,,0.2,0.3,,0,,-0.09999999999999998,
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Ascent,2,0,0.3,,0.4,0.3,0.3333333333333333,1,1.0,0.0,
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Haven,3,0,0.3,0.3333333333333333,0.2,,,2,1.0,,
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Lotus,1,0,0.4,0.2,0.2,0.3,,0,,0.10000000000000003,
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Ascent,2,1,0.3,,0.2,0.3,0.0,1,0.0,0.0,
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Haven,3,1,0.3,0.0,0.4,,,2,1.0,,
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Lotus,1,0,0.5,1.0,0.6,0.4,0.5,0,,0.09999999999999998,0.5
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Icebox,2,1,0.4,0.5,0.6,0.5,,1,0.0,-0.09999999999999998,
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Bind,3,1,0.5,,0.6,0.2,0.75,2,1.0,0.3,
+508840,2025-08-08,Group Stage,Week 4,Gen.G,Nongshim RedForce,Lotus,1,0,0.7,0.8333333333333334,0.8,0.6,0.5,0,,0.09999999999999998,0.33333333333333337
+508840,2025-08-08,Group Stage,Week 4,Gen.G,Nongshim RedForce,Ascent,2,0,0.6,0.5,0.8,0.6,0.5,1,0.0,0.0,0.0
+511571,2025-08-08,Group Stage,Week 4,Karmine Corp,Natus Vincere,Sunset,1,0,0.5,0.5,0.6,0.5,,3,1.0,0.0,
+511571,2025-08-08,Group Stage,Week 4,Karmine Corp,Natus Vincere,Corrode,2,0,0.5,,0.6,0.3,0.0,4,1.0,0.2,
+511571,2025-08-08,Group Stage,Week 4,Natus Vincere,Karmine Corp,Sunset,1,1,0.3,0.0,0.2,0.4,0.5,3,2.0,-0.10000000000000003,-0.5
+511571,2025-08-08,Group Stage,Week 4,Natus Vincere,Karmine Corp,Corrode,2,1,0.4,0.5,0.4,,,4,3.0,,
+508840,2025-08-08,Group Stage,Week 4,Nongshim RedForce,Gen.G,Lotus,1,1,0.6,0.5,0.6,0.6,0.3333333333333333,0,,0.0,0.16666666666666669
+508840,2025-08-08,Group Stage,Week 4,Nongshim RedForce,Gen.G,Ascent,2,1,0.6,0.3333333333333333,0.6,,,1,1.0,,
+508841,2025-08-08,Group Stage,Week 4,Paper Rex,TALON,Bind,1,1,0.7,,0.6,0.7,1.0,0,,0.0,
+508841,2025-08-08,Group Stage,Week 4,Paper Rex,TALON,Icebox,2,1,0.7,1.0,0.6,0.7,1.0,1,1.0,0.0,0.0
+508841,2025-08-08,Group Stage,Week 4,TALON,Paper Rex,Bind,1,0,0.7,1.0,0.6,0.7,0.5,0,,0.0,0.5
+508841,2025-08-08,Group Stage,Week 4,TALON,Paper Rex,Icebox,2,0,0.7,0.5,0.4,,,1,0.0,,
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Lotus,1,1,0.2,0.75,0.4,0.3,0.0,0,,-0.09999999999999998,0.75
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Icebox,2,0,0.3,0.0,0.6,0.3,,1,1.0,0.0,
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Bind,3,0,0.3,,0.4,,,2,1.0,,
+509819,2025-08-09,Group Stage,Week 4,2Game Esports,Cloud9,Bind,1,0,0.3,,0.4,0.3,0.3333333333333333,0,,0.0,
+509819,2025-08-09,Group Stage,Week 4,2Game Esports,Cloud9,Lotus,2,0,0.3,0.3333333333333333,0.4,0.4,,1,0.0,-0.10000000000000003,
+527577,2025-08-09,Playoffs,Upper Quarterfinals,All Gamers,TYLOO,Lotus,1,0,0.7,0.5,0.8,0.6,,0,,0.09999999999999998,
+527577,2025-08-09,Playoffs,Upper Quarterfinals,All Gamers,TYLOO,Icebox,2,0,0.6,,0.8,0.6,0.5,1,0.0,0.0,
+508843,2025-08-09,Group Stage,Week 4,BOOM Esports,ZETA DIVISION,Lotus,1,1,0.0,0.25,0.0,0.1,0.0,0,,-0.1,0.25
+508843,2025-08-09,Group Stage,Week 4,BOOM Esports,ZETA DIVISION,Corrode,2,0,0.1,0.0,0.2,0.1,0.5,1,1.0,0.0,-0.5
+508843,2025-08-09,Group Stage,Week 4,BOOM Esports,ZETA DIVISION,Ascent,3,0,0.1,0.5,0.2,0.3,0.8,2,1.0,-0.19999999999999998,-0.30000000000000004
+509819,2025-08-09,Group Stage,Week 4,Cloud9,2Game Esports,Bind,1,1,0.4,,0.6,0.5,0.4,0,,-0.09999999999999998,
+509819,2025-08-09,Group Stage,Week 4,Cloud9,2Game Esports,Lotus,2,1,0.5,0.4,0.6,,,1,1.0,,
+508842,2025-08-09,Group Stage,Week 4,DRX,Global Esports,Lotus,1,1,0.6,0.5714285714285714,1.0,0.7,0.42857142857142855,2,2.0,-0.09999999999999998,0.14285714285714285
+508842,2025-08-09,Group Stage,Week 4,DRX,Global Esports,Icebox,2,1,0.7,0.42857142857142855,1.0,0.4,0.25,3,3.0,0.29999999999999993,0.17857142857142855
+527576,2025-08-09,Playoffs,Upper Quarterfinals,Dragon Ranger Gaming,EDward Gaming,Lotus,1,1,0.5,0.625,0.6,0.5,,6,2.0,0.0,
+527576,2025-08-09,Playoffs,Upper Quarterfinals,Dragon Ranger Gaming,EDward Gaming,Corrode,2,1,0.5,,0.6,0.5,0.2,7,3.0,0.0,
+527576,2025-08-09,Playoffs,Upper Quarterfinals,EDward Gaming,Dragon Ranger Gaming,Lotus,1,0,0.5,0.2,0.4,0.5,1.0,6,4.0,0.0,-0.8
+527576,2025-08-09,Playoffs,Upper Quarterfinals,EDward Gaming,Dragon Ranger Gaming,Corrode,2,0,0.5,1.0,0.2,,,7,4.0,,
+511573,2025-08-09,Group Stage,Week 4,FNATIC,Team Liquid,Bind,1,0,0.8,1.0,0.8,0.7,0.3333333333333333,3,2.0,0.10000000000000009,0.6666666666666667
+511573,2025-08-09,Group Stage,Week 4,FNATIC,Team Liquid,Ascent,2,0,0.7,0.3333333333333333,0.6,0.7,,4,2.0,0.0,
+508842,2025-08-09,Group Stage,Week 4,Global Esports,DRX,Lotus,1,0,0.4,0.25,0.2,0.3,,2,0.0,0.10000000000000003,
+508842,2025-08-09,Group Stage,Week 4,Global Esports,DRX,Icebox,2,0,0.3,,0.0,,,3,0.0,,
+509820,2025-08-09,Group Stage,Week 4,MIBR,NRG,Lotus,1,0,0.3,0.4,0.4,0.3,,2,2.0,0.0,
+509820,2025-08-09,Group Stage,Week 4,MIBR,NRG,Bind,2,0,0.3,,0.4,0.5,0.5,3,2.0,-0.2,
+509820,2025-08-09,Group Stage,Week 4,NRG,MIBR,Lotus,1,1,0.5,0.5,0.8,0.5,,2,0.0,0.0,
+509820,2025-08-09,Group Stage,Week 4,NRG,MIBR,Bind,2,1,0.5,,0.8,,,3,1.0,,
+527577,2025-08-09,Playoffs,Upper Quarterfinals,TYLOO,All Gamers,Lotus,1,1,0.6,0.5,0.4,0.7,0.6666666666666666,0,,-0.09999999999999998,-0.16666666666666663
+527577,2025-08-09,Playoffs,Upper Quarterfinals,TYLOO,All Gamers,Icebox,2,1,0.7,0.6666666666666666,0.6,,,1,1.0,,
+511573,2025-08-09,Group Stage,Week 4,Team Liquid,FNATIC,Bind,1,1,0.7,,0.8,0.7,0.75,3,1.0,0.0,
+511573,2025-08-09,Group Stage,Week 4,Team Liquid,FNATIC,Ascent,2,1,0.7,0.75,0.8,,,4,2.0,,
+508843,2025-08-09,Group Stage,Week 4,ZETA DIVISION,BOOM Esports,Lotus,1,0,0.3,0.8,0.4,0.3,,0,,0.0,
+508843,2025-08-09,Group Stage,Week 4,ZETA DIVISION,BOOM Esports,Corrode,2,1,0.3,,0.4,0.4,,1,0.0,-0.10000000000000003,
+508843,2025-08-09,Group Stage,Week 4,ZETA DIVISION,BOOM Esports,Ascent,3,1,0.4,,0.6,,,2,1.0,,
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Sunset,1,1,0.5,0.5,0.6,0.5,,2,2.0,0.0,
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Haven,2,0,0.5,,0.6,0.5,0.5,3,3.0,0.0,
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Icebox,3,1,0.5,0.5,0.4,0.4,0.6666666666666666,4,3.0,0.09999999999999998,-0.16666666666666663
+508845,2025-08-10,Group Stage,Week 4,DetonatioN FocusMe,T1,Sunset,1,0,0.6,,0.8,0.5,0.5,0,,0.09999999999999998,
+508845,2025-08-10,Group Stage,Week 4,DetonatioN FocusMe,T1,Haven,2,0,0.5,0.5,0.8,0.4,,1,0.0,0.09999999999999998,
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Lotus,1,0,0.4,0.16666666666666666,0.2,0.4,0.3333333333333333,3,1.0,0.0,-0.16666666666666666
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Sunset,2,1,0.4,0.3333333333333333,0.0,0.4,0.5,4,1.0,0.0,-0.16666666666666669
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Ascent,3,1,0.4,0.5,0.2,0.4,0.5,5,2.0,0.0,0.0
+509821,2025-08-10,Group Stage,Week 4,Evil Geniuses,Sentinels,Lotus,1,0,0.3,0.7142857142857143,0.2,0.3,,2,0.0,0.0,
+509821,2025-08-10,Group Stage,Week 4,Evil Geniuses,Sentinels,Corrode,2,0,0.3,,0.2,0.7,0.6,3,0.0,-0.39999999999999997,
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Sunset,1,0,0.4,0.6666666666666666,0.2,0.4,0.5,2,0.0,0.0,0.16666666666666663
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Haven,2,1,0.4,0.5,0.0,0.4,0.25,3,0.0,0.0,0.25
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Icebox,3,0,0.4,0.25,0.2,,,4,1.0,,
+509822,2025-08-10,Group Stage,Week 4,KRÜ Esports,LEVIATÁN,Bind,1,1,0.4,0.0,0.4,0.5,1.0,0,,-0.09999999999999998,-1.0
+509822,2025-08-10,Group Stage,Week 4,KRÜ Esports,LEVIATÁN,Haven,2,0,0.5,1.0,0.6,0.5,0.6666666666666666,1,1.0,0.0,0.33333333333333337
+509822,2025-08-10,Group Stage,Week 4,KRÜ Esports,LEVIATÁN,Ascent,3,0,0.5,0.6666666666666666,0.6,0.4,,2,1.0,0.09999999999999998,
+509822,2025-08-10,Group Stage,Week 4,LEVIATÁN,KRÜ Esports,Bind,1,0,0.4,,0.6,0.4,0.5,0,,0.0,
+509822,2025-08-10,Group Stage,Week 4,LEVIATÁN,KRÜ Esports,Haven,2,1,0.4,0.5,0.4,0.5,0.3333333333333333,1,0.0,-0.09999999999999998,0.16666666666666669
+509822,2025-08-10,Group Stage,Week 4,LEVIATÁN,KRÜ Esports,Ascent,3,1,0.5,0.3333333333333333,0.4,,,2,1.0,,
+508844,2025-08-10,Group Stage,Week 4,Rex Regum Qeon,Team Secret,Ascent,1,0,0.4,0.5714285714285714,0.4,0.4,0.6666666666666666,3,1.0,0.0,-0.09523809523809523
+508844,2025-08-10,Group Stage,Week 4,Rex Regum Qeon,Team Secret,Icebox,2,1,0.4,0.6666666666666666,0.4,0.5,,4,1.0,-0.09999999999999998,
+508844,2025-08-10,Group Stage,Week 4,Rex Regum Qeon,Team Secret,Sunset,3,1,0.5,,0.4,0.3,0.3333333333333333,5,2.0,0.2,
+509821,2025-08-10,Group Stage,Week 4,Sentinels,Evil Geniuses,Lotus,1,1,0.7,0.6,1.0,0.8,,2,2.0,-0.10000000000000009,
+509821,2025-08-10,Group Stage,Week 4,Sentinels,Evil Geniuses,Corrode,2,1,0.8,,1.0,,,3,3.0,,
+508845,2025-08-10,Group Stage,Week 4,T1,DetonatioN FocusMe,Sunset,1,1,0.4,,0.6,0.5,0.5,0,,-0.09999999999999998,
+508845,2025-08-10,Group Stage,Week 4,T1,DetonatioN FocusMe,Haven,2,1,0.5,0.5,0.6,,,1,1.0,,
+508844,2025-08-10,Group Stage,Week 4,Team Secret,Rex Regum Qeon,Ascent,1,1,0.3,0.3333333333333333,0.2,0.3,0.3333333333333333,3,2.0,0.0,0.0
+508844,2025-08-10,Group Stage,Week 4,Team Secret,Rex Regum Qeon,Icebox,2,0,0.3,0.3333333333333333,0.2,0.3,,4,3.0,0.0,
+508844,2025-08-10,Group Stage,Week 4,Team Secret,Rex Regum Qeon,Sunset,3,0,0.3,,0.2,,,5,3.0,,
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Lotus,1,1,0.4,0.5,0.4,0.5,0.5,3,2.0,-0.09999999999999998,0.0
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Sunset,2,0,0.5,0.5,0.6,0.5,0.5,4,3.0,0.0,0.0
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Ascent,3,0,0.5,0.5,0.4,,,5,3.0,,
+509824,2025-08-11,Group Stage,Week 4,100 Thieves,LOUD,Sunset,1,0,0.6,,0.6,0.5,0.6666666666666666,3,2.0,0.09999999999999998,
+509824,2025-08-11,Group Stage,Week 4,100 Thieves,LOUD,Bind,2,1,0.5,0.6666666666666666,0.4,0.6,,4,2.0,-0.09999999999999998,
+509824,2025-08-11,Group Stage,Week 4,100 Thieves,LOUD,Lotus,3,1,0.6,,0.4,0.3,,5,3.0,0.3,
+509823,2025-08-11,Group Stage,Week 4,FURIA,G2 Esports,Corrode,1,0,0.2,,0.2,0.2,0.25,2,0.0,0.0,
+509823,2025-08-11,Group Stage,Week 4,FURIA,G2 Esports,Ascent,2,0,0.2,0.25,0.2,0.6,0.0,3,0.0,-0.39999999999999997,0.25
+509823,2025-08-11,Group Stage,Week 4,G2 Esports,FURIA,Corrode,1,1,0.6,0.0,0.8,0.7,0.8888888888888888,2,2.0,-0.09999999999999998,-0.8888888888888888
+509823,2025-08-11,Group Stage,Week 4,G2 Esports,FURIA,Ascent,2,1,0.7,0.8888888888888888,0.8,,,3,3.0,,
+509824,2025-08-11,Group Stage,Week 4,LOUD,100 Thieves,Sunset,1,1,0.3,,0.2,0.4,0.5,3,1.0,-0.10000000000000003,
+509824,2025-08-11,Group Stage,Week 4,LOUD,100 Thieves,Bind,2,0,0.4,0.5,0.4,0.4,0.6666666666666666,4,2.0,0.0,-0.16666666666666663
+509824,2025-08-11,Group Stage,Week 4,LOUD,100 Thieves,Lotus,3,0,0.4,0.6666666666666666,0.4,,,5,2.0,,
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Icebox,1,0,0.4,0.5,0.4,0.3,,0,,0.10000000000000003,
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Corrode,2,1,0.3,,0.4,0.4,0.5,1,0.0,-0.10000000000000003,
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Ascent,3,0,0.4,0.5,0.6,0.5,0.6,2,1.0,-0.09999999999999998,-0.09999999999999998
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Icebox,1,1,0.5,0.6,0.6,0.5,0.6666666666666666,0,,0.0,-0.06666666666666665
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Corrode,2,0,0.5,0.6666666666666666,0.6,0.5,0.6666666666666666,1,1.0,0.0,0.0
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Ascent,3,1,0.5,0.6666666666666666,0.6,,,2,1.0,,
+530354,2025-08-13,Playoffs,Upper Round 1,Nongshim RedForce,TALON,Lotus,1,0,0.6,0.6,0.8,0.6,1.0,6,2.0,0.0,-0.4
+530354,2025-08-13,Playoffs,Upper Round 1,Nongshim RedForce,TALON,Corrode,2,0,0.6,1.0,0.8,0.6,0.5,7,2.0,0.0,0.5
+530355,2025-08-13,Playoffs,Upper Round 1,Rex Regum Qeon,T1,Bind,1,0,0.6,,0.4,0.5,0.6666666666666666,3,2.0,0.09999999999999998,
+530355,2025-08-13,Playoffs,Upper Round 1,Rex Regum Qeon,T1,Haven,2,1,0.5,0.6666666666666666,0.4,0.5,1.0,4,2.0,0.0,-0.33333333333333337
+530355,2025-08-13,Playoffs,Upper Round 1,Rex Regum Qeon,T1,Sunset,3,0,0.5,1.0,0.6,0.6,,5,3.0,-0.09999999999999998,
+530355,2025-08-13,Playoffs,Upper Round 1,T1,Rex Regum Qeon,Bind,1,1,0.6,,0.6,0.7,0.6,3,1.0,-0.09999999999999998,
+530355,2025-08-13,Playoffs,Upper Round 1,T1,Rex Regum Qeon,Haven,2,0,0.7,0.6,0.6,0.7,1.0,4,2.0,0.0,-0.4
+530355,2025-08-13,Playoffs,Upper Round 1,T1,Rex Regum Qeon,Sunset,3,1,0.7,1.0,0.6,,,5,2.0,,
+530354,2025-08-13,Playoffs,Upper Round 1,TALON,Nongshim RedForce,Lotus,1,1,0.6,0.5,0.4,0.6,1.0,6,4.0,0.0,-0.5
+530354,2025-08-13,Playoffs,Upper Round 1,TALON,Nongshim RedForce,Corrode,2,1,0.6,1.0,0.6,,,7,5.0,,
+511576,2025-08-14,Group Stage,Week 5,Apeks,FNATIC,Bind,1,0,0.3,,0.4,0.3,0.2857142857142857,2,0.0,0.0,
+511576,2025-08-14,Group Stage,Week 5,Apeks,FNATIC,Lotus,2,0,0.3,0.2857142857142857,0.2,0.6,0.6666666666666666,3,0.0,-0.3,-0.38095238095238093
+530356,2025-08-14,Playoffs,Upper Semifinals,DRX,TALON,Bind,1,1,0.8,0.5,1.0,0.9,0.6666666666666666,2,2.0,-0.09999999999999998,-0.16666666666666663
+530356,2025-08-14,Playoffs,Upper Semifinals,DRX,TALON,Haven,2,0,0.9,0.6666666666666666,1.0,0.8,0.625,3,3.0,0.09999999999999998,0.04166666666666663
+530356,2025-08-14,Playoffs,Upper Semifinals,DRX,TALON,Lotus,3,0,0.8,0.625,0.8,0.6,0.6666666666666666,4,3.0,0.20000000000000007,-0.04166666666666663
+511576,2025-08-14,Group Stage,Week 5,FNATIC,Apeks,Bind,1,1,0.6,0.6666666666666666,0.4,0.6,0.6666666666666666,2,2.0,0.0,0.0
+511576,2025-08-14,Group Stage,Week 5,FNATIC,Apeks,Lotus,2,1,0.6,0.6666666666666666,0.6,,,3,3.0,,
+511577,2025-08-14,Group Stage,Week 5,GIANTX,Team Heretics,Ascent,1,0,0.6,1.0,0.4,0.5,0.25,3,1.0,0.09999999999999998,0.75
+511577,2025-08-14,Group Stage,Week 5,GIANTX,Team Heretics,Haven,2,0,0.5,0.25,0.4,0.8,0.6,4,1.0,-0.30000000000000004,-0.35
+530357,2025-08-14,Playoffs,Upper Semifinals,Paper Rex,T1,Sunset,1,1,0.8,,0.6,0.8,1.0,5,4.0,0.0,
+530357,2025-08-14,Playoffs,Upper Semifinals,Paper Rex,T1,Bind,2,1,0.8,1.0,0.6,0.7,1.0,6,5.0,0.10000000000000009,0.0
+530357,2025-08-14,Playoffs,Upper Semifinals,T1,Paper Rex,Sunset,1,0,0.7,1.0,0.8,0.6,,5,1.0,0.09999999999999998,
+530357,2025-08-14,Playoffs,Upper Semifinals,T1,Paper Rex,Bind,2,0,0.6,,0.6,,,6,1.0,,
+530356,2025-08-14,Playoffs,Upper Semifinals,TALON,DRX,Bind,1,0,0.6,0.6666666666666666,0.6,0.5,0.8,2,0.0,0.09999999999999998,-0.13333333333333341
+530356,2025-08-14,Playoffs,Upper Semifinals,TALON,DRX,Haven,2,1,0.5,0.8,0.4,0.5,0.6,3,0.0,0.0,0.20000000000000007
+530356,2025-08-14,Playoffs,Upper Semifinals,TALON,DRX,Lotus,3,1,0.5,0.6,0.6,,,4,1.0,,
+511577,2025-08-14,Group Stage,Week 5,Team Heretics,GIANTX,Ascent,1,1,0.8,0.6,1.0,0.9,1.0,3,2.0,-0.09999999999999998,-0.4
+511577,2025-08-14,Group Stage,Week 5,Team Heretics,GIANTX,Haven,2,1,0.9,1.0,1.0,,,4,3.0,,
+511580,2025-08-15,Group Stage,Week 5,BBL Esports,FUT Esports,Sunset,1,1,0.5,0.5,0.8,0.6,0.5,5,4.0,-0.09999999999999998,0.0
+511580,2025-08-15,Group Stage,Week 5,BBL Esports,FUT Esports,Ascent,2,1,0.6,0.5,0.8,0.4,0.5,6,5.0,0.19999999999999996,0.0
+530358,2025-08-15,Playoffs,Lower Round 1,DetonatioN FocusMe,Nongshim RedForce,Lotus,1,0,0.5,0.14285714285714285,0.6,0.4,0.3333333333333333,0,,0.09999999999999998,-0.19047619047619047
+530358,2025-08-15,Playoffs,Lower Round 1,DetonatioN FocusMe,Nongshim RedForce,Ascent,2,0,0.4,0.3333333333333333,0.4,0.5,0.5,1,0.0,-0.09999999999999998,-0.16666666666666669
+511580,2025-08-15,Group Stage,Week 5,FUT Esports,BBL Esports,Sunset,1,0,0.4,0.5,0.4,0.4,0.3333333333333333,5,1.0,0.0,0.16666666666666669
+511580,2025-08-15,Group Stage,Week 5,FUT Esports,BBL Esports,Ascent,2,0,0.4,0.3333333333333333,0.4,,,6,1.0,,
+530359,2025-08-15,Playoffs,Lower Round 1,Gen.G,Rex Regum Qeon,Haven,1,1,0.5,0.625,0.6,0.5,,9,4.0,0.0,
+530359,2025-08-15,Playoffs,Lower Round 1,Gen.G,Rex Regum Qeon,Sunset,2,0,0.5,,0.6,0.5,1.0,10,5.0,0.0,
+530359,2025-08-15,Playoffs,Lower Round 1,Gen.G,Rex Regum Qeon,Corrode,3,0,0.5,1.0,0.4,0.5,0.7142857142857143,11,5.0,0.0,0.2857142857142857
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Corrode,1,0,0.2,0.5,0.2,0.2,0.0,0,,0.0,0.5
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Lotus,2,1,0.2,0.0,0.2,0.3,0.5,1,0.0,-0.09999999999999998,-0.5
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Ascent,3,0,0.3,0.5,0.4,0.3,,2,1.0,0.0,
+530358,2025-08-15,Playoffs,Lower Round 1,Nongshim RedForce,DetonatioN FocusMe,Lotus,1,1,0.5,0.5,0.6,0.6,0.5,0,,-0.09999999999999998,0.0
+530358,2025-08-15,Playoffs,Lower Round 1,Nongshim RedForce,DetonatioN FocusMe,Ascent,2,1,0.6,0.5,0.6,,,1,1.0,,
+530359,2025-08-15,Playoffs,Lower Round 1,Rex Regum Qeon,Gen.G,Haven,1,0,0.5,0.7142857142857143,0.6,0.4,0.6666666666666666,9,5.0,0.09999999999999998,0.04761904761904767
+530359,2025-08-15,Playoffs,Lower Round 1,Rex Regum Qeon,Gen.G,Sunset,2,1,0.4,0.6666666666666666,0.4,0.4,0.0,10,5.0,0.0,0.6666666666666666
+530359,2025-08-15,Playoffs,Lower Round 1,Rex Regum Qeon,Gen.G,Corrode,3,1,0.4,0.0,0.4,,,11,6.0,,
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Corrode,1,1,0.3,,0.2,0.4,0.8,0,,-0.10000000000000003,
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Lotus,2,0,0.4,0.8,0.4,0.4,0.5,1,1.0,0.0,0.30000000000000004
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Ascent,3,1,0.4,0.5,0.4,,,2,1.0,,
+509826,2025-08-16,Group Stage,Week 5,100 Thieves,LEVIATÁN,Haven,1,1,0.6,0.6,0.4,0.7,0.5,0,,-0.09999999999999998,0.09999999999999998
+509826,2025-08-16,Group Stage,Week 5,100 Thieves,LEVIATÁN,Sunset,2,0,0.7,0.5,0.6,0.6,,1,1.0,0.09999999999999998,
+509826,2025-08-16,Group Stage,Week 5,100 Thieves,LEVIATÁN,Lotus,3,0,0.6,,0.6,0.5,0.6666666666666666,2,1.0,0.09999999999999998,
+530361,2025-08-16,Playoffs,Lower Round 2,DRX,Rex Regum Qeon,Icebox,1,0,0.8,0.5,0.6,0.7,0.5,5,3.0,0.10000000000000009,0.0
+530361,2025-08-16,Playoffs,Lower Round 2,DRX,Rex Regum Qeon,Corrode,2,0,0.7,0.5,0.4,0.5,0.7142857142857143,6,3.0,0.19999999999999996,-0.2142857142857143
+509825,2025-08-16,Group Stage,Week 5,KRÜ Esports,NRG,Sunset,1,1,0.5,,0.4,0.5,0.25,0,,0.0,
+509825,2025-08-16,Group Stage,Week 5,KRÜ Esports,NRG,Lotus,2,0,0.5,0.25,0.6,0.4,0.75,1,1.0,0.09999999999999998,-0.5
+509825,2025-08-16,Group Stage,Week 5,KRÜ Esports,NRG,Haven,3,0,0.4,0.75,0.4,0.6,,2,1.0,-0.19999999999999996,
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Lotus,1,0,0.5,0.5,0.4,0.4,,3,1.0,0.09999999999999998,
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Bind,2,1,0.4,,0.4,0.5,0.3333333333333333,4,1.0,-0.09999999999999998,
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Sunset,3,1,0.5,0.3333333333333333,0.4,0.8,1.0,5,2.0,-0.30000000000000004,-0.6666666666666667
+509826,2025-08-16,Group Stage,Week 5,LEVIATÁN,100 Thieves,Haven,1,0,0.5,0.6666666666666666,0.6,0.5,,0,,0.0,
+509826,2025-08-16,Group Stage,Week 5,LEVIATÁN,100 Thieves,Sunset,2,1,0.5,,0.4,0.6,0.3333333333333333,1,0.0,-0.09999999999999998,
+509826,2025-08-16,Group Stage,Week 5,LEVIATÁN,100 Thieves,Lotus,3,1,0.6,0.3333333333333333,0.6,,,2,1.0,,
+509825,2025-08-16,Group Stage,Week 5,NRG,KRÜ Esports,Sunset,1,0,0.6,,0.8,0.6,0.6,0,,0.0,
+509825,2025-08-16,Group Stage,Week 5,NRG,KRÜ Esports,Lotus,2,1,0.6,0.6,0.6,0.7,0.25,1,0.0,-0.09999999999999998,0.35
+509825,2025-08-16,Group Stage,Week 5,NRG,KRÜ Esports,Haven,3,1,0.7,0.25,0.8,,,2,1.0,,
+530360,2025-08-16,Playoffs,Lower Round 2,Nongshim RedForce,T1,Ascent,1,0,0.6,0.6,0.6,0.6,0.5714285714285714,2,0.0,0.0,0.02857142857142858
+530360,2025-08-16,Playoffs,Lower Round 2,Nongshim RedForce,T1,Lotus,2,0,0.6,0.5714285714285714,0.4,0.5,0.5,3,0.0,0.09999999999999998,0.0714285714285714
+530361,2025-08-16,Playoffs,Lower Round 2,Rex Regum Qeon,DRX,Icebox,1,1,0.5,0.7142857142857143,0.6,0.6,0.3333333333333333,5,2.0,-0.09999999999999998,0.380952380952381
+530361,2025-08-16,Playoffs,Lower Round 2,Rex Regum Qeon,DRX,Corrode,2,1,0.6,0.3333333333333333,0.6,,,6,3.0,,
+530360,2025-08-16,Playoffs,Lower Round 2,T1,Nongshim RedForce,Ascent,1,1,0.5,0.5,0.4,0.5,0.16666666666666666,2,2.0,0.0,0.33333333333333337
+530360,2025-08-16,Playoffs,Lower Round 2,T1,Nongshim RedForce,Lotus,2,1,0.5,0.16666666666666666,0.4,,,3,3.0,,
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Lotus,1,1,0.8,1.0,0.8,0.8,1.0,3,2.0,0.0,0.0
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Bind,2,0,0.8,1.0,0.8,0.8,,4,3.0,0.0,
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Sunset,3,0,0.8,,0.8,,,5,3.0,,
+509829,2025-08-17,Group Stage,Week 5,2Game Esports,Sentinels,Sunset,1,1,0.3,1.0,0.4,0.3,0.25,2,0.0,0.0,0.75
+509829,2025-08-17,Group Stage,Week 5,2Game Esports,Sentinels,Lotus,2,0,0.3,0.25,0.6,0.3,0.0,3,1.0,0.0,0.25
+509829,2025-08-17,Group Stage,Week 5,2Game Esports,Sentinels,Haven,3,0,0.3,0.0,0.4,0.8,,4,1.0,-0.5,
+509827,2025-08-17,Group Stage,Week 5,Evil Geniuses,FURIA,Corrode,1,1,0.3,0.5,0.2,0.4,0.5,0,,-0.10000000000000003,0.0
+509827,2025-08-17,Group Stage,Week 5,Evil Geniuses,FURIA,Ascent,2,1,0.4,0.5,0.2,0.1,0.5,1,1.0,0.30000000000000004,0.0
+509827,2025-08-17,Group Stage,Week 5,FURIA,Evil Geniuses,Corrode,1,0,0.1,0.5,0.2,0.1,0.2,0,,0.0,0.3
+509827,2025-08-17,Group Stage,Week 5,FURIA,Evil Geniuses,Ascent,2,0,0.1,0.2,0.0,,,1,0.0,,
+530362,2025-08-17,Playoffs,Upper Final,Paper Rex,TALON,Haven,1,1,0.8,0.5,0.8,0.8,1.0,2,2.0,0.0,-0.5
+530362,2025-08-17,Playoffs,Upper Final,Paper Rex,TALON,Bind,2,1,0.8,1.0,1.0,0.6,0.8333333333333334,3,3.0,0.20000000000000007,0.16666666666666663
+530363,2025-08-17,Playoffs,Lower Round 3,Rex Regum Qeon,T1,Sunset,1,0,0.7,0.75,0.8,0.6,0.625,6,3.0,0.09999999999999998,0.125
+530363,2025-08-17,Playoffs,Lower Round 3,Rex Regum Qeon,T1,Haven,2,1,0.6,0.625,0.8,0.6,0.5,7,3.0,0.0,0.125
+530363,2025-08-17,Playoffs,Lower Round 3,Rex Regum Qeon,T1,Ascent,3,1,0.6,0.5,0.8,0.6,0.75,8,4.0,0.0,-0.25
+509829,2025-08-17,Group Stage,Week 5,Sentinels,2Game Esports,Sunset,1,0,0.8,,1.0,0.8,0.6666666666666666,2,2.0,0.0,
+509829,2025-08-17,Group Stage,Week 5,Sentinels,2Game Esports,Lotus,2,1,0.8,0.6666666666666666,0.8,0.8,0.6666666666666666,3,2.0,0.0,0.0
+509829,2025-08-17,Group Stage,Week 5,Sentinels,2Game Esports,Haven,3,1,0.8,0.6666666666666666,0.8,,,4,3.0,,
+530363,2025-08-17,Playoffs,Lower Round 3,T1,Rex Regum Qeon,Sunset,1,1,0.6,0.75,0.6,0.7,0.5,6,3.0,-0.09999999999999998,0.25
+530363,2025-08-17,Playoffs,Lower Round 3,T1,Rex Regum Qeon,Haven,2,0,0.7,0.5,0.6,0.6,0.6666666666666666,7,4.0,0.09999999999999998,-0.16666666666666663
+530363,2025-08-17,Playoffs,Lower Round 3,T1,Rex Regum Qeon,Ascent,3,0,0.6,0.6666666666666666,0.6,,,8,4.0,,
+530362,2025-08-17,Playoffs,Upper Final,TALON,Paper Rex,Haven,1,0,0.6,0.8333333333333334,0.8,0.6,0.5,2,0.0,0.0,0.33333333333333337
+530362,2025-08-17,Playoffs,Upper Final,TALON,Paper Rex,Bind,2,0,0.6,0.5,0.6,,,3,0.0,,
+509830,2025-08-18,Group Stage,Week 5,Cloud9,G2 Esports,Ascent,1,0,0.6,0.5,0.6,0.6,0.5,3,1.0,0.0,0.0
+509830,2025-08-18,Group Stage,Week 5,Cloud9,G2 Esports,Lotus,2,0,0.6,0.5,0.4,0.7,0.9,4,1.0,-0.09999999999999998,-0.4
+509830,2025-08-18,Group Stage,Week 5,G2 Esports,Cloud9,Ascent,1,1,0.7,0.9,0.8,0.8,0.6666666666666666,3,2.0,-0.10000000000000009,0.2333333333333334
+509830,2025-08-18,Group Stage,Week 5,G2 Esports,Cloud9,Lotus,2,1,0.8,0.6666666666666666,1.0,,,4,3.0,,
+509831,2025-08-18,Group Stage,Week 5,LOUD,MIBR,Icebox,1,0,0.4,0.5,0.4,0.3,,0,,0.10000000000000003,
+509831,2025-08-18,Group Stage,Week 5,LOUD,MIBR,Sunset,2,0,0.3,,0.2,0.3,1.0,1,0.0,0.0,
+509831,2025-08-18,Group Stage,Week 5,MIBR,LOUD,Icebox,1,1,0.3,1.0,0.4,0.4,,0,,-0.10000000000000003,
+509831,2025-08-18,Group Stage,Week 5,MIBR,LOUD,Sunset,2,1,0.4,,0.6,,,1,1.0,,
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Bind,1,1,0.7,1.0,0.6,0.7,0.6666666666666666,2,2.0,0.0,0.33333333333333337
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Icebox,2,0,0.7,0.6666666666666666,0.6,0.7,0.6666666666666666,3,3.0,0.0,0.0
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Lotus,3,1,0.7,0.6666666666666666,0.6,0.7,0.5,4,3.0,0.0,0.16666666666666663
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Lotus,1,1,0.6,0.6666666666666666,0.8,0.6,,3,2.0,0.0,
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Bind,2,0,0.6,,0.8,0.6,0.5,4,3.0,0.0,
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Sunset,3,1,0.6,0.5,0.8,0.8,0.8,5,3.0,-0.20000000000000007,-0.30000000000000004
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Bind,1,0,0.7,0.5,0.8,0.6,0.75,2,0.0,0.09999999999999998,-0.25
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Icebox,2,1,0.6,0.75,0.8,0.6,0.6666666666666666,3,0.0,0.0,0.08333333333333337
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Lotus,3,0,0.6,0.6666666666666666,0.8,,,4,1.0,,
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Lotus,1,0,0.8,0.8,0.6,0.7,,3,1.0,0.10000000000000009,
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Bind,2,1,0.7,,0.4,0.7,0.6666666666666666,4,1.0,0.0,
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Sunset,3,0,0.7,0.6666666666666666,0.4,,,5,2.0,,
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Ascent,1,0,0.6,,0.4,0.6,0.6666666666666666,5,1.0,0.0,
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Icebox,2,1,0.6,0.6666666666666666,0.4,0.6,0.42857142857142855,6,1.0,0.0,0.23809523809523808
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Lotus,3,0,0.6,0.42857142857142855,0.6,0.6,0.6666666666666666,7,2.0,0.0,-0.23809523809523808
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Corrode,1,0,0.7,,0.8,0.7,0.6,0,,0.0,
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Ascent,2,1,0.7,0.6,0.8,0.7,0.4,1,0.0,0.0,0.19999999999999996
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Haven,3,1,0.7,0.4,0.8,0.7,,2,1.0,0.0,
+527585,2025-08-21,Playoffs,Lower Round 2,EDward Gaming,TYLOO,Haven,1,1,0.4,0.75,0.4,0.4,0.6,4,4.0,0.0,0.15000000000000002
+527585,2025-08-21,Playoffs,Lower Round 2,EDward Gaming,TYLOO,Ascent,2,1,0.4,0.6,0.6,0.5,0.2,5,5.0,-0.09999999999999998,0.39999999999999997
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Corrode,1,1,0.7,,0.6,0.7,0.25,0,,0.0,
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Ascent,2,0,0.7,0.25,0.6,0.6,0.75,1,1.0,0.09999999999999998,-0.5
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Haven,3,0,0.6,0.75,0.6,,,2,1.0,,
+527585,2025-08-21,Playoffs,Lower Round 2,TYLOO,EDward Gaming,Haven,1,0,0.5,0.2,0.6,0.5,0.5,4,0.0,0.0,-0.3
+527585,2025-08-21,Playoffs,Lower Round 2,TYLOO,EDward Gaming,Ascent,2,0,0.5,0.5,0.4,,,5,0.0,,
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Ascent,1,1,0.6,0.6666666666666666,0.4,0.6,0.3333333333333333,5,4.0,0.0,0.3333333333333333
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Icebox,2,0,0.6,0.3333333333333333,0.4,0.5,0.7,6,5.0,0.09999999999999998,-0.36666666666666664
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Lotus,3,1,0.5,0.7,0.4,,,7,5.0,,
+530903,2025-08-22,Playoffs,Upper Round 1,100 Thieves,G2 Esports,Sunset,1,0,0.5,0.3333333333333333,0.6,0.4,0.6666666666666666,3,1.0,0.09999999999999998,-0.3333333333333333
+530903,2025-08-22,Playoffs,Upper Round 1,100 Thieves,G2 Esports,Haven,2,0,0.4,0.6666666666666666,0.4,0.8,,4,1.0,-0.4,
+530928,2025-08-22,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Icebox,1,1,0.8,0.5714285714285714,0.8,0.8,0.6666666666666666,5,1.0,0.0,-0.09523809523809523
+530928,2025-08-22,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Ascent,2,1,0.8,0.6666666666666666,0.8,0.9,0.5714285714285714,6,2.0,-0.09999999999999998,0.09523809523809523
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Haven,1,0,0.7,0.4,0.8,0.6,0.7142857142857143,0,,0.09999999999999998,-0.3142857142857143
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Lotus,2,1,0.6,0.7142857142857143,0.6,0.6,1.0,1,0.0,0.0,-0.2857142857142857
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Sunset,3,0,0.6,1.0,0.6,0.7,0.5,2,1.0,-0.09999999999999998,0.5
+530902,2025-08-22,Playoffs,Upper Round 1,Cloud9,LEVIATÁN,Corrode,1,1,0.6,,0.4,0.6,0.6,2,2.0,0.0,
+530902,2025-08-22,Playoffs,Upper Round 1,Cloud9,LEVIATÁN,Haven,2,0,0.6,0.6,0.6,0.5,0.42857142857142855,3,3.0,0.09999999999999998,0.17142857142857143
+530902,2025-08-22,Playoffs,Upper Round 1,Cloud9,LEVIATÁN,Lotus,3,1,0.5,0.42857142857142855,0.4,0.6,,4,3.0,-0.09999999999999998,
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Haven,1,1,0.7,0.5,0.8,0.7,0.7,0,,0.0,-0.19999999999999996
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Lotus,2,0,0.7,0.7,0.8,0.7,0.6666666666666666,1,1.0,0.0,0.033333333333333326
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Sunset,3,1,0.7,0.6666666666666666,0.6,,,2,1.0,,
+527587,2025-08-22,Playoffs,Lower Round 3,EDward Gaming,Xi Lai Gaming,Lotus,1,1,0.5,0.14285714285714285,0.8,0.5,0.75,2,0.0,0.0,-0.6071428571428572
+527587,2025-08-22,Playoffs,Lower Round 3,EDward Gaming,Xi Lai Gaming,Corrode,2,1,0.5,0.75,1.0,0.5,0.8,3,1.0,0.0,-0.050000000000000044
+530903,2025-08-22,Playoffs,Upper Round 1,G2 Esports,100 Thieves,Sunset,1,1,0.8,,1.0,0.9,0.75,3,2.0,-0.09999999999999998,
+530903,2025-08-22,Playoffs,Upper Round 1,G2 Esports,100 Thieves,Haven,2,1,0.9,0.75,1.0,,,4,3.0,,
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Bind,1,0,0.4,0.5,0.4,0.4,0.2,3,1.0,0.0,0.3
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Haven,2,1,0.4,0.2,0.4,0.4,0.75,4,1.0,0.0,-0.55
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Ascent,3,1,0.4,0.75,0.4,0.5,,5,2.0,-0.09999999999999998,
+530902,2025-08-22,Playoffs,Upper Round 1,LEVIATÁN,Cloud9,Corrode,1,0,0.6,,0.8,0.5,0.5,2,0.0,0.09999999999999998,
+530902,2025-08-22,Playoffs,Upper Round 1,LEVIATÁN,Cloud9,Haven,2,1,0.5,0.5,0.6,0.6,0.5,3,0.0,-0.09999999999999998,0.0
+530902,2025-08-22,Playoffs,Upper Round 1,LEVIATÁN,Cloud9,Lotus,3,0,0.6,0.5,0.6,,,4,1.0,,
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Bind,1,1,0.5,,0.8,0.6,0.6666666666666666,3,2.0,-0.09999999999999998,
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Haven,2,0,0.6,0.6666666666666666,0.8,0.6,0.75,4,3.0,0.0,-0.08333333333333337
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Ascent,3,0,0.6,0.75,0.6,,,5,3.0,,
+530928,2025-08-22,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Icebox,1,0,0.9,0.5714285714285714,1.0,0.8,0.6666666666666666,5,4.0,0.09999999999999998,-0.09523809523809523
+530928,2025-08-22,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Ascent,2,0,0.8,0.6666666666666666,0.8,,,6,4.0,,
+527587,2025-08-22,Playoffs,Lower Round 3,Xi Lai Gaming,EDward Gaming,Lotus,1,0,0.5,0.8,0.6,0.4,,2,2.0,0.09999999999999998,
+527587,2025-08-22,Playoffs,Lower Round 3,Xi Lai Gaming,EDward Gaming,Corrode,2,0,0.4,,0.4,,,3,2.0,,
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Bind,1,0,0.5,1.0,0.4,0.5,0.3333333333333333,5,4.0,0.0,0.6666666666666667
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Haven,2,1,0.5,0.3333333333333333,0.4,0.6,0.75,6,4.0,-0.09999999999999998,-0.4166666666666667
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Lotus,3,1,0.6,0.75,0.4,0.6,0.6,7,5.0,0.0,0.15000000000000002
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Ascent,4,1,0.6,0.6,0.6,0.6,,8,6.0,0.0,
+530906,2025-08-23,Playoffs,Upper Semifinals,Cloud9,Sentinels,Corrode,1,0,0.5,,0.4,0.4,0.0,4,0.0,0.09999999999999998,
+530906,2025-08-23,Playoffs,Upper Semifinals,Cloud9,Sentinels,Icebox,2,1,0.4,0.0,0.4,0.5,0.5,5,0.0,-0.09999999999999998,-0.5
+530906,2025-08-23,Playoffs,Upper Semifinals,Cloud9,Sentinels,Lotus,3,0,0.5,0.5,0.6,0.9,1.0,6,1.0,-0.4,-0.5
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Bind,1,1,0.6,,1.0,0.7,0.8,5,1.0,-0.09999999999999998,
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Haven,2,0,0.7,0.8,1.0,0.7,0.25,6,2.0,0.0,0.55
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Lotus,3,0,0.7,0.25,0.8,0.7,0.6666666666666666,7,2.0,0.0,-0.41666666666666663
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Ascent,4,0,0.7,0.6666666666666666,0.6,,,8,2.0,,
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Haven,1,0,0.5,0.6,0.6,0.5,,3,2.0,0.0,
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Corrode,2,1,0.5,,0.4,0.5,0.75,4,2.0,0.0,
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Bind,3,1,0.5,0.75,0.4,0.5,1.0,5,3.0,0.0,-0.25
+530907,2025-08-23,Playoffs,Upper Semifinals,G2 Esports,NRG,Corrode,1,0,0.9,0.3333333333333333,1.0,0.8,,2,2.0,0.09999999999999998,
+530907,2025-08-23,Playoffs,Upper Semifinals,G2 Esports,NRG,Sunset,2,1,0.8,,0.8,0.9,,3,2.0,-0.09999999999999998,
+530907,2025-08-23,Playoffs,Upper Semifinals,G2 Esports,NRG,Bind,3,1,0.9,,0.8,0.8,,4,3.0,0.09999999999999998,
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Sunset,1,0,0.4,1.0,0.4,0.4,0.5,0,,0.0,0.5
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Corrode,2,1,0.4,0.5,0.4,0.5,0.8,1,0.0,-0.09999999999999998,-0.30000000000000004
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Ascent,3,0,0.5,0.8,0.6,0.7,0.5,2,1.0,-0.19999999999999996,0.30000000000000004
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Haven,1,1,0.5,1.0,0.4,0.6,,3,1.0,-0.09999999999999998,
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Corrode,2,0,0.6,,0.6,0.5,0.5,4,2.0,0.09999999999999998,
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Bind,3,0,0.5,0.5,0.6,,,5,2.0,,
+530907,2025-08-23,Playoffs,Upper Semifinals,NRG,G2 Esports,Corrode,1,1,0.8,,0.8,0.8,0.0,2,0.0,0.0,
+530907,2025-08-23,Playoffs,Upper Semifinals,NRG,G2 Esports,Sunset,2,0,0.8,0.0,0.8,0.7,0.5,3,1.0,0.10000000000000009,-0.5
+530907,2025-08-23,Playoffs,Upper Semifinals,NRG,G2 Esports,Bind,3,0,0.7,0.5,0.6,,,4,1.0,,
+530906,2025-08-23,Playoffs,Upper Semifinals,Sentinels,Cloud9,Corrode,1,1,0.9,1.0,0.8,0.9,0.6666666666666666,4,4.0,0.0,0.33333333333333337
+530906,2025-08-23,Playoffs,Upper Semifinals,Sentinels,Cloud9,Icebox,2,0,0.9,0.6666666666666666,0.8,0.8,0.7142857142857143,5,5.0,0.09999999999999998,-0.04761904761904767
+530906,2025-08-23,Playoffs,Upper Semifinals,Sentinels,Cloud9,Lotus,3,1,0.8,0.7142857142857143,0.6,,,6,5.0,,
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Sunset,1,1,0.7,0.5,0.6,0.7,0.5,0,,0.0,0.0
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Corrode,2,0,0.7,0.5,0.6,0.6,0.8,1,1.0,0.09999999999999998,-0.30000000000000004
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Ascent,3,1,0.6,0.8,0.4,,,2,1.0,,
+530905,2025-08-24,Playoffs,Lower Round 1,100 Thieves,Evil Geniuses,Bind,1,1,0.3,0.75,0.2,0.4,,2,2.0,-0.10000000000000003,
+530905,2025-08-24,Playoffs,Lower Round 1,100 Thieves,Evil Geniuses,Corrode,2,1,0.4,,0.2,0.4,,3,3.0,0.0,
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Sunset,1,0,0.6,0.6666666666666666,0.6,0.5,0.42857142857142855,3,1.0,0.09999999999999998,0.23809523809523808
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Haven,2,1,0.5,0.42857142857142855,0.6,0.6,,4,1.0,-0.09999999999999998,
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Corrode,3,1,0.6,,0.8,0.6,0.7777777777777778,5,2.0,0.0,
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Lotus,4,1,0.6,0.7777777777777778,0.8,0.7,0.75,6,3.0,-0.09999999999999998,0.02777777777777779
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Sunset,1,1,0.7,0.75,0.6,0.8,0.6,3,2.0,-0.10000000000000009,0.15000000000000002
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Haven,2,0,0.8,0.6,0.8,0.7,1.0,4,3.0,0.10000000000000009,-0.4
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Corrode,3,0,0.7,1.0,0.6,0.6,0.6,5,3.0,0.09999999999999998,0.4
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Lotus,4,0,0.6,0.6,0.4,,,6,3.0,,
+530905,2025-08-24,Playoffs,Lower Round 1,Evil Geniuses,100 Thieves,Bind,1,0,0.4,,0.4,0.3,0.6666666666666666,2,0.0,0.10000000000000003,
+530905,2025-08-24,Playoffs,Lower Round 1,Evil Geniuses,100 Thieves,Corrode,2,0,0.3,0.6666666666666666,0.4,,,3,0.0,,
+530930,2025-08-24,Playoffs,Lower Round 2,FNATIC,GIANTX,Lotus,1,0,0.5,0.7142857142857143,0.4,0.5,,3,2.0,0.0,
+530930,2025-08-24,Playoffs,Lower Round 2,FNATIC,GIANTX,Sunset,2,0,0.5,,0.4,0.5,0.2,4,2.0,0.0,
+530930,2025-08-24,Playoffs,Lower Round 2,GIANTX,FNATIC,Lotus,1,1,0.5,0.2,0.6,0.5,0.6666666666666666,3,1.0,0.0,-0.4666666666666666
+530930,2025-08-24,Playoffs,Lower Round 2,GIANTX,FNATIC,Sunset,2,1,0.5,0.6666666666666666,0.6,,,4,2.0,,
+530904,2025-08-24,Playoffs,Lower Round 1,KRÜ Esports,LEVIATÁN,Lotus,1,0,0.4,0.2,0.2,0.4,,3,1.0,0.0,
+530904,2025-08-24,Playoffs,Lower Round 1,KRÜ Esports,LEVIATÁN,Sunset,2,1,0.4,,0.2,0.4,0.6,4,1.0,0.0,
+530904,2025-08-24,Playoffs,Lower Round 1,KRÜ Esports,LEVIATÁN,Haven,3,0,0.4,0.6,0.4,0.5,0.4,5,2.0,-0.09999999999999998,0.19999999999999996
+530904,2025-08-24,Playoffs,Lower Round 1,LEVIATÁN,KRÜ Esports,Lotus,1,1,0.5,0.4,0.6,0.6,1.0,3,2.0,-0.09999999999999998,-0.6
+530904,2025-08-24,Playoffs,Lower Round 1,LEVIATÁN,KRÜ Esports,Sunset,2,0,0.6,1.0,0.6,0.6,0.6,4,3.0,0.0,0.4
+530904,2025-08-24,Playoffs,Lower Round 1,LEVIATÁN,KRÜ Esports,Haven,3,1,0.6,0.6,0.4,,,5,3.0,,
+530927,2025-08-24,Playoffs,Lower Round 1,Natus Vincere,Team Vitality,Haven,1,1,0.5,0.5,0.4,0.6,0.5,2,2.0,-0.09999999999999998,0.0
+530927,2025-08-24,Playoffs,Lower Round 1,Natus Vincere,Team Vitality,Bind,2,1,0.6,0.5,0.6,0.5,0.2,3,3.0,0.09999999999999998,0.3
+530927,2025-08-24,Playoffs,Lower Round 1,Team Vitality,Natus Vincere,Haven,1,0,0.5,0.2,0.4,0.4,0.0,2,0.0,0.09999999999999998,0.2
+530927,2025-08-24,Playoffs,Lower Round 1,Team Vitality,Natus Vincere,Bind,2,0,0.4,0.0,0.4,,,3,0.0,,
+530909,2025-08-25,Playoffs,Lower Round 2,100 Thieves,Cloud9,Haven,1,0,0.5,0.5714285714285714,0.4,0.5,0.4,0,,0.0,0.17142857142857137
+530909,2025-08-25,Playoffs,Lower Round 2,100 Thieves,Cloud9,Icebox,2,0,0.5,0.4,0.4,0.5,0.5,1,0.0,0.0,-0.09999999999999998
+530909,2025-08-25,Playoffs,Lower Round 2,Cloud9,100 Thieves,Haven,1,1,0.5,0.5,0.4,0.5,0.3333333333333333,0,,0.0,0.16666666666666669
+530909,2025-08-25,Playoffs,Lower Round 2,Cloud9,100 Thieves,Icebox,2,1,0.5,0.3333333333333333,0.6,,,1,1.0,,
+530908,2025-08-25,Playoffs,Lower Round 2,LEVIATÁN,NRG,Ascent,1,0,0.6,0.5,0.6,0.5,0.0,5,1.0,0.09999999999999998,0.5
+530908,2025-08-25,Playoffs,Lower Round 2,LEVIATÁN,NRG,Icebox,2,0,0.5,0.0,0.4,0.6,,6,1.0,-0.09999999999999998,
+530908,2025-08-25,Playoffs,Lower Round 2,NRG,LEVIATÁN,Ascent,1,1,0.6,,0.6,0.7,0.6666666666666666,5,4.0,-0.09999999999999998,
+530908,2025-08-25,Playoffs,Lower Round 2,NRG,LEVIATÁN,Icebox,2,1,0.7,0.6666666666666666,0.6,,,6,5.0,,
+530931,2025-08-25,Playoffs,Lower Round 2,Natus Vincere,Team Heretics,Icebox,1,1,0.7,0.6666666666666666,0.6,0.7,0.6,2,0.0,0.0,0.06666666666666665
+530931,2025-08-25,Playoffs,Lower Round 2,Natus Vincere,Team Heretics,Haven,2,1,0.7,0.6,0.6,0.7,0.5,3,1.0,0.0,0.09999999999999998
+530931,2025-08-25,Playoffs,Lower Round 2,Team Heretics,Natus Vincere,Icebox,1,0,0.7,0.5,0.6,0.7,1.0,2,2.0,0.0,-0.5
+530931,2025-08-25,Playoffs,Lower Round 2,Team Heretics,Natus Vincere,Haven,2,0,0.7,1.0,0.4,,,3,2.0,,
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Ascent,1,0,0.8,0.7142857142857143,0.8,0.8,0.6666666666666666,6,2.0,0.0,0.04761904761904767
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Sunset,2,1,0.8,0.6666666666666666,0.8,0.8,,7,2.0,0.0,
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Bind,3,0,0.8,,0.8,0.6,0.8333333333333334,8,3.0,0.20000000000000007,
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Ascent,1,1,0.6,0.8333333333333334,0.4,0.7,0.6666666666666666,6,4.0,-0.09999999999999998,0.16666666666666674
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Sunset,2,0,0.7,0.6666666666666666,0.6,0.6,0.6666666666666666,7,5.0,0.09999999999999998,0.0
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Bind,3,1,0.6,0.6666666666666666,0.6,,,8,5.0,,
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Ascent,1,0,0.7,0.625,0.6,0.6,0.75,3,1.0,0.09999999999999998,-0.125
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Sunset,2,0,0.6,0.75,0.4,0.5,0.5,4,1.0,0.09999999999999998,0.25
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Bind,3,0,0.5,0.5,0.2,0.5,0.6666666666666666,5,1.0,0.0,-0.16666666666666663
+530911,2025-08-30,Playoffs,Lower Round 3,Cloud9,NRG,Corrode,1,0,0.5,0.5,0.6,0.5,0.4444444444444444,3,2.0,0.0,0.05555555555555558
+530911,2025-08-30,Playoffs,Lower Round 3,Cloud9,NRG,Lotus,2,0,0.5,0.4444444444444444,0.6,0.5,0.5714285714285714,4,2.0,0.0,-0.12698412698412698
+530911,2025-08-30,Playoffs,Lower Round 3,Cloud9,NRG,Haven,3,1,0.5,0.5714285714285714,0.4,0.7,1.0,5,2.0,-0.19999999999999996,-0.4285714285714286
+530910,2025-08-30,Playoffs,Upper Final,G2 Esports,Sentinels,Bind,1,1,0.9,,0.8,0.9,1.0,10,5.0,0.0,
+530910,2025-08-30,Playoffs,Upper Final,G2 Esports,Sentinels,Sunset,2,1,0.9,1.0,0.8,0.8,,11,6.0,0.09999999999999998,
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Icebox,1,0,0.5,,0.6,0.6,0.75,6,3.0,-0.09999999999999998,
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Ascent,1,1,0.5,0.6666666666666666,0.6,0.7,0.8,3,2.0,-0.19999999999999996,-0.13333333333333341
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Sunset,2,1,0.6,0.75,0.6,0.7,0.3333333333333333,7,3.0,-0.09999999999999998,0.4166666666666667
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Sunset,2,1,0.7,0.8,0.8,0.7,0.3333333333333333,4,3.0,0.0,0.46666666666666673
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Haven,3,1,0.7,0.3333333333333333,0.8,0.7,0.7142857142857143,8,4.0,0.0,-0.380952380952381
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Bind,3,1,0.7,0.3333333333333333,0.8,,,5,4.0,,
+530911,2025-08-30,Playoffs,Lower Round 3,NRG,Cloud9,Corrode,1,1,0.7,1.0,0.6,0.7,0.6666666666666666,3,1.0,0.0,0.33333333333333337
+530911,2025-08-30,Playoffs,Lower Round 3,NRG,Cloud9,Lotus,2,1,0.7,0.6666666666666666,0.6,0.7,0.4,4,2.0,0.0,0.2666666666666666
+530911,2025-08-30,Playoffs,Lower Round 3,NRG,Cloud9,Haven,3,0,0.7,0.4,0.8,,,5,3.0,,
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Icebox,1,1,0.7,0.7142857142857143,0.8,0.7,0.3333333333333333,6,3.0,0.0,0.380952380952381
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Sunset,2,0,0.7,0.3333333333333333,1.0,0.7,0.6666666666666666,7,4.0,0.0,-0.3333333333333333
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Haven,3,0,0.7,0.6666666666666666,0.8,,,8,4.0,,
+530364,2025-08-30,Playoffs,Lower Final,Rex Regum Qeon,TALON,Bind,1,0,0.7,0.0,0.8,0.6,0.6666666666666666,2,2.0,0.09999999999999998,-0.6666666666666666
+530364,2025-08-30,Playoffs,Lower Final,Rex Regum Qeon,TALON,Haven,2,0,0.6,0.6666666666666666,0.6,0.6,0.5,3,2.0,0.0,0.16666666666666663
+530364,2025-08-30,Playoffs,Lower Final,Rex Regum Qeon,TALON,Corrode,3,1,0.6,0.5,0.4,0.7,0.75,4,2.0,-0.09999999999999998,-0.25
+530364,2025-08-30,Playoffs,Lower Final,Rex Regum Qeon,TALON,Icebox,4,1,0.7,0.75,0.6,0.7,0.6,5,3.0,0.0,0.15000000000000002
+530364,2025-08-30,Playoffs,Lower Final,Rex Regum Qeon,TALON,Sunset,5,1,0.7,0.6,0.6,0.5,0.4,6,4.0,0.19999999999999996,0.19999999999999996
+530910,2025-08-30,Playoffs,Upper Final,Sentinels,G2 Esports,Bind,1,0,0.8,,0.8,0.7,0.5,10,5.0,0.10000000000000009,
+530910,2025-08-30,Playoffs,Upper Final,Sentinels,G2 Esports,Sunset,2,0,0.7,0.5,0.6,,,11,5.0,,
+530364,2025-08-30,Playoffs,Lower Final,TALON,Rex Regum Qeon,Bind,1,1,0.5,0.4,0.4,0.5,0.7142857142857143,2,0.0,0.0,-0.3142857142857143
+530364,2025-08-30,Playoffs,Lower Final,TALON,Rex Regum Qeon,Haven,2,1,0.5,0.7142857142857143,0.6,0.6,1.0,3,1.0,-0.09999999999999998,-0.2857142857142857
+530364,2025-08-30,Playoffs,Lower Final,TALON,Rex Regum Qeon,Corrode,3,0,0.6,1.0,0.6,0.6,0.42857142857142855,4,2.0,0.0,0.5714285714285714
+530364,2025-08-30,Playoffs,Lower Final,TALON,Rex Regum Qeon,Icebox,4,0,0.6,0.42857142857142855,0.4,0.5,,5,2.0,0.09999999999999998,
+530364,2025-08-30,Playoffs,Lower Final,TALON,Rex Regum Qeon,Sunset,5,0,0.5,,0.4,,,6,2.0,,
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Bind,1,0,0.8,0.5,1.0,0.7,0.3333333333333333,3,1.0,0.10000000000000009,0.16666666666666669
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Lotus,2,0,0.7,0.3333333333333333,0.8,0.7,0.8333333333333334,4,1.0,0.0,-0.5
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Sunset,3,0,0.7,0.8333333333333334,0.6,0.6,0.75,5,1.0,0.09999999999999998,0.08333333333333337
+530912,2025-08-31,Playoffs,Lower Final,NRG,Sentinels,Lotus,1,1,0.7,0.7142857142857143,0.8,0.7,0.75,0,,0.0,-0.0357142857142857
+530912,2025-08-31,Playoffs,Lower Final,NRG,Sentinels,Icebox,2,1,0.7,0.75,0.8,0.7,0.0,1,1.0,0.0,0.75
+530912,2025-08-31,Playoffs,Lower Final,NRG,Sentinels,Sunset,3,0,0.7,0.0,0.8,0.6,1.0,2,2.0,0.09999999999999998,-1.0
+530912,2025-08-31,Playoffs,Lower Final,NRG,Sentinels,Corrode,4,1,0.6,1.0,0.6,0.6,0.75,3,2.0,0.0,0.25
+530365,2025-08-31,Playoffs,Grand Final,Paper Rex,Rex Regum Qeon,Ascent,1,1,0.8,0.5,1.0,0.8,0.8,5,2.0,0.0,-0.30000000000000004
+530365,2025-08-31,Playoffs,Grand Final,Paper Rex,Rex Regum Qeon,Lotus,2,0,0.8,0.8,1.0,0.7,0.6,6,3.0,0.10000000000000009,0.20000000000000007
+530365,2025-08-31,Playoffs,Grand Final,Paper Rex,Rex Regum Qeon,Haven,3,1,0.7,0.6,0.8,0.8,1.0,7,3.0,-0.10000000000000009,-0.4
+530365,2025-08-31,Playoffs,Grand Final,Paper Rex,Rex Regum Qeon,Bind,4,1,0.8,1.0,0.8,0.7,0.5555555555555556,8,4.0,0.10000000000000009,0.4444444444444444
+530365,2025-08-31,Playoffs,Grand Final,Rex Regum Qeon,Paper Rex,Ascent,1,0,0.7,0.5555555555555556,0.6,0.6,0.6666666666666666,5,3.0,0.09999999999999998,-0.11111111111111105
+530365,2025-08-31,Playoffs,Grand Final,Rex Regum Qeon,Paper Rex,Lotus,2,1,0.6,0.6666666666666666,0.6,0.6,0.6,6,3.0,0.0,0.06666666666666665
+530365,2025-08-31,Playoffs,Grand Final,Rex Regum Qeon,Paper Rex,Haven,3,0,0.6,0.6,0.8,0.6,0.0,7,4.0,0.0,0.6
+530365,2025-08-31,Playoffs,Grand Final,Rex Regum Qeon,Paper Rex,Bind,4,0,0.6,0.0,0.6,,,8,4.0,,
+530912,2025-08-31,Playoffs,Lower Final,Sentinels,NRG,Lotus,1,0,0.6,0.75,0.4,0.5,0.5,0,,0.09999999999999998,0.25
+530912,2025-08-31,Playoffs,Lower Final,Sentinels,NRG,Icebox,2,0,0.5,0.5,0.2,0.4,0.3333333333333333,1,0.0,0.09999999999999998,0.16666666666666669
+530912,2025-08-31,Playoffs,Lower Final,Sentinels,NRG,Sunset,3,1,0.4,0.3333333333333333,0.2,0.5,1.0,2,0.0,-0.09999999999999998,-0.6666666666666667
+530912,2025-08-31,Playoffs,Lower Final,Sentinels,NRG,Corrode,4,0,0.5,1.0,0.2,,,3,1.0,,
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Bind,1,1,0.6,0.75,0.6,0.6,1.0,3,2.0,0.0,-0.25
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Lotus,2,1,0.6,1.0,0.8,0.6,0.5,4,3.0,0.0,0.5
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Sunset,3,1,0.6,0.5,0.8,,,5,4.0,,
+530913,2025-09-01,Playoffs,Grand Final,G2 Esports,NRG,Bind,1,1,0.9,1.0,0.8,0.9,0.7142857142857143,5,4.0,0.0,0.2857142857142857
+530913,2025-09-01,Playoffs,Grand Final,G2 Esports,NRG,Lotus,2,1,0.9,0.7142857142857143,1.0,0.9,0.9,6,5.0,0.0,-0.18571428571428572
+530913,2025-09-01,Playoffs,Grand Final,G2 Esports,NRG,Ascent,3,1,0.9,0.9,1.0,0.7,0.3333333333333333,7,6.0,0.20000000000000007,0.5666666666666667
+530913,2025-09-01,Playoffs,Grand Final,NRG,G2 Esports,Bind,1,0,0.7,0.3333333333333333,0.6,0.7,0.75,5,1.0,0.0,-0.4166666666666667
+530913,2025-09-01,Playoffs,Grand Final,NRG,G2 Esports,Lotus,2,0,0.7,0.75,0.6,0.6,0.5,6,1.0,0.09999999999999998,0.25
+530913,2025-09-01,Playoffs,Grand Final,NRG,G2 Esports,Ascent,3,0,0.6,0.5,0.4,,,7,1.0,,

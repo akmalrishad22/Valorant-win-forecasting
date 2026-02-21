@@ -1,0 +1,221 @@
+match_id,match_date,stage,phase,team,opponent,map_name,map_order,win
+506930,2025-07-03,Group Stage,Week 1,EDward Gaming,Titan Esports Club,Sunset,1,1
+506930,2025-07-03,Group Stage,Week 1,EDward Gaming,Titan Esports Club,Corrode,2,1
+506930,2025-07-03,Group Stage,Week 1,Titan Esports Club,EDward Gaming,Sunset,1,0
+506930,2025-07-03,Group Stage,Week 1,Titan Esports Club,EDward Gaming,Corrode,2,0
+506931,2025-07-04,Group Stage,Week 1,Bilibili Gaming,TYLOO,Bind,1,1
+506931,2025-07-04,Group Stage,Week 1,Bilibili Gaming,TYLOO,Lotus,2,1
+506931,2025-07-04,Group Stage,Week 1,TYLOO,Bilibili Gaming,Bind,1,0
+506931,2025-07-04,Group Stage,Week 1,TYLOO,Bilibili Gaming,Lotus,2,0
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Sunset,1,1
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Lotus,2,0
+506932,2025-07-05,Group Stage,Week 1,All Gamers,Xi Lai Gaming,Ascent,3,0
+506933,2025-07-05,Group Stage,Week 1,FunPlus Phoenix,Wolves Esports,Sunset,1,1
+506933,2025-07-05,Group Stage,Week 1,FunPlus Phoenix,Wolves Esports,Corrode,2,1
+506933,2025-07-05,Group Stage,Week 1,Wolves Esports,FunPlus Phoenix,Sunset,1,0
+506933,2025-07-05,Group Stage,Week 1,Wolves Esports,FunPlus Phoenix,Corrode,2,0
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Sunset,1,0
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Lotus,2,1
+506932,2025-07-05,Group Stage,Week 1,Xi Lai Gaming,All Gamers,Ascent,3,1
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Lotus,1,1
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Icebox,2,0
+506934,2025-07-06,Group Stage,Week 1,Dragon Ranger Gaming,Nova Esports,Ascent,3,1
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Icebox,1,0
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Lotus,2,1
+506935,2025-07-06,Group Stage,Week 1,JDG Esports,Trace Esports,Haven,3,0
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Lotus,1,0
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Icebox,2,1
+506934,2025-07-06,Group Stage,Week 1,Nova Esports,Dragon Ranger Gaming,Ascent,3,0
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Icebox,1,1
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Lotus,2,0
+506935,2025-07-06,Group Stage,Week 1,Trace Esports,JDG Esports,Haven,3,1
+506936,2025-07-16,Group Stage,Week 2,TYLOO,Trace Esports,Corrode,1,1
+506936,2025-07-16,Group Stage,Week 2,TYLOO,Trace Esports,Bind,2,1
+506936,2025-07-16,Group Stage,Week 2,Trace Esports,TYLOO,Corrode,1,0
+506936,2025-07-16,Group Stage,Week 2,Trace Esports,TYLOO,Bind,2,0
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Haven,1,0
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Ascent,2,1
+506937,2025-07-17,Group Stage,Week 2,FunPlus Phoenix,Nova Esports,Bind,3,1
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Haven,1,1
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Ascent,2,0
+506937,2025-07-17,Group Stage,Week 2,Nova Esports,FunPlus Phoenix,Bind,3,0
+506938,2025-07-18,Group Stage,Week 2,All Gamers,Wolves Esports,Bind,1,1
+506938,2025-07-18,Group Stage,Week 2,All Gamers,Wolves Esports,Corrode,2,1
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Sunset,1,1
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Ascent,2,0
+506939,2025-07-18,Group Stage,Week 2,Bilibili Gaming,JDG Esports,Icebox,3,1
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Sunset,1,0
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Ascent,2,1
+506939,2025-07-18,Group Stage,Week 2,JDG Esports,Bilibili Gaming,Icebox,3,0
+506938,2025-07-18,Group Stage,Week 2,Wolves Esports,All Gamers,Bind,1,0
+506938,2025-07-18,Group Stage,Week 2,Wolves Esports,All Gamers,Corrode,2,0
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Sunset,1,0
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Bind,2,1
+506941,2025-07-19,Group Stage,Week 2,EDward Gaming,Trace Esports,Icebox,3,0
+506940,2025-07-19,Group Stage,Week 2,TYLOO,Titan Esports Club,Haven,1,1
+506940,2025-07-19,Group Stage,Week 2,TYLOO,Titan Esports Club,Lotus,2,1
+506940,2025-07-19,Group Stage,Week 2,Titan Esports Club,TYLOO,Haven,1,0
+506940,2025-07-19,Group Stage,Week 2,Titan Esports Club,TYLOO,Lotus,2,0
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Sunset,1,1
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Bind,2,0
+506941,2025-07-19,Group Stage,Week 2,Trace Esports,EDward Gaming,Icebox,3,1
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Lotus,1,1
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Corrode,2,0
+506942,2025-07-20,Group Stage,Week 2,All Gamers,Dragon Ranger Gaming,Sunset,3,0
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Lotus,1,0
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Corrode,2,1
+506942,2025-07-20,Group Stage,Week 2,Dragon Ranger Gaming,All Gamers,Sunset,3,1
+506943,2025-07-20,Group Stage,Week 2,Wolves Esports,Xi Lai Gaming,Haven,1,0
+506943,2025-07-20,Group Stage,Week 2,Wolves Esports,Xi Lai Gaming,Lotus,2,0
+506943,2025-07-20,Group Stage,Week 2,Xi Lai Gaming,Wolves Esports,Haven,1,1
+506943,2025-07-20,Group Stage,Week 2,Xi Lai Gaming,Wolves Esports,Lotus,2,1
+506945,2025-07-23,Group Stage,Week 3,Bilibili Gaming,Titan Esports Club,Bind,1,1
+506945,2025-07-23,Group Stage,Week 3,Bilibili Gaming,Titan Esports Club,Ascent,2,1
+506945,2025-07-23,Group Stage,Week 3,Titan Esports Club,Bilibili Gaming,Bind,1,0
+506945,2025-07-23,Group Stage,Week 3,Titan Esports Club,Bilibili Gaming,Ascent,2,0
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Haven,1,0
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Ascent,2,1
+506946,2025-07-24,Group Stage,Week 3,Dragon Ranger Gaming,FunPlus Phoenix,Sunset,3,0
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Haven,1,1
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Ascent,2,0
+506946,2025-07-24,Group Stage,Week 3,FunPlus Phoenix,Dragon Ranger Gaming,Sunset,3,1
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Haven,1,0
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Corrode,2,1
+506947,2025-07-25,Group Stage,Week 3,All Gamers,Nova Esports,Lotus,3,1
+506948,2025-07-25,Group Stage,Week 3,EDward Gaming,TYLOO,Corrode,1,1
+506948,2025-07-25,Group Stage,Week 3,EDward Gaming,TYLOO,Ascent,2,1
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Haven,1,1
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Corrode,2,0
+506947,2025-07-25,Group Stage,Week 3,Nova Esports,All Gamers,Lotus,3,0
+506948,2025-07-25,Group Stage,Week 3,TYLOO,EDward Gaming,Corrode,1,0
+506948,2025-07-25,Group Stage,Week 3,TYLOO,EDward Gaming,Ascent,2,0
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Haven,1,1
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Icebox,2,0
+506950,2025-07-26,Group Stage,Week 3,Bilibili Gaming,Trace Esports,Ascent,3,0
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Lotus,1,1
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Haven,2,0
+506949,2025-07-26,Group Stage,Week 3,JDG Esports,Titan Esports Club,Sunset,3,1
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Lotus,1,0
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Haven,2,1
+506949,2025-07-26,Group Stage,Week 3,Titan Esports Club,JDG Esports,Sunset,3,0
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Haven,1,0
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Icebox,2,1
+506950,2025-07-26,Group Stage,Week 3,Trace Esports,Bilibili Gaming,Ascent,3,1
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Lotus,1,0
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Icebox,2,1
+506951,2025-07-27,Group Stage,Week 3,Dragon Ranger Gaming,Wolves Esports,Ascent,3,0
+506952,2025-07-27,Group Stage,Week 3,FunPlus Phoenix,Xi Lai Gaming,Haven,1,0
+506952,2025-07-27,Group Stage,Week 3,FunPlus Phoenix,Xi Lai Gaming,Sunset,2,0
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Lotus,1,1
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Icebox,2,0
+506951,2025-07-27,Group Stage,Week 3,Wolves Esports,Dragon Ranger Gaming,Ascent,3,1
+506952,2025-07-27,Group Stage,Week 3,Xi Lai Gaming,FunPlus Phoenix,Haven,1,1
+506952,2025-07-27,Group Stage,Week 3,Xi Lai Gaming,FunPlus Phoenix,Sunset,2,1
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Corrode,1,1
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Lotus,2,0
+506954,2025-07-31,Group Stage,Week 4,EDward Gaming,JDG Esports,Haven,3,1
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Corrode,1,0
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Lotus,2,1
+506954,2025-07-31,Group Stage,Week 4,JDG Esports,EDward Gaming,Haven,3,0
+506953,2025-07-31,Group Stage,Week 4,Nova Esports,Xi Lai Gaming,Sunset,1,0
+506953,2025-07-31,Group Stage,Week 4,Nova Esports,Xi Lai Gaming,Haven,2,0
+506953,2025-07-31,Group Stage,Week 4,Xi Lai Gaming,Nova Esports,Sunset,1,1
+506953,2025-07-31,Group Stage,Week 4,Xi Lai Gaming,Nova Esports,Haven,2,1
+506955,2025-08-01,Group Stage,Week 4,All Gamers,FunPlus Phoenix,Icebox,1,1
+506955,2025-08-01,Group Stage,Week 4,All Gamers,FunPlus Phoenix,Bind,2,1
+506955,2025-08-01,Group Stage,Week 4,FunPlus Phoenix,All Gamers,Icebox,1,0
+506955,2025-08-01,Group Stage,Week 4,FunPlus Phoenix,All Gamers,Bind,2,0
+506956,2025-08-01,Group Stage,Week 4,Titan Esports Club,Trace Esports,Sunset,1,1
+506956,2025-08-01,Group Stage,Week 4,Titan Esports Club,Trace Esports,Haven,2,1
+506956,2025-08-01,Group Stage,Week 4,Trace Esports,Titan Esports Club,Sunset,1,0
+506956,2025-08-01,Group Stage,Week 4,Trace Esports,Titan Esports Club,Haven,2,0
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Ascent,1,1
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Haven,2,0
+506958,2025-08-02,Group Stage,Week 4,Dragon Ranger Gaming,Xi Lai Gaming,Lotus,3,1
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Haven,1,0
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Corrode,2,1
+506957,2025-08-02,Group Stage,Week 4,Nova Esports,Wolves Esports,Bind,3,1
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Haven,1,1
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Corrode,2,0
+506957,2025-08-02,Group Stage,Week 4,Wolves Esports,Nova Esports,Bind,3,0
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Ascent,1,0
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Haven,2,1
+506958,2025-08-02,Group Stage,Week 4,Xi Lai Gaming,Dragon Ranger Gaming,Lotus,3,0
+506960,2025-08-03,Group Stage,Week 4,Bilibili Gaming,EDward Gaming,Lotus,1,1
+506960,2025-08-03,Group Stage,Week 4,Bilibili Gaming,EDward Gaming,Sunset,2,1
+506960,2025-08-03,Group Stage,Week 4,EDward Gaming,Bilibili Gaming,Lotus,1,0
+506960,2025-08-03,Group Stage,Week 4,EDward Gaming,Bilibili Gaming,Sunset,2,0
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Haven,1,1
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Ascent,2,0
+506959,2025-08-03,Group Stage,Week 4,JDG Esports,TYLOO,Corrode,3,0
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Haven,1,0
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Ascent,2,1
+506959,2025-08-03,Group Stage,Week 4,TYLOO,JDG Esports,Corrode,3,1
+527577,2025-08-09,Playoffs,Upper Quarterfinals,All Gamers,TYLOO,Lotus,1,0
+527577,2025-08-09,Playoffs,Upper Quarterfinals,All Gamers,TYLOO,Icebox,2,0
+527576,2025-08-09,Playoffs,Upper Quarterfinals,Dragon Ranger Gaming,EDward Gaming,Lotus,1,1
+527576,2025-08-09,Playoffs,Upper Quarterfinals,Dragon Ranger Gaming,EDward Gaming,Corrode,2,1
+527576,2025-08-09,Playoffs,Upper Quarterfinals,EDward Gaming,Dragon Ranger Gaming,Lotus,1,0
+527576,2025-08-09,Playoffs,Upper Quarterfinals,EDward Gaming,Dragon Ranger Gaming,Corrode,2,0
+527577,2025-08-09,Playoffs,Upper Quarterfinals,TYLOO,All Gamers,Lotus,1,1
+527577,2025-08-09,Playoffs,Upper Quarterfinals,TYLOO,All Gamers,Icebox,2,1
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Sunset,1,1
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Haven,2,0
+527584,2025-08-10,Playoffs,Lower Round 1,All Gamers,FunPlus Phoenix,Icebox,3,1
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Lotus,1,0
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Sunset,2,1
+527583,2025-08-10,Playoffs,Lower Round 1,EDward Gaming,Trace Esports,Ascent,3,1
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Sunset,1,0
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Haven,2,1
+527584,2025-08-10,Playoffs,Lower Round 1,FunPlus Phoenix,All Gamers,Icebox,3,0
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Lotus,1,1
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Sunset,2,0
+527583,2025-08-10,Playoffs,Lower Round 1,Trace Esports,EDward Gaming,Ascent,3,0
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Bind,1,1
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Icebox,2,0
+527580,2025-08-20,Playoffs,Upper Semifinals,Bilibili Gaming,TYLOO,Lotus,3,1
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Lotus,1,1
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Bind,2,0
+527579,2025-08-20,Playoffs,Upper Semifinals,Dragon Ranger Gaming,Xi Lai Gaming,Sunset,3,1
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Bind,1,0
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Icebox,2,1
+527580,2025-08-20,Playoffs,Upper Semifinals,TYLOO,Bilibili Gaming,Lotus,3,0
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Lotus,1,0
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Bind,2,1
+527579,2025-08-20,Playoffs,Upper Semifinals,Xi Lai Gaming,Dragon Ranger Gaming,Sunset,3,0
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Ascent,1,0
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Icebox,2,1
+527586,2025-08-21,Playoffs,Lower Round 2,All Gamers,Xi Lai Gaming,Lotus,3,0
+527585,2025-08-21,Playoffs,Lower Round 2,EDward Gaming,TYLOO,Haven,1,1
+527585,2025-08-21,Playoffs,Lower Round 2,EDward Gaming,TYLOO,Ascent,2,1
+527585,2025-08-21,Playoffs,Lower Round 2,TYLOO,EDward Gaming,Haven,1,0
+527585,2025-08-21,Playoffs,Lower Round 2,TYLOO,EDward Gaming,Ascent,2,0
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Ascent,1,1
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Icebox,2,0
+527586,2025-08-21,Playoffs,Lower Round 2,Xi Lai Gaming,All Gamers,Lotus,3,1
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Haven,1,0
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Lotus,2,1
+527581,2025-08-22,Playoffs,Upper Final,Bilibili Gaming,Dragon Ranger Gaming,Sunset,3,0
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Haven,1,1
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Lotus,2,0
+527581,2025-08-22,Playoffs,Upper Final,Dragon Ranger Gaming,Bilibili Gaming,Sunset,3,1
+527587,2025-08-22,Playoffs,Lower Round 3,EDward Gaming,Xi Lai Gaming,Lotus,1,1
+527587,2025-08-22,Playoffs,Lower Round 3,EDward Gaming,Xi Lai Gaming,Corrode,2,1
+527587,2025-08-22,Playoffs,Lower Round 3,Xi Lai Gaming,EDward Gaming,Lotus,1,0
+527587,2025-08-22,Playoffs,Lower Round 3,Xi Lai Gaming,EDward Gaming,Corrode,2,0
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Bind,1,0
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Haven,2,1
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Lotus,3,1
+527588,2025-08-23,Playoffs,Lower Final,Bilibili Gaming,EDward Gaming,Ascent,4,1
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Bind,1,1
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Haven,2,0
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Lotus,3,0
+527588,2025-08-23,Playoffs,Lower Final,EDward Gaming,Bilibili Gaming,Ascent,4,0
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Sunset,1,0
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Haven,2,1
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Corrode,3,1
+527582,2025-08-24,Playoffs,Grand Final,Bilibili Gaming,Dragon Ranger Gaming,Lotus,4,1
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Sunset,1,1
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Haven,2,0
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Corrode,3,0
+527582,2025-08-24,Playoffs,Grand Final,Dragon Ranger Gaming,Bilibili Gaming,Lotus,4,0

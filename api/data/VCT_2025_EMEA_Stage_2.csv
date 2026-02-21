@@ -1,0 +1,221 @@
+match_id,match_date,stage,phase,team,opponent,map_name,map_order,win
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Icebox,1,0
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Sunset,2,1
+511543,2025-07-16,Group Stage,Week 1,Apeks,Natus Vincere,Corrode,3,0
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Icebox,1,1
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Sunset,2,0
+511543,2025-07-16,Group Stage,Week 1,Natus Vincere,Apeks,Corrode,3,1
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Bind,1,0
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Sunset,2,1
+511545,2025-07-17,Group Stage,Week 1,FUT Esports,Gentle Mates,Lotus,3,1
+511544,2025-07-17,Group Stage,Week 1,GIANTX,Team Vitality,Sunset,1,1
+511544,2025-07-17,Group Stage,Week 1,GIANTX,Team Vitality,Bind,2,1
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Bind,1,1
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Sunset,2,0
+511545,2025-07-17,Group Stage,Week 1,Gentle Mates,FUT Esports,Lotus,3,0
+511544,2025-07-17,Group Stage,Week 1,Team Vitality,GIANTX,Sunset,1,0
+511544,2025-07-17,Group Stage,Week 1,Team Vitality,GIANTX,Bind,2,0
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Icebox,1,1
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Haven,2,0
+511547,2025-07-18,Group Stage,Week 1,BBL Esports,Team Heretics,Sunset,3,0
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Bind,1,0
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Icebox,2,1
+511546,2025-07-18,Group Stage,Week 1,KOI,Team Liquid,Lotus,3,0
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Icebox,1,0
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Haven,2,1
+511547,2025-07-18,Group Stage,Week 1,Team Heretics,BBL Esports,Sunset,3,1
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Bind,1,1
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Icebox,2,0
+511546,2025-07-18,Group Stage,Week 1,Team Liquid,KOI,Lotus,3,1
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Bind,1,1
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Lotus,2,0
+511548,2025-07-19,Group Stage,Week 1,FNATIC,Karmine Corp,Icebox,3,1
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Bind,1,0
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Lotus,2,1
+511548,2025-07-19,Group Stage,Week 1,Karmine Corp,FNATIC,Icebox,3,0
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Icebox,1,0
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Sunset,2,1
+511549,2025-07-23,Group Stage,Week 2,Apeks,Karmine Corp,Lotus,3,0
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Icebox,1,1
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Sunset,2,0
+511549,2025-07-23,Group Stage,Week 2,Karmine Corp,Apeks,Lotus,3,1
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Icebox,1,0
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Lotus,2,1
+511550,2025-07-24,Group Stage,Week 2,BBL Esports,GIANTX,Corrode,3,0
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Icebox,1,1
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Lotus,2,0
+511550,2025-07-24,Group Stage,Week 2,GIANTX,BBL Esports,Corrode,3,1
+511551,2025-07-24,Group Stage,Week 2,Natus Vincere,Team Liquid,Corrode,1,0
+511551,2025-07-24,Group Stage,Week 2,Natus Vincere,Team Liquid,Sunset,2,0
+511551,2025-07-24,Group Stage,Week 2,Team Liquid,Natus Vincere,Corrode,1,1
+511551,2025-07-24,Group Stage,Week 2,Team Liquid,Natus Vincere,Sunset,2,1
+511554,2025-07-25,Group Stage,Week 2,FNATIC,KOI,Ascent,1,1
+511554,2025-07-25,Group Stage,Week 2,FNATIC,KOI,Haven,2,1
+511553,2025-07-25,Group Stage,Week 2,FUT Esports,Team Vitality,Haven,1,0
+511553,2025-07-25,Group Stage,Week 2,FUT Esports,Team Vitality,Lotus,2,0
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Corrode,1,0
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Ascent,2,1
+511552,2025-07-25,Group Stage,Week 2,Gentle Mates,Team Heretics,Bind,3,0
+511554,2025-07-25,Group Stage,Week 2,KOI,FNATIC,Ascent,1,0
+511554,2025-07-25,Group Stage,Week 2,KOI,FNATIC,Haven,2,0
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Corrode,1,1
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Ascent,2,0
+511552,2025-07-25,Group Stage,Week 2,Team Heretics,Gentle Mates,Bind,3,1
+511553,2025-07-25,Group Stage,Week 2,Team Vitality,FUT Esports,Haven,1,1
+511553,2025-07-25,Group Stage,Week 2,Team Vitality,FUT Esports,Lotus,2,1
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Sunset,1,0
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Haven,2,1
+511562,2025-07-30,Group Stage,Week 3,FUT Esports,GIANTX,Bind,3,1
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Sunset,1,1
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Haven,2,0
+511562,2025-07-30,Group Stage,Week 3,GIANTX,FUT Esports,Bind,3,0
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Ascent,1,0
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Corrode,2,1
+511564,2025-07-31,Group Stage,Week 3,Apeks,Team Liquid,Lotus,3,0
+511563,2025-07-31,Group Stage,Week 3,BBL Esports,Gentle Mates,Sunset,1,1
+511563,2025-07-31,Group Stage,Week 3,BBL Esports,Gentle Mates,Lotus,2,1
+511563,2025-07-31,Group Stage,Week 3,Gentle Mates,BBL Esports,Sunset,1,0
+511563,2025-07-31,Group Stage,Week 3,Gentle Mates,BBL Esports,Lotus,2,0
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Ascent,1,1
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Corrode,2,0
+511564,2025-07-31,Group Stage,Week 3,Team Liquid,Apeks,Lotus,3,1
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Ascent,1,0
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Icebox,2,1
+511566,2025-08-01,Group Stage,Week 3,FNATIC,Natus Vincere,Bind,3,1
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Lotus,1,1
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Sunset,2,0
+511565,2025-08-01,Group Stage,Week 3,KOI,Karmine Corp,Haven,3,0
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Lotus,1,0
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Sunset,2,1
+511565,2025-08-01,Group Stage,Week 3,Karmine Corp,KOI,Haven,3,1
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Ascent,1,1
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Icebox,2,0
+511566,2025-08-01,Group Stage,Week 3,Natus Vincere,FNATIC,Bind,3,0
+511567,2025-08-02,Group Stage,Week 3,Team Heretics,Team Vitality,Haven,1,1
+511567,2025-08-02,Group Stage,Week 3,Team Heretics,Team Vitality,Ascent,2,1
+511567,2025-08-02,Group Stage,Week 3,Team Vitality,Team Heretics,Haven,1,0
+511567,2025-08-02,Group Stage,Week 3,Team Vitality,Team Heretics,Ascent,2,0
+511568,2025-08-06,Group Stage,Week 4,FUT Esports,Team Heretics,Haven,1,0
+511568,2025-08-06,Group Stage,Week 4,FUT Esports,Team Heretics,Bind,2,0
+511568,2025-08-06,Group Stage,Week 4,Team Heretics,FUT Esports,Haven,1,1
+511568,2025-08-06,Group Stage,Week 4,Team Heretics,FUT Esports,Bind,2,1
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Lotus,1,1
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Ascent,2,0
+511569,2025-08-07,Group Stage,Week 4,Apeks,KOI,Haven,3,0
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Corrode,1,0
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Ascent,2,1
+511570,2025-08-07,Group Stage,Week 4,GIANTX,Gentle Mates,Haven,3,1
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Corrode,1,1
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Ascent,2,0
+511570,2025-08-07,Group Stage,Week 4,Gentle Mates,GIANTX,Haven,3,0
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Lotus,1,0
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Ascent,2,1
+511569,2025-08-07,Group Stage,Week 4,KOI,Apeks,Haven,3,1
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Lotus,1,0
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Icebox,2,1
+511572,2025-08-08,Group Stage,Week 4,BBL Esports,Team Vitality,Bind,3,1
+511571,2025-08-08,Group Stage,Week 4,Karmine Corp,Natus Vincere,Sunset,1,0
+511571,2025-08-08,Group Stage,Week 4,Karmine Corp,Natus Vincere,Corrode,2,0
+511571,2025-08-08,Group Stage,Week 4,Natus Vincere,Karmine Corp,Sunset,1,1
+511571,2025-08-08,Group Stage,Week 4,Natus Vincere,Karmine Corp,Corrode,2,1
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Lotus,1,1
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Icebox,2,0
+511572,2025-08-08,Group Stage,Week 4,Team Vitality,BBL Esports,Bind,3,0
+511573,2025-08-09,Group Stage,Week 4,FNATIC,Team Liquid,Bind,1,0
+511573,2025-08-09,Group Stage,Week 4,FNATIC,Team Liquid,Ascent,2,0
+511573,2025-08-09,Group Stage,Week 4,Team Liquid,FNATIC,Bind,1,1
+511573,2025-08-09,Group Stage,Week 4,Team Liquid,FNATIC,Ascent,2,1
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Icebox,1,0
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Corrode,2,1
+511575,2025-08-13,Group Stage,Week 5,KOI,Natus Vincere,Ascent,3,0
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Icebox,1,1
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Corrode,2,0
+511575,2025-08-13,Group Stage,Week 5,Natus Vincere,KOI,Ascent,3,1
+511576,2025-08-14,Group Stage,Week 5,Apeks,FNATIC,Bind,1,0
+511576,2025-08-14,Group Stage,Week 5,Apeks,FNATIC,Lotus,2,0
+511576,2025-08-14,Group Stage,Week 5,FNATIC,Apeks,Bind,1,1
+511576,2025-08-14,Group Stage,Week 5,FNATIC,Apeks,Lotus,2,1
+511577,2025-08-14,Group Stage,Week 5,GIANTX,Team Heretics,Ascent,1,0
+511577,2025-08-14,Group Stage,Week 5,GIANTX,Team Heretics,Haven,2,0
+511577,2025-08-14,Group Stage,Week 5,Team Heretics,GIANTX,Ascent,1,1
+511577,2025-08-14,Group Stage,Week 5,Team Heretics,GIANTX,Haven,2,1
+511580,2025-08-15,Group Stage,Week 5,BBL Esports,FUT Esports,Sunset,1,1
+511580,2025-08-15,Group Stage,Week 5,BBL Esports,FUT Esports,Ascent,2,1
+511580,2025-08-15,Group Stage,Week 5,FUT Esports,BBL Esports,Sunset,1,0
+511580,2025-08-15,Group Stage,Week 5,FUT Esports,BBL Esports,Ascent,2,0
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Corrode,1,0
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Lotus,2,1
+511579,2025-08-15,Group Stage,Week 5,Gentle Mates,Team Vitality,Ascent,3,0
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Corrode,1,1
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Lotus,2,0
+511579,2025-08-15,Group Stage,Week 5,Team Vitality,Gentle Mates,Ascent,3,1
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Lotus,1,0
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Bind,2,1
+511581,2025-08-16,Group Stage,Week 5,Karmine Corp,Team Liquid,Sunset,3,1
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Lotus,1,1
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Bind,2,0
+511581,2025-08-16,Group Stage,Week 5,Team Liquid,Karmine Corp,Sunset,3,0
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Corrode,1,0
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Ascent,2,1
+530924,2025-08-21,Playoffs,Upper Round 1,BBL Esports,FNATIC,Haven,3,1
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Corrode,1,1
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Ascent,2,0
+530924,2025-08-21,Playoffs,Upper Round 1,FNATIC,BBL Esports,Haven,3,0
+530928,2025-08-22,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Icebox,1,1
+530928,2025-08-22,Playoffs,Upper Semifinals,BBL Esports,Team Heretics,Ascent,2,1
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Bind,1,0
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Haven,2,1
+530925,2025-08-22,Playoffs,Upper Round 1,GIANTX,Natus Vincere,Ascent,3,1
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Bind,1,1
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Haven,2,0
+530925,2025-08-22,Playoffs,Upper Round 1,Natus Vincere,GIANTX,Ascent,3,0
+530928,2025-08-22,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Icebox,1,0
+530928,2025-08-22,Playoffs,Upper Semifinals,Team Heretics,BBL Esports,Ascent,2,0
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Haven,1,0
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Corrode,2,1
+530926,2025-08-23,Playoffs,Lower Round 1,FNATIC,Karmine Corp,Bind,3,1
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Sunset,1,0
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Corrode,2,1
+530929,2025-08-23,Playoffs,Upper Semifinals,GIANTX,Team Liquid,Ascent,3,0
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Haven,1,1
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Corrode,2,0
+530926,2025-08-23,Playoffs,Lower Round 1,Karmine Corp,FNATIC,Bind,3,0
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Sunset,1,1
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Corrode,2,0
+530929,2025-08-23,Playoffs,Upper Semifinals,Team Liquid,GIANTX,Ascent,3,1
+530930,2025-08-24,Playoffs,Lower Round 2,FNATIC,GIANTX,Lotus,1,0
+530930,2025-08-24,Playoffs,Lower Round 2,FNATIC,GIANTX,Sunset,2,0
+530930,2025-08-24,Playoffs,Lower Round 2,GIANTX,FNATIC,Lotus,1,1
+530930,2025-08-24,Playoffs,Lower Round 2,GIANTX,FNATIC,Sunset,2,1
+530927,2025-08-24,Playoffs,Lower Round 1,Natus Vincere,Team Vitality,Haven,1,1
+530927,2025-08-24,Playoffs,Lower Round 1,Natus Vincere,Team Vitality,Bind,2,1
+530927,2025-08-24,Playoffs,Lower Round 1,Team Vitality,Natus Vincere,Haven,1,0
+530927,2025-08-24,Playoffs,Lower Round 1,Team Vitality,Natus Vincere,Bind,2,0
+530931,2025-08-25,Playoffs,Lower Round 2,Natus Vincere,Team Heretics,Icebox,1,1
+530931,2025-08-25,Playoffs,Lower Round 2,Natus Vincere,Team Heretics,Haven,2,1
+530931,2025-08-25,Playoffs,Lower Round 2,Team Heretics,Natus Vincere,Icebox,1,0
+530931,2025-08-25,Playoffs,Lower Round 2,Team Heretics,Natus Vincere,Haven,2,0
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Ascent,1,0
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Sunset,2,1
+530932,2025-08-29,Playoffs,Upper Final,BBL Esports,Team Liquid,Bind,3,0
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Ascent,1,1
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Sunset,2,0
+530932,2025-08-29,Playoffs,Upper Final,Team Liquid,BBL Esports,Bind,3,1
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Ascent,1,0
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Sunset,2,0
+530934,2025-08-30,Playoffs,Lower Final,BBL Esports,GIANTX,Bind,3,0
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Icebox,1,0
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Ascent,1,1
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Sunset,2,1
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Sunset,2,1
+530933,2025-08-30,Playoffs,Lower Round 3,GIANTX,Natus Vincere,Haven,3,1
+530934,2025-08-30,Playoffs,Lower Final,GIANTX,BBL Esports,Bind,3,1
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Icebox,1,1
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Sunset,2,0
+530933,2025-08-30,Playoffs,Lower Round 3,Natus Vincere,GIANTX,Haven,3,0
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Bind,1,0
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Lotus,2,0
+530935,2025-08-31,Playoffs,Grand Final,GIANTX,Team Liquid,Sunset,3,0
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Bind,1,1
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Lotus,2,1
+530935,2025-08-31,Playoffs,Grand Final,Team Liquid,GIANTX,Sunset,3,1

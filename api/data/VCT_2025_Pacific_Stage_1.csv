@@ -1,0 +1,215 @@
+match_id,match_date,stage,phase,team,opponent,map_name,map_order,win
+458805,2025-03-22,Group Stage,Week 1,DetonatioN FocusMe,Global Esports,Lotus,1,0
+458805,2025-03-22,Group Stage,Week 1,DetonatioN FocusMe,Global Esports,Pearl,2,0
+458805,2025-03-22,Group Stage,Week 1,Global Esports,DetonatioN FocusMe,Lotus,1,1
+458805,2025-03-22,Group Stage,Week 1,Global Esports,DetonatioN FocusMe,Pearl,2,1
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Fracture,1,1
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Split,2,0
+458806,2025-03-22,Group Stage,Week 1,T1,ZETA DIVISION,Haven,3,1
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Fracture,1,0
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Split,2,1
+458806,2025-03-22,Group Stage,Week 1,ZETA DIVISION,T1,Haven,3,0
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Haven,1,1
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Icebox,2,0
+458807,2025-03-23,Group Stage,Week 1,DRX,Paper Rex,Lotus,3,1
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Haven,1,0
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Icebox,2,1
+458807,2025-03-23,Group Stage,Week 1,Paper Rex,DRX,Lotus,3,0
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Pearl,1,0
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Fracture,2,1
+458808,2025-03-23,Group Stage,Week 1,TALON,Team Secret,Haven,3,1
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Pearl,1,1
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Fracture,2,0
+458808,2025-03-23,Group Stage,Week 1,Team Secret,TALON,Haven,3,0
+458809,2025-03-24,Group Stage,Week 1,BOOM Esports,Gen.G,Ascent,1,1
+458809,2025-03-24,Group Stage,Week 1,BOOM Esports,Gen.G,Haven,2,1
+458809,2025-03-24,Group Stage,Week 1,Gen.G,BOOM Esports,Ascent,1,0
+458809,2025-03-24,Group Stage,Week 1,Gen.G,BOOM Esports,Haven,2,0
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Ascent,1,0
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Split,2,1
+458810,2025-03-24,Group Stage,Week 1,Nongshim RedForce,Rex Regum Qeon,Pearl,3,1
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Ascent,1,1
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Split,2,0
+458810,2025-03-24,Group Stage,Week 1,Rex Regum Qeon,Nongshim RedForce,Pearl,3,0
+458812,2025-03-29,Group Stage,Week 2,Nongshim RedForce,T1,Icebox,1,0
+458812,2025-03-29,Group Stage,Week 2,Nongshim RedForce,T1,Split,2,0
+458812,2025-03-29,Group Stage,Week 2,T1,Nongshim RedForce,Icebox,1,1
+458812,2025-03-29,Group Stage,Week 2,T1,Nongshim RedForce,Split,2,1
+458811,2025-03-29,Group Stage,Week 2,Team Secret,ZETA DIVISION,Lotus,1,0
+458811,2025-03-29,Group Stage,Week 2,Team Secret,ZETA DIVISION,Icebox,2,0
+458811,2025-03-29,Group Stage,Week 2,ZETA DIVISION,Team Secret,Lotus,1,1
+458811,2025-03-29,Group Stage,Week 2,ZETA DIVISION,Team Secret,Icebox,2,1
+458814,2025-03-30,Group Stage,Week 2,DRX,DetonatioN FocusMe,Lotus,1,1
+458814,2025-03-30,Group Stage,Week 2,DRX,DetonatioN FocusMe,Ascent,2,1
+458814,2025-03-30,Group Stage,Week 2,DetonatioN FocusMe,DRX,Lotus,1,0
+458814,2025-03-30,Group Stage,Week 2,DetonatioN FocusMe,DRX,Ascent,2,0
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Lotus,1,1
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Fracture,2,0
+458813,2025-03-30,Group Stage,Week 2,Gen.G,Paper Rex,Haven,3,1
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Lotus,1,0
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Fracture,2,1
+458813,2025-03-30,Group Stage,Week 2,Paper Rex,Gen.G,Haven,3,0
+458816,2025-03-31,Group Stage,Week 2,BOOM Esports,Global Esports,Lotus,1,1
+458816,2025-03-31,Group Stage,Week 2,BOOM Esports,Global Esports,Haven,2,1
+458816,2025-03-31,Group Stage,Week 2,Global Esports,BOOM Esports,Lotus,1,0
+458816,2025-03-31,Group Stage,Week 2,Global Esports,BOOM Esports,Haven,2,0
+458815,2025-03-31,Group Stage,Week 2,Rex Regum Qeon,TALON,Lotus,1,1
+458815,2025-03-31,Group Stage,Week 2,Rex Regum Qeon,TALON,Ascent,2,1
+458815,2025-03-31,Group Stage,Week 2,TALON,Rex Regum Qeon,Lotus,1,0
+458815,2025-03-31,Group Stage,Week 2,TALON,Rex Regum Qeon,Ascent,2,0
+458817,2025-04-05,Group Stage,Week 3,DetonatioN FocusMe,Gen.G,Lotus,1,0
+458817,2025-04-05,Group Stage,Week 3,DetonatioN FocusMe,Gen.G,Fracture,2,0
+458817,2025-04-05,Group Stage,Week 3,Gen.G,DetonatioN FocusMe,Lotus,1,1
+458817,2025-04-05,Group Stage,Week 3,Gen.G,DetonatioN FocusMe,Fracture,2,1
+458818,2025-04-05,Group Stage,Week 3,Rex Regum Qeon,ZETA DIVISION,Split,1,1
+458818,2025-04-05,Group Stage,Week 3,Rex Regum Qeon,ZETA DIVISION,Haven,2,1
+458818,2025-04-05,Group Stage,Week 3,ZETA DIVISION,Rex Regum Qeon,Split,1,0
+458818,2025-04-05,Group Stage,Week 3,ZETA DIVISION,Rex Regum Qeon,Haven,2,0
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Ascent,1,0
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Fracture,2,1
+458819,2025-04-06,Group Stage,Week 3,BOOM Esports,Paper Rex,Pearl,3,1
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Haven,1,1
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Lotus,2,0
+458820,2025-04-06,Group Stage,Week 3,Nongshim RedForce,TALON,Fracture,3,0
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Ascent,1,1
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Fracture,2,0
+458819,2025-04-06,Group Stage,Week 3,Paper Rex,BOOM Esports,Pearl,3,0
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Haven,1,0
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Lotus,2,1
+458820,2025-04-06,Group Stage,Week 3,TALON,Nongshim RedForce,Fracture,3,1
+458821,2025-04-07,Group Stage,Week 3,DRX,Global Esports,Ascent,1,1
+458821,2025-04-07,Group Stage,Week 3,DRX,Global Esports,Split,2,1
+458821,2025-04-07,Group Stage,Week 3,Global Esports,DRX,Ascent,1,0
+458821,2025-04-07,Group Stage,Week 3,Global Esports,DRX,Split,2,0
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Haven,1,1
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Icebox,2,0
+458822,2025-04-07,Group Stage,Week 3,T1,Team Secret,Lotus,3,1
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Haven,1,0
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Icebox,2,1
+458822,2025-04-07,Group Stage,Week 3,Team Secret,T1,Lotus,3,0
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Icebox,1,1
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Haven,2,0
+458824,2025-04-12,Group Stage,Week 4,BOOM Esports,DRX,Ascent,3,1
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Icebox,1,0
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Haven,2,1
+458824,2025-04-12,Group Stage,Week 4,DRX,BOOM Esports,Ascent,3,0
+458823,2025-04-12,Group Stage,Week 4,Nongshim RedForce,Team Secret,Pearl,1,1
+458823,2025-04-12,Group Stage,Week 4,Nongshim RedForce,Team Secret,Split,2,1
+458823,2025-04-12,Group Stage,Week 4,Team Secret,Nongshim RedForce,Pearl,1,0
+458823,2025-04-12,Group Stage,Week 4,Team Secret,Nongshim RedForce,Split,2,0
+458826,2025-04-13,Group Stage,Week 4,Gen.G,Global Esports,Haven,1,1
+458826,2025-04-13,Group Stage,Week 4,Gen.G,Global Esports,Pearl,2,1
+458826,2025-04-13,Group Stage,Week 4,Global Esports,Gen.G,Haven,1,0
+458826,2025-04-13,Group Stage,Week 4,Global Esports,Gen.G,Pearl,2,0
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Pearl,1,0
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Icebox,2,1
+458825,2025-04-13,Group Stage,Week 4,Rex Regum Qeon,T1,Lotus,3,1
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Pearl,1,1
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Icebox,2,0
+458825,2025-04-13,Group Stage,Week 4,T1,Rex Regum Qeon,Lotus,3,0
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Ascent,1,1
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Lotus,2,0
+458828,2025-04-14,Group Stage,Week 4,DetonatioN FocusMe,Paper Rex,Pearl,3,0
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Ascent,1,0
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Lotus,2,1
+458828,2025-04-14,Group Stage,Week 4,Paper Rex,DetonatioN FocusMe,Pearl,3,1
+458827,2025-04-14,Group Stage,Week 4,TALON,ZETA DIVISION,Lotus,1,0
+458827,2025-04-14,Group Stage,Week 4,TALON,ZETA DIVISION,Split,2,0
+458827,2025-04-14,Group Stage,Week 4,ZETA DIVISION,TALON,Lotus,1,1
+458827,2025-04-14,Group Stage,Week 4,ZETA DIVISION,TALON,Split,2,1
+458830,2025-04-19,Group Stage,Week 5,Global Esports,Paper Rex,Split,1,0
+458830,2025-04-19,Group Stage,Week 5,Global Esports,Paper Rex,Lotus,2,0
+458830,2025-04-19,Group Stage,Week 5,Paper Rex,Global Esports,Split,1,1
+458830,2025-04-19,Group Stage,Week 5,Paper Rex,Global Esports,Lotus,2,1
+458831,2025-04-19,Group Stage,Week 5,T1,TALON,Icebox,1,0
+458831,2025-04-19,Group Stage,Week 5,T1,TALON,Haven,2,0
+458831,2025-04-19,Group Stage,Week 5,TALON,T1,Icebox,1,1
+458831,2025-04-19,Group Stage,Week 5,TALON,T1,Haven,2,1
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Lotus,1,0
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Split,2,1
+458832,2025-04-20,Group Stage,Week 5,DRX,Gen.G,Ascent,3,1
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Lotus,1,1
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Split,2,0
+458832,2025-04-20,Group Stage,Week 5,Gen.G,DRX,Ascent,3,0
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Lotus,1,1
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Pearl,2,0
+458833,2025-04-20,Group Stage,Week 5,Nongshim RedForce,ZETA DIVISION,Split,3,1
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Lotus,1,0
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Pearl,2,1
+458833,2025-04-20,Group Stage,Week 5,ZETA DIVISION,Nongshim RedForce,Split,3,0
+458834,2025-04-21,Group Stage,Week 5,BOOM Esports,DetonatioN FocusMe,Fracture,1,1
+458834,2025-04-21,Group Stage,Week 5,BOOM Esports,DetonatioN FocusMe,Ascent,2,1
+458834,2025-04-21,Group Stage,Week 5,DetonatioN FocusMe,BOOM Esports,Fracture,1,0
+458834,2025-04-21,Group Stage,Week 5,DetonatioN FocusMe,BOOM Esports,Ascent,2,0
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Haven,1,1
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Ascent,2,0
+458835,2025-04-21,Group Stage,Week 5,Rex Regum Qeon,Team Secret,Lotus,3,0
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Haven,1,0
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Ascent,2,1
+458835,2025-04-21,Group Stage,Week 5,Team Secret,Rex Regum Qeon,Lotus,3,1
+473834,2025-04-26,Playoffs,Upper Round 1,DRX,T1,Lotus,1,1
+473834,2025-04-26,Playoffs,Upper Round 1,DRX,T1,Fracture,2,1
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Haven,1,0
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Icebox,2,1
+473833,2025-04-26,Playoffs,Upper Round 1,Gen.G,TALON,Pearl,3,1
+473834,2025-04-26,Playoffs,Upper Round 1,T1,DRX,Lotus,1,0
+473834,2025-04-26,Playoffs,Upper Round 1,T1,DRX,Fracture,2,0
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Haven,1,1
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Icebox,2,0
+473833,2025-04-26,Playoffs,Upper Round 1,TALON,Gen.G,Pearl,3,0
+473837,2025-04-27,Playoffs,Upper Semifinals,BOOM Esports,Gen.G,Split,1,0
+473837,2025-04-27,Playoffs,Upper Semifinals,BOOM Esports,Gen.G,Ascent,2,0
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Fracture,1,1
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Icebox,2,0
+473838,2025-04-27,Playoffs,Upper Semifinals,DRX,Rex Regum Qeon,Lotus,3,0
+473837,2025-04-27,Playoffs,Upper Semifinals,Gen.G,BOOM Esports,Split,1,1
+473837,2025-04-27,Playoffs,Upper Semifinals,Gen.G,BOOM Esports,Ascent,2,1
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Fracture,1,0
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Icebox,2,1
+473838,2025-04-27,Playoffs,Upper Semifinals,Rex Regum Qeon,DRX,Lotus,3,1
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Haven,1,0
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Pearl,2,1
+473835,2025-05-03,Playoffs,Lower Round 1,Nongshim RedForce,TALON,Ascent,3,0
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Fracture,1,0
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Ascent,2,1
+473836,2025-05-03,Playoffs,Lower Round 1,Paper Rex,T1,Lotus,3,1
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Fracture,1,1
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Ascent,2,0
+473836,2025-05-03,Playoffs,Lower Round 1,T1,Paper Rex,Lotus,3,0
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Haven,1,1
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Pearl,2,0
+473835,2025-05-03,Playoffs,Lower Round 1,TALON,Nongshim RedForce,Ascent,3,1
+473840,2025-05-04,Playoffs,Lower Round 2,BOOM Esports,Paper Rex,Lotus,1,0
+473840,2025-05-04,Playoffs,Lower Round 2,BOOM Esports,Paper Rex,Fracture,2,0
+473839,2025-05-04,Playoffs,Lower Round 2,DRX,TALON,Icebox,1,1
+473839,2025-05-04,Playoffs,Lower Round 2,DRX,TALON,Fracture,2,1
+473840,2025-05-04,Playoffs,Lower Round 2,Paper Rex,BOOM Esports,Lotus,1,1
+473840,2025-05-04,Playoffs,Lower Round 2,Paper Rex,BOOM Esports,Fracture,2,1
+473839,2025-05-04,Playoffs,Lower Round 2,TALON,DRX,Icebox,1,0
+473839,2025-05-04,Playoffs,Lower Round 2,TALON,DRX,Fracture,2,0
+473842,2025-05-09,Playoffs,Lower Round 3,DRX,Paper Rex,Lotus,1,0
+473842,2025-05-09,Playoffs,Lower Round 3,DRX,Paper Rex,Icebox,2,0
+473841,2025-05-09,Playoffs,Upper Final,Gen.G,Rex Regum Qeon,Lotus,1,1
+473841,2025-05-09,Playoffs,Upper Final,Gen.G,Rex Regum Qeon,Icebox,2,1
+473842,2025-05-09,Playoffs,Lower Round 3,Paper Rex,DRX,Lotus,1,1
+473842,2025-05-09,Playoffs,Lower Round 3,Paper Rex,DRX,Icebox,2,1
+473841,2025-05-09,Playoffs,Upper Final,Rex Regum Qeon,Gen.G,Lotus,1,0
+473841,2025-05-09,Playoffs,Upper Final,Rex Regum Qeon,Gen.G,Icebox,2,0
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Fracture,1,1
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Split,2,0
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Pearl,3,0
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Icebox,4,1
+473843,2025-05-10,Playoffs,Lower Final,Paper Rex,Rex Regum Qeon,Ascent,5,0
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Fracture,1,0
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Split,2,1
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Pearl,3,1
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Icebox,4,0
+473843,2025-05-10,Playoffs,Lower Final,Rex Regum Qeon,Paper Rex,Ascent,5,1
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Haven,1,1
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Ascent,2,0
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Lotus,3,0
+473844,2025-05-11,Playoffs,Grand Final,Gen.G,Rex Regum Qeon,Icebox,4,0
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Haven,1,0
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Ascent,2,1
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Lotus,3,1
+473844,2025-05-11,Playoffs,Grand Final,Rex Regum Qeon,Gen.G,Icebox,4,1

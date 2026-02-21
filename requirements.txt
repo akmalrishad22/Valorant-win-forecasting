@@ -1,0 +1,12 @@
+pandas
+numpy
+matplotlib
+seaborn
+ipykernel
+scikit-learn
+vlrdevapi
+tqdm
+xgboost
+streamlit
+fastapi
+uvicorn
